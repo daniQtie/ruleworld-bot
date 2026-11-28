@@ -1,0 +1,509 @@
+{
+ "id": "2026-12-01-story-36",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Eli",
+    "role": "Eli, a protective 14-year-old boy",
+    "want": "To protect his sister from the supernatural cost of the items.",
+    "personality": "Observant, protective, and suspicious."
+   },
+   {
+    "name": "Mia",
+    "role": "Mia, an innocent 8-year-old girl",
+    "want": "To find comfort and a connection to her late mother.",
+    "personality": "Innocent, expressive, and sentimental."
+   },
+   {
+    "name": "Stranger",
+    "role": "The Shopkeeper, a mysterious entity",
+    "want": "To collect high emotional prices from unsuspecting customers.",
+    "personality": "Unnatural, eerie, and empty."
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "In This Store, Everything Was Free—Except the Price",
+ "hook_text": "FREE BUT DEADLY",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "In This Store, Everything Was Free—Except the Price",
+ "lines": [
+  {
+   "text": "In my town, one store gave everything away for free.",
+   "say": "(soft tone) In my town, one store gave everything away for free.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Eli stands on a dark street staring at a glowing shop sign that reads EVERYTHING IS FREE.",
+   "emotions": {
+    "Eli": "thinking"
+   },
+   "voice": {
+    "emotion": "soft tone",
+    "tags": "(soft tone)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "thinking",
+    "action": "still",
+    "camera": "push",
+    "prop": {
+     "type": "sign",
+     "text": "EVERYTHING IS FREE"
+    },
+    "trans": "cut",
+    "faces": {
+     "Eli": "thinking"
+    }
+   }
+  },
+  {
+   "text": "But I could see the real price of every item.",
+   "say": "(worried) But I could see the real price of every item.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Eli watches happy customers leaving the store with expensive toys and gadgets.",
+   "emotions": {
+    "Eli": "worried"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "worried",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Eli": "worried"
+    }
+   }
+  },
+  {
+   "text": "A gold watch cost ten years of your life.",
+   "say": "(worried) A gold watch cost ten years of your life.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Inside the store, Eli sees a gold watch with a floating red tag that says TEN YEARS.",
+   "emotions": {
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "shop",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "shocked",
+    "action": "walk",
+    "camera": "follow",
+    "prop": {
+     "type": "number",
+     "text": "TEN YEARS"
+    },
+    "trans": "cut",
+    "faces": {
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "A toy car cost one happy memory.",
+   "say": "(worried) A toy car cost one happy memory.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Eli looks at a toy car where a red tag displays ONE HAPPY MEMORY.",
+   "emotions": {
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "shop",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "number",
+     "text": "ONE HAPPY MEMORY"
+    },
+    "trans": "cut",
+    "faces": {
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "Then my little sister Mia picked up a teddy bear just like Mom's.",
+   "say": "(happy) Then my little sister Mia picked up a teddy bear just like Mom's.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Mia reaches for a beautiful new teddy bear on a wooden shelf while Eli watches from behind.",
+   "emotions": {
+    "Mia": "happy",
+    "Eli": "worried"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "shop",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Mia",
+     "Eli"
+    ],
+    "face": "happy",
+    "action": "pickup",
+    "camera": "ots",
+    "trans": "cut",
+    "faces": {
+     "Mia": "happy",
+     "Eli": "worried"
+    }
+   }
+  },
+  {
+   "text": "Above it, I saw the price: her last memory of our mother.",
+   "say": "(nervous) Above it, I saw the price: her last memory of our mother.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "A large red tag materializes above the bear reading HER LAST MEMORY OF MOM.",
+   "emotions": {
+    "Eli": "scared",
+    "Mia": "happy"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "shop",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli",
+     "Mia"
+    ],
+    "face": "scared",
+    "action": "shock",
+    "camera": "dutch",
+    "prop": {
+     "type": "number",
+     "text": "HER LAST MEMORY"
+    },
+    "trans": "zoom",
+    "faces": {
+     "Eli": "scared",
+     "Mia": "happy"
+    }
+   }
+  },
+  {
+   "text": "I grabbed her hand, but the shopkeeper locked the door and pointed to a sign that said payment was final.",
+   "say": "(confident) I grabbed her hand, but the shopkeeper locked the door and pointed to a sign that said payment was final.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Eli grabs Mia's wrist as the Stranger locks the door and points to a sign saying PAYMENT IS FINAL.",
+   "emotions": {
+    "Stranger": "smirk",
+    "Eli": "scared",
+    "Mia": "surprised"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "shop",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Stranger",
+     "Eli",
+     "Mia"
+    ],
+    "face": "smirk",
+    "action": "still",
+    "camera": "low",
+    "prop": {
+     "type": "sign",
+     "text": "PAYMENT IS FINAL"
+    },
+    "trans": "cut",
+    "faces": {
+     "Stranger": "smirk",
+     "Eli": "scared",
+     "Mia": "surprised"
+    }
+   }
+  },
+  {
+   "text": "Mia pulled Mom's old teddy from her backpack and placed it beside the new one.",
+   "say": "(serious) Mia pulled Mom's old teddy from her backpack and placed it beside the new one.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Mia pulls her old, worn teddy bear from her backpack and places it next to the new one.",
+   "emotions": {
+    "Mia": "neutral",
+    "Eli": "confused"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "shop",
+    "time": "night",
+    "mood": "sad",
+    "cast": [
+     "Mia",
+     "Eli"
+    ],
+    "face": "neutral",
+    "action": "pickup",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral",
+     "Eli": "confused"
+    }
+   }
+  },
+  {
+   "text": "She didn't want another bear; she only wanted to feel close to Mom.",
+   "say": "(happy) She didn't want another bear; she only wanted to feel close to Mom.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Mia hugs her old teddy bear tightly and smiles at Eli, who looks relieved.",
+   "emotions": {
+    "Mia": "happy",
+    "Eli": "neutral"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "shop",
+    "time": "night",
+    "mood": "win",
+    "cast": [
+     "Mia",
+     "Eli"
+    ],
+    "face": "happy",
+    "action": "hug",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "happy",
+     "Eli": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Every red price tag disappeared.",
+   "say": "(worried) Every red price tag disappeared.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "The red price tags flicker and vanish as the shop door unlocks itself.",
+   "emotions": {
+    "Eli": "surprised",
+    "Mia": "happy"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "shop",
+    "time": "night",
+    "mood": "win",
+    "cast": [
+     "Eli",
+     "Mia"
+    ],
+    "face": "surprised",
+    "action": "still",
+    "camera": "wide",
+    "trans": "flash",
+    "faces": {
+     "Eli": "surprised",
+     "Mia": "happy"
+    }
+   }
+  },
+  {
+   "text": "Behind the counter, the shopkeeper stared at a photograph of a girl he could no longer remember.",
+   "say": "(worried) Behind the counter, the shopkeeper stared at a photograph of a girl he could no longer remember.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "The Stranger stares at a photo of himself and a little girl, looking empty and confused.",
+   "emotions": {
+    "Stranger": "confused"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "shop",
+    "time": "night",
+    "mood": "sad",
+    "cast": [
+     "Stranger"
+    ],
+    "face": "confused",
+    "action": "still",
+    "camera": "push",
+    "trans": "cut",
+    "faces": {
+     "Stranger": "confused"
+    }
+   }
+  },
+  {
+   "text": "We left with nothing new, but kept what the store could never replace.",
+   "say": "(happy) We left with nothing new, but kept what the store could never replace.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Eli and Mia walk away into the night as the shop's FREE sign finally goes dark.",
+   "emotions": {
+    "Eli": "happy",
+    "Mia": "happy"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "win",
+    "cast": [
+     "Eli",
+     "Mia"
+    ],
+    "face": "happy",
+    "action": "walk",
+    "camera": "follow",
+    "prop": {
+     "type": "sign",
+     "text": "FREE"
+    },
+    "trans": "cut",
+    "faces": {
+     "Eli": "happy",
+     "Mia": "happy"
+    }
+   }
+  }
+ ],
+ "word_count": 144,
+ "est_seconds": 42.4,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "In This Store, Everything Was Free—Except the Price #Shorts",
+  "description": "Eli discovers a store where everything is free, but the price is your soul's memories. Can he save his sister before she pays the ultimate price?\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "Roblox Animation",
+   "Horror Story",
+   "Supernatural",
+   "Mystery",
+   "Cinematic Roblox",
+   "Short Film",
+   "Emotional Story",
+   "Creepy",
+   "Urban Legend",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "Title: In This Store, Everything Was Free—Except the Price\n\nCharacters:\nEli - 14-year-old boy, messy dark brown hair, mustard-yellow hoodie, navy jogger pants, white sneakers, large brown eyes. Curious, protective, observant.\nMia - 8-year-old girl, auburn ponytail, teal coat, lavender backpack, white shoes. Innocent, expressive, carries her mother's old teddy bear.\nStranger - Tall, thin shopkeeper, pale skin, slick black hair, dark burgundy suit, gold spectacles, permanent unnatural smile.\nMom - Only appears in an old family photograph, long brown hair, cream sweater, gentle smile.\n\nVisual Style:\nCinematic Roblox 3D animation.\nVertical 9:16.\nRecognizable blocky Roblox characters with detailed clothing, expressive faces, realistic lighting and smooth animation.\nMaintain identical character appearances in every scene.\nDark navy blue shadows, crimson red supernatural price tags, warm golden memory effects.\nOne consistent young male English narrator.\nEvery spoken sentence must be delivered exactly as written.\n\nScene 1:\nLocation: Old Market Street, Grayhaven Town.\nTime: Evening, 6 PM.\nShow a mysterious shop with a large glowing sign saying EVERYTHING IS FREE.\nEli stands outside, staring at the store with a suspicious expression.\nSeveral happy customers enter and leave carrying toys and expensive objects.\nCamera: Fast push-in toward the shop sign, then close-up of Eli's eyes.\nLighting: Dark blue evening atmosphere with bright golden shop windows.\nMood: Mysterious, surprising.\nSFX: Deep cinematic impact and magical whisper.\n\nNarrator: In my town, one store gave everything away for free.\nNarrator: But I could see the real price of every item.\n\nScene 2:\nLocation: Inside the mysterious free store.\nShow shelves filled with gold watches, toy cars, shoes, phones and teddy bears.\nAbove each item, floating crimson-red price tags appear that only Eli can see.\nA gold watch displays TEN YEARS.\nA small toy car displays ONE HAPPY MEMORY.\nEli walks slowly between the shelves, looking shocked.\nCamera: Tracking shot beside Eli, followed by close-ups of the glowing price tags.\nLighting: Dark navy shadows, golden product lights, red supernatural text.\nMood: Strange and unsettling.\n\nNarrator: A gold watch cost ten years of your life.\nNarrator: A toy car cost one happy memory.\n\nScene 3:\nLocation: Teddy bear section, inside the same store.\nMia notices a beautiful brown teddy bear on a wooden shelf.\nShe smiles excitedly and reaches toward it.\nEli watches her from behind.\nCamera: Medium shot of Mia, then close-up of her smiling face.\nLighting: Soft golden light on the teddy bear, dark blue surroundings.\nMood: Innocent, warm, with growing suspense.\n\nNarrator: Then my little sister Mia picked up a teddy bear just like Mom's.\n\nScene 4:\nLocation: Same teddy bear display.\nA large crimson-red price tag suddenly materializes above the teddy bear.\nThe text reads HER LAST MEMORY OF MOM.\nEli's eyes widen.\nHe quickly reaches toward Mia's hand.\nCamera: Extreme close-up of the red price tag, then rapid zoom toward Eli's frightened face.\nLighting: Strong red glow reflecting on both characters.\nMood: Shock, danger, emotional tension.\nSFX: Sudden heartbeat and low supernatural rumble.\n\nNarrator: Above it, I saw the price: her last memory of our mother.\n\nScene 5:\nLocation: Main store entrance.\nEli grabs Mia's wrist before she can take the bear.\nThe tall shopkeeper appears beside the checkout counter.\nHe slowly turns the door lock and looks at the children with an unnatural smile.\nA sign behind him reads PAYMENT IS FINAL.\nCamera: Low-angle shot of the shopkeeper, followed by a close-up of his gold spectacles.\nLighting: Dark burgundy shadows and crimson highlights.\nMood: Threatening and suspenseful.\n\nNarrator: I grabbed her hand, but the shopkeeper locked the door and pointed to a sign that said payment was final.\n\nScene 6:\nLocation: Teddy bear display.\nMia opens her lavender backpack.\nShe carefully pulls out an old, worn brown teddy bear with a small stitched heart on its chest.\nThe teddy bear has visibly faded fabric and an old blue ribbon.\nShe places it beside the\nnew teddy bear.\nCamera: Close-up of the old teddy, followed by Mia's gentle facial expression.\nLighting: Warm golden light gradually fills the frame.\nMood: Nostalgic, emotional.\n\nNarrator: Mia pulled Mom's old teddy from her backpack and placed it beside the new one.\n\nScene 7:\nLocation: Same teddy bear display.\nMia gently hugs her old teddy bear against her chest.\nShe looks at Eli and gives him a small smile.\nEli's frightened expression slowly changes into relief.\nThe red price tag above the new teddy begins flickering.\nCamera: Close-up of Mia hugging the old teddy, then a two-shot of the siblings.\nLighting: Soft warm gold with fading crimson effects.\nMood: Tender and emotional.\n\nNarrator: She didn't want another bear; she only wanted to feel close to Mom.\n\nScene 8:\nLocation: Main store interior.\nSuddenly, every floating red price tag disappears.\nThe locked front door slowly unlocks by itself.\nEli turns toward the counter and notices an old framed photograph.\nThe photograph shows the shopkeeper as a younger man holding a smiling little girl.\nThe shopkeeper stares at the photograph with a confused, empty expression, unable to recognize his own daughter.\nCamera: Wide shot of disappearing price tags, then slow push toward the photograph and the shopkeeper's face.\nLighting: Golden light mixed with dark shadows.\nMood: Unexpected, haunting, emotional.\nSFX: Soft magical chime followed by a low piano note.\n\nNarrator: Every red price tag disappeared.\nNarrator: Behind the counter, the shopkeeper stared at a photograph of a girl he could no longer remember.\n\nScene 9:\nLocation: Old Market Street, outside the free store.\nEli and Mia walk away from the store together.\nMia hugs her old teddy bear.\nEli gently holds her hand.\nIn the background, the shopkeeper stands behind the shop window, staring at the photograph.\nThe glowing FREE sign flickers and turns dark.\nCamera: Slow tracking shot behind the siblings, followed by a final close-up of Mia smiling.\nLighting: Warm golden streetlights and soft evening blue.\nMood: Heartwarming with a mysterious final touch.\n\nNarrator: We left with nothing new, but kept what the store could never replace.",
+ "review": null
+}
