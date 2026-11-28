@@ -1,0 +1,420 @@
+{
+ "id": "2026-12-01-story-35",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Kaito",
+    "role": "Noah - 15-year-old main character who sees betrayal marks",
+    "want": "To protect his sister and figure out who is betraying him",
+    "personality": "Protective, observant, emotional, cautious"
+   },
+   {
+    "name": "Mason",
+    "role": "Lucas - 15-year-old loyal best friend",
+    "want": "To help Noah's family without letting Noah suffer",
+    "personality": "Selfless, caring, courageous, loyal"
+   },
+   {
+    "name": "Teacher",
+    "role": "Ms. Carter - 42-year-old school principal",
+    "want": "To support students in need",
+    "personality": "Kind, understanding, gentle, authoritative"
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "He Could See Who Would Betray Him",
+ "hook_text": "RED HEART BETRAYAL",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "He Could See Who Would Betray Him",
+ "lines": [
+  {
+   "text": "I could see a red heart above anyone who would betray me.",
+   "say": "(worried) I could see a red heart above anyone who would betray me.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Kaito stands shocked in the middle school hallway as a glowing crimson cracked heart symbol appears above Mason's head.",
+   "emotions": {
+    "Kaito": "shocked",
+    "Mason": "neutral"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito",
+     "Mason"
+    ],
+    "face": "shocked",
+    "action": "shock",
+    "camera": "close",
+    "prop": {
+     "type": "crack",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Kaito": "shocked",
+     "Mason": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Yesterday, it appeared above Lucas, my best friend.",
+   "say": "(nervous) Yesterday, it appeared above Lucas, my best friend.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Kaito nervously looks around the school hallway before pulling out a folded yellow note about his sister.",
+   "emotions": {
+    "Kaito": "nervous",
+    "Mason": "worried"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito",
+     "Mason"
+    ],
+    "face": "nervous",
+    "action": "talk",
+    "camera": "eye",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "nervous",
+     "Mason": "worried"
+    }
+   }
+  },
+  {
+   "text": "I trusted him with one secret: I was saving my lunch money for my little sister's medicine.",
+   "say": "(worried) I trusted him with one secret: I was saving my lunch money for my little sister's medicine.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "goal",
+   "scene": "Kaito hands the folded yellow note to Mason beside the lockers, looking embarrassed while Mason nods reassuringly.",
+   "emotions": {
+    "Kaito": "worried",
+    "Mason": "neutral"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Kaito",
+     "Mason"
+    ],
+    "face": "worried",
+    "action": "still",
+    "camera": "close",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "worried",
+     "Mason": "neutral"
+    }
+   }
+  },
+  {
+   "text": "At lunch, I watched him hand my secret note to Ms. Carter, our principal.",
+   "say": "(angry) At lunch, I watched him hand my secret note to Ms. Carter, our principal.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Kaito watches in shock from behind a locker as Mason secretly hands the yellow note to Teacher near the cafeteria.",
+   "emotions": {
+    "Kaito": "angry",
+    "Mason": "neutral",
+    "Teacher": "neutral"
+   },
+   "voice": {
+    "emotion": "angry",
+    "tags": "(angry)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito",
+     "Mason",
+     "Teacher"
+    ],
+    "face": "angry",
+    "action": "think",
+    "camera": "ots",
+    "board": "",
+    "monster": [],
+    "trans": "whip",
+    "faces": {
+     "Kaito": "angry",
+     "Mason": "neutral",
+     "Teacher": "neutral"
+    }
+   }
+  },
+  {
+   "text": "I thought he had betrayed me, so I believed he had broken his promise.",
+   "say": "(angry) I thought he had betrayed me, so I believed he had broken his promise.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "Kaito marches toward Mason with clenched fists and an angry expression, confronting his best friend directly.",
+   "emotions": {
+    "Kaito": "angry",
+    "Mason": "surprised"
+   },
+   "voice": {
+    "emotion": "angry",
+    "tags": "(angry)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito",
+     "Mason"
+    ],
+    "face": "angry",
+    "action": "walk",
+    "camera": "follow",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "angry",
+     "Mason": "surprised"
+    }
+   }
+  },
+  {
+   "text": "But Ms. Carter explained that Lucas had asked her to help my family pay for Lily's medicine.",
+   "say": "(worried) But Ms. Carter explained that Lucas had asked her to help my family pay for Lily's medicine.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Inside the principal office, Teacher places the yellow note on her desk and explains the true story to a surprised Kaito.",
+   "emotions": {
+    "Kaito": "surprised",
+    "Mason": "worried",
+    "Teacher": "happy"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito",
+     "Mason",
+     "Teacher"
+    ],
+    "face": "surprised",
+    "action": "talk",
+    "camera": "wide",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "surprised",
+     "Mason": "worried",
+     "Teacher": "happy"
+    }
+   }
+  },
+  {
+   "text": "He knew I would be angry, but he couldn't watch me go hungry just to help my sister.",
+   "say": "(sad) He knew I would be angry, but he couldn't watch me go hungry just to help my sister.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "Mason stands up facing Kaito with a sincere expression as Kaito's anger melts away into remorse.",
+   "emotions": {
+    "Kaito": "sad",
+    "Mason": "worried"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito",
+     "Mason"
+    ],
+    "face": "sad",
+    "action": "agree",
+    "camera": "close",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "sad",
+     "Mason": "worried"
+    }
+   }
+  },
+  {
+   "text": "The red mark above his head slowly disappeared, and I finally understood what it meant.",
+   "say": "(sad) The red mark above his head slowly disappeared, and I finally understood what it meant.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "The crimson cracked heart symbol above Mason's head breaks apart into tiny glowing particles as Kaito tears up.",
+   "emotions": {
+    "Kaito": "sob",
+    "Mason": "happy"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "win",
+    "cast": [
+     "Kaito",
+     "Mason"
+    ],
+    "face": "sob",
+    "action": "still",
+    "camera": "push",
+    "prop": {
+     "type": "crack",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Kaito": "sob",
+     "Mason": "happy"
+    }
+   }
+  },
+  {
+   "text": "Sometimes, people risk your anger because they care more about your pain.",
+   "say": "(happy) Sometimes, people risk your anger because they care more about your pain.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Kaito and Mason walk side by side down the sunlit hallway, smiling peacefully together.",
+   "emotions": {
+    "Kaito": "happy",
+    "Mason": "happy"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "sunset",
+    "mood": "win",
+    "cast": [
+     "Kaito",
+     "Mason"
+    ],
+    "face": "happy",
+    "action": "walk",
+    "camera": "pull",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "happy",
+     "Mason": "happy"
+    }
+   }
+  }
+ ],
+ "word_count": 127,
+ "est_seconds": 37.4,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "He Could See Who Would Betray Him #Shorts",
+  "description": "Noah sees a glowing red mark of betrayal above his best friend Lucas's head. When Lucas hands Noah's secret to the principal, Noah prepares for heartbreak—only to discover the real meaning behind the red heart.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "roblox",
+   "animation",
+   "storytime",
+   "betrayal",
+   "friendship",
+   "emotional",
+   "3d animation",
+   "suspense",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "Title: He Could See Who Would Betray Him\n\nCharacters:\nNoah - 15-year-old main character, messy dark brown hair, cobalt blue hoodie, black joggers, white sneakers, bandage on right cheek.\nLucas - 15-year-old best friend, curly black hair, olive green bomber jacket, gray hoodie, tan cargo pants, black sneakers.\nMs. Carter - 42-year-old school teacher and principal, chestnut brown hair, beige blazer, cream blouse, dark trousers.\nLily - 8-year-old little sister, brown ponytail, pink sweater, lavender skirt, carries a small teddy bear.\n\nVisual Style:\nCinematic Roblox 3D animation.\nVertical 9:16.\nHigh-quality lighting, expressive Roblox faces and smooth character movements.\nConsistent character appearance throughout all scenes.\nSuspense colors: navy blue and crimson red.\nEmotional colors: warm golden yellow.\nSingle young male English narrator.\nEvery narration sentence must be spoken exactly as written.\n\nScene 1:\nLocation: Northbridge Middle School hallway.\nTime: Afternoon.\nNoah stands on the left. Lucas stands on the right beside blue lockers.\nA glowing crimson cracked-heart symbol suddenly appears above Lucas's head.\nNoah looks shocked with wide eyes and raised eyebrows.\nCamera: Extreme close-up of Noah's eyes, then quick zoom toward the red symbol.\nLighting: Cold blue with bright red supernatural glow.\nMood: Suspenseful.\n\nNarrator: I could see a red heart above anyone who would betray me.\n\nScene 2:\nLocation: Same school hallway.\nNoah nervously looks around before showing Lucas a folded yellow note.\nThe note is about his little sister Lily's medicine.\nLucas listens with a concerned expression.\nCamera: Medium two-shot, then close-up of the yellow note.\nLighting: Soft afternoon sunlight.\nMood: Emotional and secretive.\n\nNarrator: Yesterday, it appeared above Lucas, my best friend.\n\nScene 3:\nLocation: Same hallway beside the lockers.\nNoah hands Lucas a folded note.\nNoah looks embarrassed and worried.\nLucas gives him a reassuring nod.\nCamera: Close-up of their hands, then Noah's nervous face.\nLighting: Muted blue and natural white.\nMood: Emotional.\n\nNarrator: I trusted him with one secret: I was saving my lunch money for my little sister's medicine.\n\nScene 4:\nLocation: Northbridge school cafeteria entrance.\nLucas secretly hands the same yellow note to Ms. Carter.\nNoah watches from behind a locker.\nThe red cracked-heart symbol above Lucas becomes brighter.\nNoah's expression changes from confusion to anger.\nCamera: Over-the-shoulder shot behind Noah, followed by a close-up of the note.\nLighting: Dark navy shadows and crimson red.\nMood: Betrayal and suspense.\n\nNarrator: At lunch, I watched him hand my secret note to Ms. Carter, our principal.\n\nScene 5:\nLocation: Cafeteria entrance.\nNoah walks toward Lucas with clenched fists and an angry expression.\nLucas turns around with wide eyes.\nCamera: Medium tracking shot followed by a close-up of Noah's angry face.\nLighting: Cold blue fluorescent light.\nMood: Confrontation.\n\nNarrator: I thought he had betrayed me, so I believed he had broken his promise.\n\nScene 6:\nLocation: Ms. Carter's office.\nNoah and Lucas sit in front of the principal's wooden desk.\nMs. Carter places the yellow note on the desk and speaks gently.\nNoah slowly raises his head, looking confused and surprised.\nCamera: Wide establishing shot, then close-up of Noah.\nLighting: Warm golden sunlight through window blinds.\nMood: Reassuring emotional reveal.\n\nNarrator: But Ms. Carter explained that Lucas had asked her to help my family pay for Lily's medicine.\n\nScene 7:\nLocation: Same principal's office.\nLucas stands and faces Noah.\nLucas looks sincere and slightly worried.\nNoah's angry expression slowly disappears.\nCamera: Close-up of Lucas, then Noah's emotional reaction.\nLighting: Soft warm golden light.\nMood: Heartwarming.\n\nNarrator: He knew I would be angry, but he couldn't watch me go hungry just to help my sister.\n\nScene 8:\nLocation: Same office.\nThe crimson symbol above Lucas slowly cracks and disappears into tiny glowing red particles.\nNoah looks at Lucas with watery eyes.\nCamera: Extreme close-up of the fading symbol,\nthen Noah's face.\nLighting: Warm golden light.\nMood: Emotional realization.\n\nNarrator: The red mark above his head slowly disappeared, and I finally understood what it meant.\n\nScene 9:\nLocation: Northbridge school hallway.\nNoah and Lucas walk side by side through the hallway.\nNoah gives Lucas a gentle smile.\nWarm sunlight enters through the large windows.\nCamera: Slow cinematic tracking shot from behind, ending with a close-up of Noah smiling.\nLighting: Natural golden afternoon sunlight.\nMood: Hopeful and peaceful.\n\nNarrator: Sometimes, people risk your anger because they care more about your pain.",
+ "review": null
+}
