@@ -1,0 +1,310 @@
+{
+ "id": "2026-12-01-story-39",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Kaito",
+    "role": "Theo - 13-year-old boy who can hear thoughts",
+    "want": "To uncover why his mother's mind is completely silent.",
+    "personality": "Anxious, observant, curious"
+   },
+   {
+    "name": "Mom",
+    "role": "Mom - Adult woman with dark curly hair in a bun",
+    "want": "To soften every cruel thought before it reaches her son.",
+    "personality": "Gentle, protective, loving"
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "I Can Hear Everyone's Thoughts. Except My Mom's.",
+ "hook_text": "HEAR EVERYONE'S THOUGHTS",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "I Can Hear Everyone's Thoughts. Except My Mom's.",
+ "lines": [
+  {
+   "text": "He seems nice",
+   "say": "(serious) He seems nice",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Theo walks through a crowded school hallway as glowing pink thought bubbles float above students' heads.",
+   "emotions": {
+    "Kaito": "neutral",
+    "Marcus": "happy"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito",
+     "Marcus"
+    ],
+    "face": "neutral",
+    "action": "walk",
+    "camera": "follow",
+    "prop": {
+     "type": "sign",
+     "text": "He seems nice"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "neutral",
+     "Marcus": "happy"
+    }
+   }
+  },
+  {
+   "text": "Hope he sits with us.",
+   "say": "(worried) Hope he sits with us.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Another classmate glances over while their thought bubble lights up softly in the hallway.",
+   "emotions": {
+    "Kaito": "confused",
+    "Vince": "happy"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito",
+     "Vince"
+    ],
+    "face": "confused",
+    "action": "think",
+    "camera": "whip",
+    "prop": {
+     "type": "sign",
+     "text": "Hope he sits with us."
+    },
+    "board": "",
+    "monster": [],
+    "trans": "whip",
+    "faces": {
+     "Kaito": "confused",
+     "Vince": "happy"
+    }
+   }
+  },
+  {
+   "text": "He seems nice, sweet pea.",
+   "say": "(worried) He seems nice, sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Theo pauses in the cafeteria as a glowing thought bubble displays a familiar gentle phrase.",
+   "emotions": {
+    "Kaito": "surprised",
+    "Marcus": "happy"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito",
+     "Marcus"
+    ],
+    "face": "surprised",
+    "action": "still",
+    "camera": "push",
+    "prop": {
+     "type": "sign",
+     "text": "He seems nice, sweet pea."
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "surprised",
+     "Marcus": "happy"
+    }
+   }
+  },
+  {
+   "text": "Good luck today, sweet pea.",
+   "say": "(worried) Good luck today, sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Theo stares in shock as a second classmate's bubble reveals the exact same hidden words.",
+   "emotions": {
+    "Kaito": "shocked",
+    "Vince": "neutral"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito",
+     "Vince"
+    ],
+    "face": "shocked",
+    "action": "shock",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "Good luck today, sweet pea."
+    },
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Kaito": "shocked",
+     "Vince": "neutral"
+    }
+   }
+  },
+  {
+   "text": "sweet pea",
+   "say": "(nervous) sweet pea",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "In the sunset kitchen, red cracked thoughts flash outside the window before Mom holds Theo's hands.",
+   "emotions": {
+    "Kaito": "scared",
+    "Mom": "worried"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "sunset",
+    "mood": "danger",
+    "cast": [
+     "Kaito",
+     "Mom"
+    ],
+    "face": "scared",
+    "action": "shiver",
+    "camera": "dutch",
+    "prop": {
+     "type": "crack",
+     "text": "sweet pea"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Kaito": "scared",
+     "Mom": "worried"
+    }
+   }
+  },
+  {
+   "text": "Be brave, sweet pea.",
+   "say": "(happy) Be brave, sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Theo hugs Mom tightly in the warm kitchen as her silent bubble fills with golden comforting words.",
+   "emotions": {
+    "Kaito": "happy",
+    "Mom": "happy"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "night",
+    "mood": "win",
+    "cast": [
+     "Kaito",
+     "Mom"
+    ],
+    "face": "happy",
+    "action": "hug",
+    "camera": "pull",
+    "prop": {
+     "type": "sign",
+     "text": "Be brave, sweet pea."
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "happy",
+     "Mom": "happy"
+    }
+   }
+  }
+ ],
+ "word_count": 24,
+ "est_seconds": 7.1,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "I Can Hear Everyone's Thoughts. Except My Mom's. #Shorts",
+  "description": "Theo can hear everyone's mind in school, but his mom's mind is completely silent.\nWhen a strange repeated phrase reveals the truth, Theo discovers what his mom was really doing.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "Roblox",
+   "Animation",
+   "RobloxStory",
+   "MindReader",
+   "Drama",
+   "Mystery",
+   "Emotional",
+   "RobloxMovie",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "Title: I Can Hear Everyone's Thoughts. Except My Mom's.\n\nCharacters:\nTheo - 13-year-old boy, messy light-brown hair, blue hoodie, gray backpack, dark jeans, gray sneakers, wide curious eyes. Narrator of the story. Anxious but observant.\nMom - Adult woman, dark curly hair in a loose bun, lavender cardigan, white apron, warm brown eyes, gentle smile. Hums a soft lullaby melody when she cooks.\nBrock - 14-year-old boy, tall, spiky black hair, red varsity jacket, bright friendly smile that sometimes looks too perfect.\nClassmates - Two simple Roblox students with plain colorful hoodies.\n\nVisual Style:\nCinematic Roblox 3D animation.\nVertical 9:16.\nRecognizable blocky Roblox characters with detailed clothing, expressive faces, realistic lighting and smooth animation.\nMaintain identical character appearances in every scene.\nThoughts appear as floating bubbles above heads. Kind thoughts are soft pink-gold with rounded text. Cruel thoughts are jagged, cracked, dark red.\nWarm kitchen amber lighting at home, cool blue-white lighting at school.\nOne consistent young male English narrator (Theo). Character lines are spoken in each character's own voice.\nEvery spoken sentence must be delivered exactly as written.\n\nScene 1 (0:00-0:05):\nLocation: School hallway, Brightwater Middle School.\nTime: Morning, 8 AM.\nTheo walks through the crowded hallway. Above every student, a soft pink-gold thought bubble floats with kind words like \"He seems nice\" and \"Hope he sits with us.\"\nQuick cut to Mom in a kitchen doorway, smiling. Above her head, a bubble floats completely empty and silent.\nCamera: Fast push-in on Theo's eyes, then a whip pan across glowing bubbles, then a hard cut to Mom's empty bubble.\nLighting: Cool blue-white school light with warm pink-gold glow from the bubbles.\nMood: Curious, slightly unsettling.\nSFX: Soft whispers of overlapping thoughts, then sudden silence on the cut to Mom.\n\nNarrator: I can hear everyone's thoughts. Except my mom's. Her mind is completely silent.\n\nScene 2 (0:05-0:10):\nLocation: Home kitchen.\nTime: Evening, 6 PM.\nMom cooks at the stove, humming a gentle lullaby melody.\nTheo deliberately drops a plate. It crashes loudly. Mom turns calmly and smiles. Her bubble stays empty.\nTheo asks a sudden question with wide eyes. Mom just keeps humming.\nCamera: Close-up of the plate shattering, then a medium shot of Mom's calm face, then Theo's confused face.\nLighting: Warm amber kitchen light.\nMood: Tense, mysterious.\nSFX: Loud plate crash, then soft humming.\n\nNarrator: I tested her. A dropped plate. A sudden question. Nothing.\n\nScene 3 (0:10-0:16):\nLocation: School cafeteria.\nTime: Lunch break.\nClose-up of a classmate's pink-gold thought bubble reading \"He seems nice, sweet pea.\"\nAnother classmate's bubble reads \"Good luck today, sweet pea.\"\nEvery kind thought ends with the same two words. Theo's expression slowly changes from curiosity to shock.\nCamera: Slow push-in on each bubble, then a close-up of Theo's widening eyes.\nLighting: Cool cafeteria light with glowing pink-gold bubble text.\nMood: Strange, suspicious.\nSFX: Soft chime on each \"sweet pea\", rising tension strings.\n\nNarrator: Every kind thought ended with the same two words: sweet pea.\n\nScene 4 (0:16-0:22):\nLocation: School hallway, then cut to home.\nTime: Afternoon.\nTheo stops walking and listens carefully. Under the whispers, a faint lullaby melody hums softly. It is Mom's tune.\nQuick flashback cuts of Mom humming in the kitchen. The bubbles around Theo pulse in rhythm with her tune.\nCamera: Close-up of Theo's ear, then spinning shot of bubbles pulsing with the melody.\nLighting: Soft golden pulses cutting through cool blue shadows.\nMood: Realization, wonder.\nSFX: Faint lullaby humming layered under whispers.\n\nNarrator: Then I heard it. Her humming, under every thought.\n\nScene 5 (0:22-0:30):\nLocation: Home kitchen.\nTime: Evening, sunset glow through the window.\nTheo stands in front of Mom with shaking hands.\nMom stops stirring and slowly turns, her eyes glassy.\nAs her humming falters, bubbles outside the window flash into jagged, cracked, dark-red cruel\nthoughts for two seconds. Theo flinches and covers his ears.\nMom rushes forward, takes both his hands, and her humming returns. The bubbles soften back to pink-gold.\nCamera: Medium two-shot, then a quick cut to the window with cracked red bubbles, then close-up of Mom's hands holding Theo's.\nLighting: Warm sunset amber, sharp red flashes through the window.\nMood: Dramatic, emotional, tense.\nSFX: Humming stops, harsh whisper burst, then humming restarts.\n\nTheo: Mom, are you the one talking in my head?\nMom: I just wanted you to hear kindness first.\n\nScene 6 (0:30-0:38):\nLocation: Home kitchen.\nTime: Evening, warm candlelight glow.\nTheo hugs Mom tightly. Her bubble finally fills with warm gold text: \"Be brave, sweet pea.\"\nTheo smiles through tears. Mom kisses the top of his head.\nCamera: Close-up of the bubble filling with words, then a slow pull-back to the two of them hugging.\nLighting: Warm gold light filling the kitchen, soft lens flare.\nMood: Tender, heartwarming.\nSFX: Soft piano, gentle chime as the words appear.\n\nNarrator: She'd been softening every cruel thought before it reached me.\nNarrator: She wasn't hiding a secret. She was my whole world's kindness.",
+ "review": null
+}
