@@ -1,0 +1,408 @@
+{
+ "id": "2026-12-02-story-43",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Kaito",
+    "role": "Ren - 14-year-old lonely student",
+    "want": "To find out why he doesn't have an invisible roommate like everyone else.",
+    "personality": "Quiet, curious, and lonely"
+   },
+   {
+    "name": "Eli",
+    "role": "Eli - Ren's shadow partner and late best friend",
+    "want": "To keep Kaito safe from harm even from beyond.",
+    "personality": "Friendly, gentle, and protective"
+   },
+   {
+    "name": "Lucy",
+    "role": "Classmate with an invisible partner",
+    "want": "To focus on her schoolwork with her partner's help.",
+    "personality": "Friendly and cheerful"
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "Invisible Roommate",
+ "hook_text": "MY INVISIBLE ROOMMATE",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "Invisible Roommate",
+ "lines": [
+  {
+   "text": "Everyone at my school has an invisible roommate sitting beside them. Everyone... except me. Mine has been empty for three years.",
+   "say": "(worried) Everyone at my school has an invisible roommate sitting beside them. Everyone... except me. Mine has been empty for three years.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Kaito sits alone at a classroom desk looking at an empty chair while classmates interact with unseen spirits.",
+   "emotions": {
+    "Kaito": "confused"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "confused",
+    "action": "sit",
+    "camera": "push",
+    "board": "Classroom 4B",
+    "trans": "cut",
+    "faces": {
+     "Kaito": "confused"
+    }
+   }
+  },
+  {
+   "text": "Teachers say they're imaginary friends. But they help students, whisper answers, and even protect them from danger.",
+   "say": "(worried) Teachers say they're imaginary friends. But they help students, whisper answers, and even protect them from danger.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "A pencil mysteriously stops rolling across Lucy's desk right before hitting the edge.",
+   "emotions": {
+    "Kaito": "surprised",
+    "Lucy": "happy"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito",
+     "Lucy"
+    ],
+    "face": "surprised",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Kaito": "surprised",
+     "Lucy": "happy"
+    }
+   }
+  },
+  {
+   "text": "Why don't I have one?",
+   "say": "(sad) Why don't I have one?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Kaito glances downward at his completely motionless empty desk chair with deep longing.",
+   "emotions": {
+    "Kaito": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "sad",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Kaito": "sad"
+    }
+   }
+  },
+  {
+   "text": "Then I found an old photograph from fourth grade. There was a boy standing beside me. His name was Eli.",
+   "say": "(worried) Then I found an old photograph from fourth grade. There was a boy standing beside me. His name was Eli.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Kaito pulls an old fourth-grade photograph out of his desk showing him next to Eli.",
+   "emotions": {
+    "Kaito": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "shocked",
+    "action": "pickup",
+    "camera": "ots",
+    "prop": {
+     "type": "screen",
+     "text": "Eli and Kaito 4th Grade"
+    },
+    "trans": "flash",
+    "faces": {
+     "Kaito": "shocked"
+    }
+   }
+  },
+  {
+   "text": "Ren...",
+   "say": "(nervous) Ren...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "The classroom lights flicker eerily as a soft child's voice whispers Kaito's name.",
+   "emotions": {
+    "Kaito": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "scared",
+    "action": "shiver",
+    "camera": "dutch",
+    "trans": "cut",
+    "faces": {
+     "Kaito": "scared"
+    }
+   }
+  },
+  {
+   "text": "I finally remembered. Three years ago, a car was coming toward me.",
+   "say": "(nervous) I finally remembered. Three years ago, a car was coming toward me.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "Flashback to young Kaito walking across a busy street as car headlights approach.",
+   "emotions": {
+    "Kaito": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "scared",
+    "action": "walk",
+    "camera": "low",
+    "trans": "whip",
+    "faces": {
+     "Kaito": "scared"
+    }
+   }
+  },
+  {
+   "text": "Eli pushed me out of the way... but he never made it back.",
+   "say": "(worried) Eli pushed me out of the way... but he never made it back.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Young Eli heroically shoves Kaito out of the oncoming car's path to the sidewalk.",
+   "emotions": {
+    "Kaito": "shocked",
+    "Eli": "determined"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito",
+     "Eli"
+    ],
+    "face": "shocked",
+    "action": "jump",
+    "camera": "follow",
+    "trans": "flash",
+    "faces": {
+     "Kaito": "shocked",
+     "Eli": "determined"
+    }
+   }
+  },
+  {
+   "text": "That's why I never had a roommate. Mine had already given his life to protect me.",
+   "say": "(sad) That's why I never had a roommate. Mine had already given his life to protect me.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "Present-day Kaito sits back at his desk, tears welling in his eyes as he remembers.",
+   "emotions": {
+    "Kaito": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "sob",
+    "action": "cry",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Kaito": "sob"
+    }
+   }
+  },
+  {
+   "text": "I told you I'd keep you safe.",
+   "say": "(sad) I told you I'd keep you safe.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "A glowing translucent silhouette of Eli appears beside Kaito and offers a warm smile.",
+   "emotions": {
+    "Kaito": "sob",
+    "Eli": "happy"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Kaito",
+     "Eli"
+    ],
+    "face": "sob",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Kaito": "sob",
+     "Eli": "happy"
+    }
+   }
+  },
+  {
+   "text": "He didn't fail to save me. He just couldn't stay after.",
+   "say": "(happy) He didn't fail to save me. He just couldn't stay after.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Eli's spirit gently fades away into light, leaving Kaito smiling peacefully through his tears.",
+   "emotions": {
+    "Kaito": "happy"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "happy",
+    "action": "still",
+    "camera": "pull",
+    "trans": "zoom",
+    "faces": {
+     "Kaito": "happy"
+    }
+   }
+  }
+ ],
+ "word_count": 123,
+ "est_seconds": 36.2,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "Invisible Roommate #Shorts",
+  "description": "Every student in Kaito's class has an invisible partner sitting beside them, except him.\nWhen an old photograph reveals a tragic secret, Kaito discovers the truth behind his empty chair.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "Roblox",
+   "Animation",
+   "RobloxHorror",
+   "Storytime",
+   "Emotional",
+   "Supernatural",
+   "ShortFilm",
+   "RobloxStory",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "EVERYONE IN MY CLASS HAS A ROOMMATE I CAN'T SEE\nVIDEO SETTINGS\n- Duration: 60 seconds\n- Format: Vertical 9:16, 1080×1920\n- Style: Cinematic Roblox 3D supernatural horror with emotional storytelling\n- Language: English\n- Narration: First-person male, natural American accent\n- Generate everything from text descriptions. No reference images.\nCHARACTER DESIGNS — KEEP CONSISTENT\nREN (Main Character): 14-year-old Roblox boy, light skin, messy black hair, dark brown eyes, dark green hoodie, black pants, white sneakers, slim build. Quiet, curious, and lonely.\n\nELI (Ren's Shadow Partner): 14-year-old boy, pale skin, short dark brown hair, gentle brown eyes, navy-blue sweater, gray pants, white sneakers. Friendly and protective. Appears as a faint translucent silhouette with glowing edges during the final reveal.\n\nCLASSMATES: Roblox teenagers aged 13–15, diverse hairstyles and skin tones, wearing casual school clothes. Each has an invisible shadow partner sitting or standing beside them. Partners appear only through subtle shadows, moving objects, and slight distortions.\n\nTEACHER: Female, around 40, shoulder-length brown hair, beige cardigan, white blouse, black trousers. Calm but slightly concerned.\n\nMaintain identical character appearances throughout.\nSCENE 1 — THE HOOK (0:00–0:08)\nNARRATOR (mysterious):\n\n\"Everyone at my school has an invisible roommate sitting beside them. Everyone... except me. Mine has been empty for three years.\"\n\nVISUAL:\n- Show a crowded classroom.\n- Students quietly talk to seemingly empty chairs.\n- One chair moves slightly by itself.\n- Camera moves toward Ren sitting alone beside an empty chair.\n- Its shadow is completely still.\nSFX: Faint whispers and eerie classroom ambience.\nSCENE 2 — THE DIFFERENCE (0:08–0:18)\nNARRATOR:\n\n\"Teachers say they're imaginary friends. But they help students, whisper answers, and even protect them from danger.\"\n\nVISUAL:\n- A student's pencil rolls off the desk but mysteriously stops before falling.\n- Another student's chair moves away just before a heavy object drops.\n- Ren watches everyone with confusion.\n- His own empty chair remains motionless.\nREN (quietly):\n\n\"Why don't I have one?\"\nSCENE 3 — THE DISCOVERY (0:18–0:29)\nNARRATOR (suspicious):\n\n\"Then I found an old photograph from fourth grade. There was a boy standing beside me. His name was Eli.\"\n\nVISUAL:\n- Ren discovers an old school photograph inside his desk.\n- The picture shows young Ren standing beside another boy.\n- The boy wears a navy-blue sweater.\n- Ren stares at the photograph.\n- The classroom lights flicker.\n- A faint whisper comes from behind him.\nWHISPER (child's voice):\n\n\"Ren...\"\nSCENE 4 — THE HORRIBLE TRUTH (0:29–0:42)\nNARRATOR (shocked, emotional):\n\n\"I finally remembered. Three years ago, a car was coming toward me. Eli pushed me out of the way... but he never made it back.\"\n\nVISUAL:\n- Flashback to fourth-grade Ren crossing a school street.\n- A car suddenly approaches.\n- Eli desperately pushes Ren out of its path.\n- Ren falls safely onto the sidewalk.\n- The camera stays on Ren's terrified face.\n- Cut to a black screen with a faint child's whisper.\nSFX: Sudden brakes, muffled impact, distant heartbeat. No graphic injuries.\nSCENE 5 — THE FINAL MEETING (0:42–0:53)\nNARRATOR (softly):\n\n\"That's why I never had a roommate. Mine had already given his life to protect me.\"\n\nVISUAL:\n- Present-day Ren returns to his classroom.\n- He sits beside the empty chair.\n- A faint shadow slowly forms.\n- Eli's translucent silhouette appears.\n- Eli smiles gently at Ren.\n- Ren's eyes fill with tears.\nELI (gentle whisper):\n\n\"I told you I'd keep you safe.\"\nSCENE 6 — THE ENDING (0:53–1:00)\nNARRATOR (heartbroken):\n\n\"He didn't fail to save me. He just couldn't stay after.\"\n\nVISUAL:\n- Ren reaches toward Eli.\n- Eli slowly fades away, still smiling.\n- The empty chair remains.\n- Ren quietly smiles through his tears.\n- Camera slowly pulls away from the classroom.\nSFX: Soft emotional piano. Faint whisper. Fade to black.\nGLOBAL PRODUCTION RULES\n- Maintain identical character appearances and proportions.\n- Use expressive Roblox facial animations\nand natural movements.\n- Invisible partners should be suggested through shadows, moving objects, and subtle distortions.\n- Show Eli clearly only during the final reveal and flashback.\n- Cinematic close-ups, slow camera movements, and smooth transitions.\n- Use cold blue-gray lighting for mystery and warm lighting during emotional moments.\n- No graphic injuries, excessive particles, or unnecessary camera shake.\n- Natural lip-sync for all dialogue.\n- Narration must sound emotional and human, never robotic.\n- Subtitles: bold white with black outline; highlight important words in red or yellow. Keep readable on mobile.\n- Synchronize subtitles with narration and dialogue.",
+ "review": null
+}
