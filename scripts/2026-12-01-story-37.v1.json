@@ -1,0 +1,2144 @@
+{
+ "id": "2026-12-01-story-37",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Mia",
+    "role": "Mara, the narrator who sees friendship countdowns",
+    "want": "To stop the countdown and save her friendship with Zoe.",
+    "personality": "Urgent, observant, and deeply loyal."
+   },
+   {
+    "name": "Zoe",
+    "role": "Mia's best friend with a secret",
+    "want": "To find the right way to tell Mia she is moving.",
+    "personality": "Quiet, conflicted, and gentle."
+   },
+   {
+    "name": "Marcus",
+    "role": "Boy A, a student hiding a secret",
+    "want": "To keep his phone hidden from his friend.",
+    "personality": "Guilty and suspicious."
+   },
+   {
+    "name": "Rex",
+    "role": "Boy B, Marcus's friend",
+    "want": "To know what Marcus is hiding.",
+    "personality": "Suspicious and skeptical."
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "I Can See Exactly When A Friendship Ends. Mine Has 2 Days.",
+ "hook_text": "MINE AND ZOE'S? TWO DAYS.",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "I Can See Exactly When A Friendship Ends. Mine Has 2 Days.",
+ "lines": [
+  {
+   "text": ".",
+   "say": "(nervous) .",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Extreme close-up of Mia and Zoe holding hands with matching bracelets as a red '2' pulses between them.",
+   "emotions": {
+    "Mia": "nervous",
+    "Zoe": "neutral"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "nervous",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "number",
+     "text": "2"
+    },
+    "trans": "whip",
+    "faces": {
+     "Mia": "nervous",
+     "Zoe": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Shot B (0:01.5-0:04): Medium close-up of Mara, slow push-in. She stares at the number",
+   "say": "(confident) Shot B (0:01.5-0:04): Medium close-up of Mara, slow push-in. She stares at the number",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Medium close-up of Mia staring intensely at the glowing number as the camera pushes in.",
+   "emotions": {
+    "Mia": "determined"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "determined",
+    "action": "think",
+    "camera": "push",
+    "trans": "cut",
+    "faces": {
+     "Mia": "determined"
+    }
+   }
+  },
+  {
+   "text": "without blinking. Zoe smiles, but her eyes drift away.",
+   "say": "(worried) without blinking. Zoe smiles, but her eyes drift away.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Zoe smiles weakly in the background, but her eyes drift away from Mia's gaze.",
+   "emotions": {
+    "Zoe": "worried"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Zoe"
+    ],
+    "face": "worried",
+    "action": "still",
+    "camera": "ots",
+    "trans": "cut",
+    "faces": {
+     "Zoe": "worried"
+    }
+   }
+  },
+  {
+   "text": "Lighting: Warm hallway light, blue-white thread, red number glow.",
+   "say": "(serious) Lighting: Warm hallway light, blue-white thread, red number glow.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "The warm hallway light contrasts with the cold blue-white glow of the friendship thread.",
+   "emotions": {
+    "Mia": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral"
+    }
+   }
+  },
+  {
+   "text": "MARA (hushed, urgent):",
+   "say": "(nervous) MARA (hushed, urgent):",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Mia speaks urgently, her voice hushed as she reveals the two-day countdown.",
+   "emotions": {
+    "Mia": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "scared",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared"
+    }
+   }
+  },
+  {
+   "text": "Caption: MINE AND ZOE'S? TWO DAYS. (",
+   "say": "(nervous) Caption: MINE AND ZOE'S? TWO DAYS. (",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "A large caption appears: MINE AND ZOE'S? TWO DAYS.",
+   "emotions": {
+    "Mia": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "scared",
+    "action": "still",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared"
+    }
+   }
+  },
+  {
+   "text": "in red)",
+   "say": "(nervous) in red)",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "The words 'TWO DAYS' pulse in a deep, warning red color.",
+   "emotions": {
+    "Mia": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Mia"
+    ],
+    "face": "scared",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared"
+    }
+   }
+  },
+  {
+   "text": "SFX/Music: Low heartbeat tick from frame one, glassy shimmer on the thread, one tense piano",
+   "say": "(nervous) SFX/Music: Low heartbeat tick from frame one, glassy shimmer on the thread, one tense piano",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "The sound of a low heartbeat tick begins as the thread shimmers glassily.",
+   "emotions": {
+    "Mia": "nervous"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Mia"
+    ],
+    "face": "nervous",
+    "action": "shiver",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "nervous"
+    }
+   }
+  },
+  {
+   "text": "note. No intro, no logo.",
+   "say": "(sad) note. No intro, no logo.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "A single tense piano note rings out as Mia looks down at her wrist.",
+   "emotions": {
+    "Mia": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Mia"
+    ],
+    "face": "sad",
+    "action": "think",
+    "camera": "low",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sad"
+    }
+   }
+  },
+  {
+   "text": "Transition: Hard cut to a pull-back reveal.",
+   "say": "(serious) Transition: Hard cut to a pull-back reveal.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Hard cut to a pull-back reveal of the busy school hallway.",
+   "emotions": {
+    "Mia": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "pull",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral"
+    }
+   }
+  },
+  {
+   "text": "-----------------------------------------------------",
+   "say": "(serious) -----------------------------------------------------",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Scene 2 title card: THE RULE.",
+   "emotions": {
+    "Mia": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral"
+    }
+   }
+  },
+  {
+   "text": "SCENE 2: THE RULE | 0:04-0:11",
+   "say": "(serious) SCENE 2: THE RULE | 0:04-0:11",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Wide view of the school hallway filled with students.",
+   "emotions": {
+    "Mia": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "neutral",
+    "action": "walk",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Location: School hallway, morning, wide view.",
+   "say": "(serious) Location: School hallway, morning, wide view.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Students walk past each other, oblivious to the threads connecting them.",
+   "emotions": {
+    "Mia": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "neutral",
+    "action": "walk",
+    "camera": "follow",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Shot A (0:04-0:06): Wide tracking shot of Mara walking. Glowing threads connect pairs of",
+   "say": "(soft tone) Shot A (0:04-0:06): Wide tracking shot of Mara walking. Glowing threads connect pairs of",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Wide tracking shot of Mia walking through the crowd, watching the numbers.",
+   "emotions": {
+    "Mia": "thinking"
+   },
+   "voice": {
+    "emotion": "soft tone",
+    "tags": "(soft tone)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "thinking",
+    "action": "walk",
+    "camera": "follow",
+    "trans": "cut",
+    "faces": {
+     "Mia": "thinking"
+    }
+   }
+  },
+  {
+   "text": "students, with numbers like 412, 87, 9.",
+   "say": "(serious) students, with numbers like 412, 87, 9.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Glowing threads connect pairs of students with high numbers like 412 and 87.",
+   "emotions": {
+    "Mia": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Shot B (0:06-0:08.5): Over-the-shoulder behind Mara. Boy A and Boy B stand with a thread",
+   "say": "(soft tone) Shot B (0:06-0:08.5): Over-the-shoulder behind Mara. Boy A and Boy B stand with a thread",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Over-the-shoulder shot behind Mia as she spots Marcus and Rex.",
+   "emotions": {
+    "Mia": "thinking",
+    "Marcus": "neutral",
+    "Rex": "neutral"
+   },
+   "voice": {
+    "emotion": "soft tone",
+    "tags": "(soft tone)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia",
+     "Marcus",
+     "Rex"
+    ],
+    "face": "thinking",
+    "action": "still",
+    "camera": "ots",
+    "trans": "cut",
+    "faces": {
+     "Mia": "thinking",
+     "Marcus": "neutral",
+     "Rex": "neutral"
+    }
+   }
+  },
+  {
+   "text": "reading",
+   "say": "(nervous) reading",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "The thread between Marcus and Rex is short and glowing a faint red.",
+   "emotions": {
+    "Marcus": "nervous",
+    "Rex": "thinking"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Marcus",
+     "Rex"
+    ],
+    "face": "nervous",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Marcus": "nervous",
+     "Rex": "thinking"
+    }
+   }
+  },
+  {
+   "text": ".",
+   "say": "(nervous) .",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "The number '3' pulses between the two boys.",
+   "emotions": {
+    "Marcus": "nervous",
+    "Rex": "neutral"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Marcus",
+     "Rex"
+    ],
+    "face": "nervous",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "number",
+     "text": "3"
+    },
+    "trans": "cut",
+    "faces": {
+     "Marcus": "nervous",
+     "Rex": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Shot C (0:08.5-0:11): Close-up of Boy A hiding his phone from Boy B. The thread drops",
+   "say": "(confident) Shot C (0:08.5-0:11): Close-up of Boy A hiding his phone from Boy B. The thread drops",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Marcus quickly hides his phone behind his back as Rex tries to look.",
+   "emotions": {
+    "Marcus": "smirk",
+    "Rex": "angry"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Marcus",
+     "Rex"
+    ],
+    "face": "smirk",
+    "action": "shock",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Marcus": "smirk",
+     "Rex": "angry"
+    }
+   }
+  },
+  {
+   "text": "2, then 1, then 0 and snaps with a glass crack. The boys walk away in opposite directions.",
+   "say": "(serious) 2, then 1, then 0 and snaps with a glass crack. The boys walk away in opposite directions.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "The thread drops rapidly to zero and snaps with a loud glass crack sound.",
+   "emotions": {
+    "Marcus": "neutral",
+    "Rex": "angry"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Marcus",
+     "Rex"
+    ],
+    "face": "neutral",
+    "action": "disagree",
+    "camera": "close",
+    "prop": {
+     "type": "number",
+     "text": "0"
+    },
+    "trans": "cut",
+    "faces": {
+     "Marcus": "neutral",
+     "Rex": "angry"
+    }
+   }
+  },
+  {
+   "text": "Expression: Mara is calm, like she has seen this a hundred times. The boys look guilty",
+   "say": "(serious) Expression: Mara is calm, like she has seen this a hundred times. The boys look guilty",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Mia watches calmly, having witnessed this many times before.",
+   "emotions": {
+    "Mia": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral"
+    }
+   }
+  },
+  {
+   "text": "and suspicious.",
+   "say": "(nervous) and suspicious.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Marcus and Rex walk away in opposite directions, looking guilty.",
+   "emotions": {
+    "Marcus": "nervous",
+    "Rex": "angry"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Marcus",
+     "Rex"
+    ],
+    "face": "nervous",
+    "action": "walk",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Marcus": "nervous",
+     "Rex": "angry"
+    }
+   }
+  },
+  {
+   "text": "MARA (matter-of-fact):",
+   "say": "(soft tone) MARA (matter-of-fact):",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Mia explains that the thread drops fastest when someone is hiding something.",
+   "emotions": {
+    "Mia": "thinking"
+   },
+   "voice": {
+    "emotion": "soft tone",
+    "tags": "(soft tone)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "thinking",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "thinking"
+    }
+   }
+  },
+  {
+   "text": "Captions highlight: AT ZERO, IT BREAKS. / HIDING SOMETHING.",
+   "say": "(soft tone) Captions highlight: AT ZERO, IT BREAKS. / HIDING SOMETHING.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Captions highlight: AT ZERO, IT BREAKS. / HIDING SOMETHING.",
+   "emotions": {
+    "Mia": "thinking"
+   },
+   "voice": {
+    "emotion": "soft tone",
+    "tags": "(soft tone)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Mia"
+    ],
+    "face": "thinking",
+    "action": "still",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Mia": "thinking"
+    }
+   }
+  },
+  {
+   "text": "SFX/Music: Tick on every drop, sharp glass snap at zero, low string drone.",
+   "say": "(sad) SFX/Music: Tick on every drop, sharp glass snap at zero, low string drone.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "A low string drone hums as the snapped thread vanishes into the air.",
+   "emotions": {
+    "Mia": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Mia"
+    ],
+    "face": "sad",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sad"
+    }
+   }
+  },
+  {
+   "text": "Transition: Match cut from the snapped thread to Mara's bracelet.",
+   "say": "(sad) Transition: Match cut from the snapped thread to Mara's bracelet.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Match cut from the snapped thread to the bracelet on Mia's wrist.",
+   "emotions": {
+    "Mia": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Mia"
+    ],
+    "face": "sad",
+    "action": "still",
+    "camera": "feet",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sad"
+    }
+   }
+  },
+  {
+   "text": "-----------------------------------------------------",
+   "say": "(confident) -----------------------------------------------------",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Scene 3 title card: TRYING EVERYTHING.",
+   "emotions": {
+    "Mia": "determined"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "determined",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "determined"
+    }
+   }
+  },
+  {
+   "text": "SCENE 3: TRYING EVERYTHING | 0:11-0:18",
+   "say": "(serious) SCENE 3: TRYING EVERYTHING | 0:11-0:18",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Location: Zoe's bedroom in the late afternoon glow.",
+   "emotions": {
+    "Mia": "neutral",
+    "Zoe": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral",
+     "Zoe": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Location: Zoe's bedroom, late afternoon.",
+   "say": "(happy) Location: Zoe's bedroom, late afternoon.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Mia hands Zoe a brand new matching friendship bracelet.",
+   "emotions": {
+    "Mia": "happy",
+    "Zoe": "worried"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "happy",
+    "action": "pickup",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "happy",
+     "Zoe": "worried"
+    }
+   }
+  },
+  {
+   "text": "Shot A (0:11-0:13): Close-up of Mara handing Zoe a new matching bracelet.",
+   "say": "(happy) Shot A (0:11-0:13): Close-up of Mara handing Zoe a new matching bracelet.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Close-up of the two girls' wrists as they wear the identical bracelets.",
+   "emotions": {
+    "Mia": "happy",
+    "Zoe": "worried"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "happy",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "happy",
+     "Zoe": "worried"
+    }
+   }
+  },
+  {
+   "text": "Shot B (0:13-0:15.5): Fast montage, three quick cuts: sleepover pillows, matching hoodies,",
+   "say": "(happy) Shot B (0:13-0:15.5): Fast montage, three quick cuts: sleepover pillows, matching hoodies,",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Fast montage: Mia and Zoe laughing during a pillow fight.",
+   "emotions": {
+    "Mia": "laugh",
+    "Zoe": "laugh"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "laugh",
+    "action": "jump",
+    "camera": "wide",
+    "trans": "flash",
+    "faces": {
+     "Mia": "laugh",
+     "Zoe": "laugh"
+    }
+   }
+  },
+  {
+   "text": "a selfie.",
+   "say": "(happy) a selfie.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Fast montage: Mia and Zoe taking a silly selfie together in matching hoodies.",
+   "emotions": {
+    "Mia": "happy",
+    "Zoe": "happy"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "happy",
+    "action": "wave",
+    "camera": "eye",
+    "trans": "flash",
+    "faces": {
+     "Mia": "happy",
+     "Zoe": "happy"
+    }
+   }
+  },
+  {
+   "text": "Shot C (0:15.5-0:18): Static close-up of the thread, now a flashing red",
+   "say": "(nervous) Shot C (0:15.5-0:18): Static close-up of the thread, now a flashing red",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Static close-up of the thread, which is now flashing a bright red.",
+   "emotions": {
+    "Mia": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "danger",
+    "cast": [
+     "Mia"
+    ],
+    "face": "scared",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared"
+    }
+   }
+  },
+  {
+   "text": ". Behind it,",
+   "say": "(nervous) . Behind it,",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "The number '1' pulses rapidly between them as the thread thins.",
+   "emotions": {
+    "Mia": "scared",
+    "Zoe": "neutral"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "danger",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "scared",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "number",
+     "text": "1"
+    },
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared",
+     "Zoe": "neutral"
+    }
+   }
+  },
+  {
+   "text": "slightly out of focus, half-packed cardboard boxes (do NOT draw attention to them).",
+   "say": "(worried) slightly out of focus, half-packed cardboard boxes (do NOT draw attention to them).",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "In the background, half-packed cardboard boxes are stacked against the wall.",
+   "emotions": {
+    "Zoe": "worried"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Zoe"
+    ],
+    "face": "worried",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Zoe": "worried"
+    }
+   }
+  },
+  {
+   "text": "Action: Mara is overly cheerful, trying too hard. Zoe smiles but keeps glancing at her",
+   "say": "(happy) Action: Mara is overly cheerful, trying too hard. Zoe smiles but keeps glancing at her",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Mia acts overly cheerful, trying to ignore the countdown.",
+   "emotions": {
+    "Mia": "happy"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "happy",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "happy"
+    }
+   }
+  },
+  {
+   "text": "phone and the boxes.",
+   "say": "(nervous) phone and the boxes.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Zoe glances nervously at her phone and then back at the boxes.",
+   "emotions": {
+    "Zoe": "nervous"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Zoe"
+    ],
+    "face": "nervous",
+    "action": "think",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Zoe": "nervous"
+    }
+   }
+  },
+  {
+   "text": "MARA (voice slowing):",
+   "say": "(sad) MARA (voice slowing):",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Mia's voice slows down as she realizes her efforts are failing.",
+   "emotions": {
+    "Mia": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Mia"
+    ],
+    "face": "sad",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sad"
+    }
+   }
+  },
+  {
+   "text": "SFX/Music: Faster ticking, piano speeding up, soft whoosh on the montage cuts.",
+   "say": "(nervous) SFX/Music: Faster ticking, piano speeding up, soft whoosh on the montage cuts.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "The ticking sound speeds up, matching the frantic piano melody.",
+   "emotions": {
+    "Mia": "nervous"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "danger",
+    "cast": [
+     "Mia"
+    ],
+    "face": "nervous",
+    "action": "shiver",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "nervous"
+    }
+   }
+  },
+  {
+   "text": "Transition: Quick dip to black, then sunset light.",
+   "say": "(serious) Transition: Quick dip to black, then sunset light.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Quick dip to black as the scene transitions to the next day.",
+   "emotions": {
+    "Mia": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Mia"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral"
+    }
+   }
+  },
+  {
+   "text": "-----------------------------------------------------",
+   "say": "(confident) -----------------------------------------------------",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Scene 4 title card: HOLD ON OR LET GO.",
+   "emotions": {
+    "Mia": "determined"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "determined",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "determined"
+    }
+   }
+  },
+  {
+   "text": "SCENE 4: HOLD ON OR LET GO | 0:18-0:26",
+   "say": "(confident) SCENE 4: HOLD ON OR LET GO | 0:18-0:26",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Location: The school front steps during the golden hour.",
+   "emotions": {
+    "Mia": "determined",
+    "Zoe": "sad"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "determined",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "determined",
+     "Zoe": "sad"
+    }
+   }
+  },
+  {
+   "text": "Location: School front steps, golden hour.",
+   "say": "(confident) Location: School front steps, golden hour.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Mia runs across the pavement to catch up with Zoe.",
+   "emotions": {
+    "Mia": "determined"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "determined",
+    "action": "run",
+    "camera": "follow",
+    "trans": "cut",
+    "faces": {
+     "Mia": "determined"
+    }
+   }
+  },
+  {
+   "text": "Shot A (0:18-0:20): Wide shot of Mara running to block Zoe on the stairs.",
+   "say": "(angry) Shot A (0:18-0:20): Wide shot of Mara running to block Zoe on the stairs.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Wide shot of Mia blocking Zoe's path on the stairs.",
+   "emotions": {
+    "Mia": "angry",
+    "Zoe": "sad"
+   },
+   "voice": {
+    "emotion": "angry",
+    "tags": "(angry)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "danger",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "angry",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "angry",
+     "Zoe": "sad"
+    }
+   }
+  },
+  {
+   "text": "Shot B (0:20-0:23): Shot/reverse-shot close-ups.",
+   "say": "(nervous) Shot B (0:20-0:23): Shot/reverse-shot close-ups.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Shot/reverse-shot close-ups of Mia's desperate face and Zoe's tired eyes.",
+   "emotions": {
+    "Mia": "scared",
+    "Zoe": "sad"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "scared",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared",
+     "Zoe": "sad"
+    }
+   }
+  },
+  {
+   "text": "Shot C (0:23-0:26): Extreme close-up of the thread at",
+   "say": "(nervous) Shot C (0:23-0:26): Extreme close-up of the thread at",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Extreme close-up of the thread, now thin, fraying, and glowing deep red.",
+   "emotions": {
+    "Mia": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "danger",
+    "cast": [
+     "Mia"
+    ],
+    "face": "scared",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared"
+    }
+   }
+  },
+  {
+   "text": ", thin and fraying. A moving truck",
+   "say": "(nervous) , thin and fraying. A moving truck",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "The number '1' pulses weakly as the thread begins to unravel.",
+   "emotions": {
+    "Mia": "scared",
+    "Zoe": "neutral"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "danger",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "scared",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "number",
+     "text": "1"
+    },
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared",
+     "Zoe": "neutral"
+    }
+   }
+  },
+  {
+   "text": "is faintly visible at the end of the street.",
+   "say": "(sad) is faintly visible at the end of the street.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "A moving truck is visible in the distance at the end of the street.",
+   "emotions": {
+    "Zoe": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Zoe"
+    ],
+    "face": "sad",
+    "action": "still",
+    "camera": "wide",
+    "prop": {
+     "type": "sign",
+     "text": "MOVERS"
+    },
+    "trans": "cut",
+    "faces": {
+     "Zoe": "sad"
+    }
+   }
+  },
+  {
+   "text": "Action: Mara grips Zoe's sleeve. Zoe gently pulls away.",
+   "say": "(angry) Action: Mara grips Zoe's sleeve. Zoe gently pulls away.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Mia grips Zoe's hoodie sleeve tightly, refusing to let go.",
+   "emotions": {
+    "Mia": "angry",
+    "Zoe": "sad"
+   },
+   "voice": {
+    "emotion": "angry",
+    "tags": "(angry)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "danger",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "angry",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "angry",
+     "Zoe": "sad"
+    }
+   }
+  },
+  {
+   "text": "MARA (shaking, angry because she is scared):",
+   "say": "(sad) MARA (shaking, angry because she is scared):",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Mia asks Zoe why she is pulling away, her voice shaking with fear.",
+   "emotions": {
+    "Mia": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Mia"
+    ],
+    "face": "sob",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sob"
+    }
+   }
+  },
+  {
+   "text": "ZOE (tired, quiet):",
+   "say": "(sad) ZOE (tired, quiet):",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Zoe asks Mia why she is holding on so hard, her voice quiet and tired.",
+   "emotions": {
+    "Zoe": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Zoe"
+    ],
+    "face": "sad",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Zoe": "sad"
+    }
+   }
+  },
+  {
+   "text": "MARA (whisper narration):",
+   "say": "(sad) MARA (whisper narration):",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Mia's whisper narration: 'One day left. Hold tighter, it frays. Let go, it snaps.'",
+   "emotions": {
+    "Mia": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Mia"
+    ],
+    "face": "sad",
+    "action": "think",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sad"
+    }
+   }
+  },
+  {
+   "text": "Lighting: Long golden shadows, deep red thread.",
+   "say": "(sad) Lighting: Long golden shadows, deep red thread.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Long golden shadows stretch across the stairs as the sun begins to set.",
+   "emotions": {
+    "Mia": "sad",
+    "Zoe": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "sad",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sad",
+     "Zoe": "sad"
+    }
+   }
+  },
+  {
+   "text": "SFX/Music: Heartbeat tick grows louder with a dissonant string, then total silence for",
+   "say": "(nervous) SFX/Music: Heartbeat tick grows louder with a dissonant string, then total silence for",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "The heartbeat tick grows deafeningly loud, accompanied by a dissonant string.",
+   "emotions": {
+    "Mia": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "danger",
+    "cast": [
+     "Mia"
+    ],
+    "face": "scared",
+    "action": "shiver",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared"
+    }
+   }
+  },
+  {
+   "text": "the final beat.",
+   "say": "(nervous) the final beat.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Total silence falls for the final beat of the countdown.",
+   "emotions": {
+    "Mia": "scared",
+    "Zoe": "sad"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "danger",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "scared",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared",
+     "Zoe": "sad"
+    }
+   }
+  },
+  {
+   "text": "Transition: 0.3 seconds of silence, then cut.",
+   "say": "(serious) Transition: 0.3 seconds of silence, then cut.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "A brief moment of silence before the final cut.",
+   "emotions": {
+    "Mia": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mia"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "neutral"
+    }
+   }
+  },
+  {
+   "text": "-----------------------------------------------------",
+   "say": "(sad) -----------------------------------------------------",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Scene 5 title card: THE TRUTH.",
+   "emotions": {
+    "Mia": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Mia"
+    ],
+    "face": "sad",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sad"
+    }
+   }
+  },
+  {
+   "text": "SCENE 5: THE TRUTH | 0:26-0:34",
+   "say": "(sad) SCENE 5: THE TRUTH | 0:26-0:34",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Mia slowly releases Zoe's sleeve and lowers her hands to her sides.",
+   "emotions": {
+    "Mia": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Mia"
+    ],
+    "face": "sad",
+    "action": "still",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sad"
+    }
+   }
+  },
+  {
+   "text": "Location: School front steps, same moment.",
+   "say": "(sad) Location: School front steps, same moment.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Two-shot of the girls as the camera slowly pushes in on their faces.",
+   "emotions": {
+    "Mia": "sad",
+    "Zoe": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Mia",
+     "Zoe"
+    ],
+    "face": "sad",
+    "action": "still",
+    "camera": "push",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sad",
+     "Zoe": "sob"
+    }
+   }
+  },
+  {
+   "text": "Shot A (0:26-0:28): Close-up of Mara releasing Zoe's sleeve and lowering her hands.",
+   "say": "(sad) Shot A (0:26-0:28): Close-up of Mara releasing Zoe's sleeve and lowering her hands.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Zoe points toward the moving truck as the number finally slides down to zero.",
+   "emotions": {
+    "Zoe": "sob",
+    "Mia": "shocked"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Zoe",
+     "Mia"
+    ],
+    "face": "sob",
+    "action": "point",
+    "camera": "ots",
+    "trans": "cut",
+    "faces": {
+     "Zoe": "sob",
+     "Mia": "shocked"
+    }
+   }
+  }
+ ],
+ "word_count": 455,
+ "est_seconds": 133.8,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "I Can See Exactly When A Friendship Ends. Mine Has 2 Days. #Shorts",
+  "description": "Mia can see a glowing number between every pair of people: the days until their friendship ends. Hers with Zoe says two.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "#shorts",
+   "#roblox",
+   "#storytime",
+   "#supernatural",
+   "#friendship",
+   "#drama",
+   "#animation",
+   "#3d",
+   "#mystery",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "THE NUMBER BETWEEN US\nRule World Stories | Vertical 9:16 | Cinematic Roblox 3D | ~40 seconds | Faceless\n\nTITLE: I Can See Exactly When A Friendship Ends. Mine Has 2 Days.\n\nSTYLE: Warm school lighting. Glowing blue-white threads, red when low, gold at the end.\nLarge high-contrast captions in the safe zone. Camera move or cut every 2-3 seconds.\n\nCHARACTERS (identical in every shot)\n- MARA (13): dark-brown high ponytail, mustard-yellow hoodie, navy pants, white sneakers,\n  pink-and-teal friendship bracelet on left wrist.\n- ZOE (13): short curly auburn hair, mint-green puffer vest over white tee,\n  matching pink-and-teal bracelet.\n- BOY A: red cap. BOY B: grey hoodie.\n\nVOICES: One narrator voice (Mara): young, hushed, urgent, a small crack in the voice at\nemotional moments. Zoe: softer, shaky when she cries.\n\n-----------------------------------------------------\nSCENE 1: THE NUMBER (HOOK) | 0:00-0:04\nLocation: School hallway, morning.\nShot A (0:00-0:01.5): Extreme close-up of Mara and Zoe holding hands, matching bracelets\nvisible. Whip-zoom into the gap between their hands, where a glowing thread appears with a\npulsing red \"2\".\nShot B (0:01.5-0:04): Medium close-up of Mara, slow push-in. She stares at the number\nwithout blinking. Zoe smiles, but her eyes drift away.\nLighting: Warm hallway light, blue-white thread, red number glow.\nMARA (hushed, urgent): \"I can see exactly when a friendship ends. Mine and Zoe's? Two days.\"\nCaption: MINE AND ZOE'S? TWO DAYS. (\"TWO DAYS\" in red)\nSFX/Music: Low heartbeat tick from frame one, glassy shimmer on the thread, one tense piano\nnote. No intro, no logo.\nTransition: Hard cut to a pull-back reveal.\n\n-----------------------------------------------------\nSCENE 2: THE RULE | 0:04-0:11\nLocation: School hallway, morning, wide view.\nShot A (0:04-0:06): Wide tracking shot of Mara walking. Glowing threads connect pairs of\nstudents, with numbers like 412, 87, 9.\nShot B (0:06-0:08.5): Over-the-shoulder behind Mara. Boy A and Boy B stand with a thread\nreading \"3\".\nShot C (0:08.5-0:11): Close-up of Boy A hiding his phone from Boy B. The thread drops\n2, then 1, then 0 and snaps with a glass crack. The boys walk away in opposite directions.\nExpression: Mara is calm, like she has seen this a hundred times. The boys look guilty\nand suspicious.\nMARA (matter-of-fact): \"Every pair has a glowing number. At zero, the thread breaks.\nAnd it drops fastest when someone's hiding something.\"\nCaptions highlight: AT ZERO, IT BREAKS. / HIDING SOMETHING.\nSFX/Music: Tick on every drop, sharp glass snap at zero, low string drone.\nTransition: Match cut from the snapped thread to Mara's bracelet.\n\n-----------------------------------------------------\nSCENE 3: TRYING EVERYTHING | 0:11-0:18\nLocation: Zoe's bedroom, late afternoon.\nShot A (0:11-0:13): Close-up of Mara handing Zoe a new matching bracelet.\nShot B (0:13-0:15.5): Fast montage, three quick cuts: sleepover pillows, matching hoodies,\na selfie.\nShot C (0:15.5-0:18): Static close-up of the thread, now a flashing red \"1\". Behind it,\nslightly out of focus, half-packed cardboard boxes (do NOT draw attention to them).\nAction: Mara is overly cheerful, trying too hard. Zoe smiles but keeps glancing at her\nphone and the boxes.\nMARA (voice slowing): \"I tried everything. Matching bracelets. Sleepovers. Every day.\nIt only dropped faster.\"\nSFX/Music: Faster ticking, piano speeding up, soft whoosh on the montage cuts.\nTransition: Quick dip to black, then sunset light.\n\n-----------------------------------------------------\nSCENE 4: HOLD ON OR LET GO | 0:18-0:26\nLocation: School front steps, golden hour.\nShot A (0:18-0:20): Wide shot of Mara running to block Zoe on the stairs.\nShot B (0:20-0:23): Shot/reverse-shot close-ups.\nShot C (0:23-0:26): Extreme close-up of the thread at \"1\", thin and fraying. A moving truck\nis faintly visible at the end of the street.\nAction: Mara grips Zoe's sleeve. Zoe gently pulls away.\nMARA (shaking, angry because she is scared): \"Why are you pulling away?\"\nZOE (tired, quiet): \"Why are you holding on so hard?\"\nMARA (whisper narration): \"One day left.\nHold tighter, it frays. Let go, it snaps.\"\nLighting: Long golden shadows, deep red thread.\nSFX/Music: Heartbeat tick grows louder with a dissonant string, then total silence for\nthe final beat.\nTransition: 0.3 seconds of silence, then cut.\n\n-----------------------------------------------------\nSCENE 5: THE TRUTH | 0:26-0:34\nLocation: School front steps, same moment.\nShot A (0:26-0:28): Close-up of Mara releasing Zoe's sleeve and lowering her hands.\nShot B (0:28-0:31): Two-shot, slow push-in.\nShot C (0:31-0:34): Over-the-shoulder behind Zoe as she points to the truck. Cut to the\nnumber sliding down to \"0\" with a white flash.\nMARA (voice breaking, honest): \"I'm not scared of the number. I'm scared you're leaving.\"\nZOE (crying, relieved): \"I'm moving Friday. I didn't know how to tell you.\"\nAction: For the first time, Mara stops holding on. Zoe steps closer and takes Mara's hand.\nMara closes her eyes and waits for the snap.\nLighting: The thread softens from red to white.\nSFX/Music: Ticking stops, soft piano enters, one second of silence at zero.\nTransition: White flash that slowly warms into gold.\n\n-----------------------------------------------------\nSCENE 6: ZERO (PAYOFF + LOOP) | 0:34-0:40\nShot A (0:34-0:36): Close-up of the thread at zero. It does NOT break. It turns gold and\nstretches down the street toward the departing truck.\nShot B (0:36-0:38): Night, Mara's bedroom, on a video call with Zoe. A gold thread glows\nbetween the phone and Mara's hand.\nShot C (0:38-0:40): Extreme close-up of two hands, one on the phone screen and one real,\nframed EXACTLY like Scene 1 Shot A. The gold thread pulses with an infinity symbol.\nExpression: Mara is crying but at peace. Zoe on screen smiles, hugging a pillow.\nMARA (gentle, a smile in her voice): \"It wasn't distance that ends friendships.\nIt was the secret.\"\nSFX/Music: Bright chime as the thread turns gold, piano resolves, faint heartbeat tick in\nthe last half second to lead back into the opening.\nTransition: Seamless loop into Scene 1.\n\n-----------------------------------------------------\nFULL VOICEOVER ONLY\nMARA: I can see exactly when a friendship ends. Mine and Zoe's? Two days.\nMARA: Every pair has a glowing number. At zero, the thread breaks. And it drops fastest\nwhen someone's hiding something.\nMARA: I tried everything. Matching bracelets. Sleepovers. Every day. It only dropped faster.\nMARA: Why are you pulling away?\nZOE: Why are you holding on so hard?\nMARA: One day left. Hold tighter, it frays. Let go, it snaps.\nMARA: I'm not scared of the number. I'm scared you're leaving.\nZOE: I'm moving Friday. I didn't know how to tell you.\nMARA: It wasn't distance that ends friendships. It was the secret.\n\n-----------------------------------------------------\nPUBLISHING\nTITLE: I Can See Exactly When A Friendship Ends. Mine Has 2 Days.\nALT TITLES: Every Friendship Has A Countdown. Mine And Zoe's Said 2\n            There's A Number Between Me And My Best Friend. It Says 2\nDESCRIPTION: Mara can see a glowing number between every pair of people: the days until\ntheir friendship ends. Hers with Zoe says two. #shorts\nHASHTAGS: #shorts #roblox #storytime #supernatural\nPINNED COMMENT: If you could see the number between you and your best friend, would you\nwant to know? 👀",
+ "review": null
+}
