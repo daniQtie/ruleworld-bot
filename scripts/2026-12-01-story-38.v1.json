@@ -1,0 +1,220 @@
+{
+ "id": "2026-12-01-story-38",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Kaito",
+    "role": "Jay - 14yo boy, narrator in orange hoodie",
+    "want": "To understand who the missing fifth member of their squad is",
+    "personality": "Tired, observant, loyal"
+   },
+   {
+    "name": "Hana",
+    "role": "Lena - 14yo girl with long dark braid",
+    "want": "To figure out the mystery behind the chat",
+    "personality": "Warm, talkative, caring"
+   },
+   {
+    "name": "Rex",
+    "role": "Dex - 14yo boy in red beanie and gray hoodie",
+    "want": "To keep the group together",
+    "personality": "Jokey, loyal"
+   },
+   {
+    "name": "Lucy",
+    "role": "Cass - 14yo girl with blonde bob in teal sweater",
+    "want": "To hide the secret of the erased past",
+    "personality": "Nervous, quiet, emotional"
+   },
+   {
+    "name": "Eli",
+    "role": "Finn - 14yo boy with spiky ginger hair in green varsity jacket",
+    "want": "To be remembered by his friends",
+    "personality": "Goofy, cheerful, patient"
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "The Fifth Chair",
+ "hook_text": "THE FIFTH CHAIR",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "The Fifth Chair",
+ "lines": [
+  {
+   "text": "THE SQUAD",
+   "say": "(worried) THE SQUAD",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Jay holds up his phone showing the group chat screen titled THE SQUAD with four active profiles and one un-named gray circle.",
+   "emotions": {
+    "Kaito": "confused",
+    "Hana": "confused",
+    "Rex": "confused",
+    "Lucy": "nervous"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito",
+     "Hana",
+     "Rex",
+     "Lucy"
+    ],
+    "face": "confused",
+    "action": "sit",
+    "camera": "ots",
+    "prop": {
+     "type": "screen",
+     "text": "THE SQUAD"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "confused",
+     "Hana": "confused",
+     "Rex": "confused",
+     "Lucy": "nervous"
+    }
+   }
+  },
+  {
+   "text": "Why did you all forget me?",
+   "say": "(worried) Why did you all forget me?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "A chilling text message appears from the blank gray avatar asking why everyone forgot them.",
+   "emotions": {
+    "Kaito": "shocked",
+    "Hana": "shocked",
+    "Rex": "shocked",
+    "Lucy": "scared"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito",
+     "Hana",
+     "Rex",
+     "Lucy"
+    ],
+    "face": "shocked",
+    "action": "shock",
+    "camera": "close",
+    "prop": {
+     "type": "screen",
+     "text": "Why did you all forget me?"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Kaito": "shocked",
+     "Hana": "shocked",
+     "Rex": "shocked",
+     "Lucy": "scared"
+    }
+   }
+  },
+  {
+   "text": "Why did you all forget me?",
+   "say": "(worried) Why did you all forget me?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "The group freezes in intense shock as Jay narrates the chilling question while Lucy trembles nervously.",
+   "emotions": {
+    "Kaito": "worried",
+    "Lucy": "scared",
+    "Hana": "scared",
+    "Rex": "worried"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito",
+     "Lucy",
+     "Hana",
+     "Rex"
+    ],
+    "face": "worried",
+    "action": "shiver",
+    "camera": "push",
+    "prop": {
+     "type": "screen",
+     "text": "Why did you all forget me?"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Kaito": "worried",
+     "Lucy": "scared",
+     "Hana": "scared",
+     "Rex": "worried"
+    }
+   }
+  }
+ ],
+ "word_count": 14,
+ "est_seconds": 4.1,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "The Fifth Chair #Shorts",
+  "description": "Four friends notice a mysterious fifth chair and a blank gray circle in their group chat. Will they remember the friend they lost before it is too late?\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "roblox",
+   "animation",
+   "mystery",
+   "drama",
+   "storytime",
+   "robloxstory",
+   "cinematic",
+   "shortfilm",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "Title: The Fifth Chair\n\nCharacters:\nJay - 14-year-old boy, messy black hair, orange hoodie, blue jeans, white sneakers, tired but observant eyes. Narrator of the story.\nLena - 14-year-old girl, long dark braid, purple jacket, black leggings, silver sneakers. Warm, talkative.\nDex - 14-year-old boy, red beanie, gray hoodie, cargo pants, black sneakers. Jokey, loyal.\nCass - 14-year-old girl, short blonde bob, teal sweater, white skirt, brown boots. Nervous, quiet, never looks at the fifth chair.\nFinn - 14-year-old boy, spiky ginger hair, freckles, green varsity jacket, huge goofy grin. Appears only in the final scene. His green jacket hangs on the fifth chair from Scene 1 (nobody mentions it).\n\nVisual Style:\nCinematic Roblox 3D animation.\nVertical 9:16.\nRecognizable blocky Roblox characters with detailed clothing, expressive faces, realistic lighting and smooth animation.\nMaintain identical character appearances in every scene.\nCold gray-blue shadows, glowing white phone-screen light, warm golden memory effects in the final scene.\nOne consistent young male English narrator (Jay). Character lines are spoken in each character's own voice.\nEvery spoken sentence must be delivered exactly as written.\n\nScene 1 (0:00-0:05):\nLocation: School cafeteria, Maple Ridge High.\nTime: Lunch break, 12 PM.\nShow one round table with exactly five chairs. Jay, Lena, Dex and Cass sit in four of them, laughing and eating.\nThe fifth chair stays empty, pulled slightly out. A green varsity jacket hangs on its back.\nCass keeps her eyes down and never looks at the empty chair.\nCamera: Fast push-in on the table, then a slow orbit showing the empty chair, then a close-up of Cass avoiding it.\nLighting: Cool gray-blue cafeteria light with a soft cold glow on the empty chair.\nMood: Ordinary but quietly wrong.\nSFX: Low cafeteria murmur, then one deep cinematic hum.\n\nNarrator: There are four of us. But our table has always had five chairs.\n\nScene 2 (0:05-0:11):\nLocation: Same cafeteria table.\nTime: Same day, after school.\nJay holds up his phone. The screen shows a group chat named \"THE SQUAD\" with five members.\nFour members have names and profile photos. The fifth is only a blank gray circle with no name.\nThe other three lean in, confused. Lena frowns. Dex stops chewing.\nCamera: Over-the-shoulder shot of Jay's phone, then extreme close-up of the gray circle.\nLighting: Phone-screen white glow on the faces, dark blue shadows around them.\nMood: Strange, uneasy.\nSFX: Soft message notification, then a faint static crackle.\n\nNarrator: Last night, our group chat showed five members. The fifth was just a gray circle.\n\nScene 3 (0:11-0:16):\nLocation: Same table, close to the phones.\nTime: Same afternoon.\nA new message appears from the gray circle. Big white text on screen: \"Why did you all forget me?\"\nEveryone freezes. Cass's hand starts shaking and she grips her sleeve.\nCamera: Close-up of the message on the phone, then a quick pan across four shocked faces.\nLighting: Phone glow flickers, shadows deepen around Cass.\nMood: Shock, fear.\nSFX: Sharp message ping, then a cold whoosh.\n\nNarrator: Then it sent one message: \"Why did you all forget me?\"\n\nScene 4 (0:16-0:22):\nLocation: School hallway, photo wall.\nTime: Same afternoon.\nJay walks along a wall of group photos of the four friends.\nIn every photo, someone's arm is wrapped around an empty space. The gap sits right beside Jay.\nJay lifts his own arm and holds it out, as if around an invisible shoulder.\nCamera: Slow tracking shot along the photos, then a close-up of an arm around nothing.\nLighting: Pale gray hallway light, one flickering ceiling lamp.\nMood: Eerie, heartbreaking.\nSFX: Slow ticking clock and low strings.\n\nNarrator: In every photo, someone's arm was around nothing.\n\nScene 5 (0:22-0:30):\nLocation: Back at the cafeteria table, now empty of other students.\nTime: Late afternoon, long shadows.\nThe four friends sit and try to say a name. Lena's mouth moves but no sound comes out. Dex clutches his head.\nCass finally stands up, tears in her eyes, staring at the fifth chair for the first time.\nCamera: Slow circling\nshot around the table, then a close-up of Cass's face.\nLighting: Cold blue light fading, a faint warm gold glow starting around the fifth chair.\nMood: Painful, emotional.\nSFX: Wind, then a soft heartbeat.\n\nNarrator: We tried to remember the name, but it kept slipping away.\nCass: Last year, I wished away the worst day of my life. He was in it.\n\nScene 6 (0:30-0:38):\nLocation: Cafeteria table.\nTime: Golden hour, warm light through the windows.\nJay pulls out the fifth chair and sits the green jacket gently on it. Lena and Dex lean in. Cass wipes her tears.\nJay's phone lights up. The gray circle turns into a smiling photo of Finn.\nFinn appears faintly in the fifth chair, fading from transparent to solid, grinning.\nCamera: Close-up of the phone, then a wide shot of all five at the table.\nLighting: Warm golden glow filling the whole frame, soft lens flare.\nMood: Heartwarming, emotional, magical.\nSFX: Soft magical chime, then gentle piano.\n\nNarrator: We pulled out the fifth chair. And the gray circle lit up.\nFinn: Took you long enough.\nNarrator: Some people don't disappear. They wait for you to remember.",
+ "review": null
+}
