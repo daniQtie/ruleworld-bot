@@ -1,0 +1,332 @@
+{
+ "id": "2026-12-02-story-44",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Kaito",
+    "role": "Jay - 15 year old Roblox boy",
+    "want": "To understand why the lost-and-found has items he hasn't lost yet.",
+    "personality": "Curious, slightly sarcastic, easily terrified."
+   },
+   {
+    "name": "Marcus",
+    "role": "Future Jay - Trauma-worn older Jay",
+    "want": "To warn his past self and alter the timeline.",
+    "personality": "Exhausted, determined, traumatized."
+   },
+   {
+    "name": "Teacher",
+    "role": "School Staff - Middle-aged female staff member",
+    "want": "To manage the school lost-and-found room.",
+    "personality": "Stern, quiet, strict."
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "The Lost and Found Knows My Future",
+ "hook_text": "MY FUTURE WARNING",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "The Lost and Found Knows My Future",
+ "lines": [
+  {
+   "text": "At school, the lost-and-found returned my watch. The problem? I hadn't lost it yet. The tag said... TOMORROW.",
+   "say": "(worried) At school, the lost-and-found returned my watch. The problem? I hadn't lost it yet. The tag said... TOMORROW.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Kaito enters the dusty lost-and-found room and finds his wristwatch on a shelf with a tag reading TOMORROW.",
+   "emotions": {
+    "Kaito": "confused"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "confused",
+    "action": "pickup",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "TOMORROW"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "confused"
+    }
+   }
+  },
+  {
+   "text": "The next day, my headphones appeared. Then my backpack. Every item came with a warning.",
+   "say": "(worried) The next day, my headphones appeared. Then my backpack. Every item came with a warning.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Kaito discovers his headphones and backpack placed neatly on the shelf next to cryptic handwritten tags.",
+   "emotions": {
+    "Kaito": "surprised"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "surprised",
+    "action": "talk",
+    "camera": "push",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "surprised"
+    }
+   }
+  },
+  {
+   "text": "Don't go back for your bag.",
+   "say": "(worried) Don't go back for your bag.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Kaito stares at a warning tag taped to his bag telling him never to return for it.",
+   "emotions": {
+    "Kaito": "worried"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "worried",
+    "action": "think",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "DON'T GO BACK"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "worried"
+    }
+   }
+  },
+  {
+   "text": "The last note said, 'At 3:17, leave your bag. Don't turn back.' I thought it was a prank.",
+   "say": "(nervous) The last note said, 'At 3:17, leave your bag. Don't turn back.' I thought it was a prank.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "goal",
+   "scene": "Kaito walks toward his classroom as the wall clock ticks ominously toward 3:17 PM.",
+   "emotions": {
+    "Kaito": "nervous"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "nervous",
+    "action": "walk",
+    "camera": "follow",
+    "prop": {
+     "type": "number",
+     "text": "3:17 PM"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "nervous"
+    }
+   }
+  },
+  {
+   "text": "The ceiling collapsed exactly where my backpack was. I ran outside... then checked the security footage.",
+   "say": "(nervous) The ceiling collapsed exactly where my backpack was. I ran outside... then checked the security footage.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "Heavy concrete ceiling debris crashes down right where Kaito dropped his backpack as he narrowly flees.",
+   "emotions": {
+    "Kaito": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "scared",
+    "action": "run",
+    "camera": "wide",
+    "prop": {
+     "type": "crack",
+     "text": "CRASH"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "whip",
+    "faces": {
+     "Kaito": "scared"
+    }
+   }
+  },
+  {
+   "text": "The person leaving the notes... was me. Older. Covered in dust. And he mouthed three words...",
+   "say": "(worried) The person leaving the notes... was me. Older. Covered in dust. And he mouthed three words...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Kaito reviews the security monitor footage and spots an older, dusty version of himself leaving the warning tags.",
+   "emotions": {
+    "Kaito": "shocked",
+    "Marcus": "neutral"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito",
+     "Marcus"
+    ],
+    "face": "shocked",
+    "action": "talk",
+    "camera": "ots",
+    "prop": {
+     "type": "screen",
+     "text": "CAM 02"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Kaito": "shocked",
+     "Marcus": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Next time, run.",
+   "say": "(confident) Next time, run.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Future Kaito turns directly to look into the security camera lens and mouths his final terrifying command.",
+   "emotions": {
+    "Marcus": "determined"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Marcus"
+    ],
+    "face": "determined",
+    "action": "talk",
+    "camera": "close",
+    "board": "",
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Marcus": "determined"
+    }
+   }
+  }
+ ],
+ "word_count": 92,
+ "est_seconds": 27.1,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "The Lost and Found Knows My Future #Shorts",
+  "description": "A teenage boy discovers items in his school's lost-and-found room tagged before he even loses them.\nWhen a catastrophic ceiling collapse occurs, security footage reveals a haunting truth about who left the notes.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "roblox",
+   "horror",
+   "supernatural",
+   "scary",
+   "cinematic",
+   "timetravel",
+   "animation",
+   "mystery",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "THE LOST AND FOUND KNOWS MY FUTURE\nVIDEO SETTINGS\n- Duration: 38–40 seconds\n- Format: Vertical 9:16, 1080×1920\n- Style: Cinematic Roblox 3D supernatural horror\n- Language: English\n- Narration: First-person male, natural American accent\n- No reference images. Generate everything from text descriptions.\nCHARACTER DESIGNS\nJAY (Main Character): 15-year-old Roblox boy, light skin, messy black hair, dark brown eyes, dark gray hoodie, black pants, white sneakers, slim build. Curious and slightly sarcastic, later terrified.\n\nFUTURE JAY: Identical face, hair, and clothing to Jay, but with torn, dusty clothes, a pale exhausted face, and a small cut above his eyebrow. Must look exactly like an older, traumatized version of Jay.\n\nSCHOOL STAFF: Middle-aged female staff member, brown hair tied in a bun, beige cardigan, black trousers.\n\nMaintain identical character designs throughout.\nSCENE 1 — THE HOOK (0:00–0:07)\nNARRATOR (curious, mysterious):\n\n\"At school, the lost-and-found returned my watch. The problem? I hadn't lost it yet. The tag said... TOMORROW.\"\n\nVISUAL:\n- Jay enters a dusty school lost-and-found room.\n- He finds his missing-looking wristwatch on a shelf.\n- Close-up of a tag attached to it: TOMORROW.\n- Jay looks confused.\nSFX: Subtle ticking clock and eerie ambience.\nSCENE 2 — THE WARNINGS (0:07–0:14)\nNARRATOR:\n\n\"The next day, my headphones appeared. Then my backpack. Every item came with a warning.\"\n\nVISUAL:\n- Jay discovers his headphones on the shelf.\n- Another shot reveals his backpack.\n- Each object has a handwritten tag.\n- His expression changes from curiosity to fear.\nPHONE/NOTE TEXT:\n\"Don't go back for your bag.\"\nSCENE 3 — 3:17 PM (0:14–0:23)\nNARRATOR (tense):\n\n\"The last note said, 'At 3:17, leave your bag. Don't turn back.' I thought it was a prank.\"\n\nVISUAL:\n- Close-up of a school clock showing 3:16.\n- Jay walks toward his classroom.\n- His backpack falls near the doorway.\n- The clock changes to 3:17.\n- A loud cracking sound comes from above.\nSFX: Ticking clock, sudden structural cracking.\nSCENE 4 — THE DISASTER (0:23–0:31)\nNARRATOR (frightened):\n\n\"The ceiling collapsed exactly where my backpack was. I ran outside... then checked the security footage.\"\n\nVISUAL:\n- Massive ceiling debris crashes into the classroom.\n- Jay narrowly escapes.\n- Cut to him watching the school's security monitor.\n- The footage shows someone entering the lost-and-found room.\nSFX: Heavy crash followed by eerie silence.\nSCENE 5 — THE CRAZY TWIST (0:31–0:40)\nNARRATOR (shocked, whispering):\n\n\"The person leaving the notes... was me. Older. Covered in dust. And he mouthed three words...\"\n\nVISUAL:\n- Security footage zooms toward FUTURE JAY.\n- He places another warning tag on the shelf.\n- He looks directly into the security camera.\n- His lips move slowly.\nFUTURE JAY (whispering):\n\n\"Next time, run.\"\n\nFINAL SHOT:\n- Jay slowly turns toward the lost-and-found room.\n- A shadow stands behind the glass door.\n- Hard cut to black.\nSFX: Distorted heartbeat and sudden silence.\nGLOBAL PRODUCTION RULES\n- Maintain identical character faces, outfits, hairstyles, and proportions.\n- Future Jay must be visually recognizable as Jay.\n- Use expressive Roblox facial animation and natural body movements.\n- Cinematic close-ups, tracking shots, and smooth transitions.\n- Cold blue-gray lighting with subtle shadows.\n- Make the handwritten warning tags clearly readable.\n- Avoid excessive particles and unnecessary camera shake.\n- Natural lip-sync for dialogue.\n- Narration must sound emotional and human, never robotic.\n- Subtitles: bold white with black outline; highlight important words in red or yellow. Keep readable on mobile.\n- No reference images required.",
+ "review": null
+}
