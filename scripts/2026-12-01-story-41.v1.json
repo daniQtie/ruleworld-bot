@@ -1,0 +1,528 @@
+{
+ "id": "2026-12-01-story-41",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Marcus",
+    "role": "Jay, the main narrator trying to figure out the mystery",
+    "want": "To understand who the fifth person in their group chat is",
+    "personality": "Observant, cautious, easily unsettled"
+   },
+   {
+    "name": "Kaito",
+    "role": "Alex, Jay's friend holding a hidden guilt",
+    "want": "To unburden his conscience from a past wish",
+    "personality": "Emotional, regretful, vulnerable"
+   },
+   {
+    "name": "Eli",
+    "role": "Group friend sitting at the table",
+    "want": "To hang out with friends peacefully",
+    "personality": "Quiet, easily scared"
+   },
+   {
+    "name": "Mason",
+    "role": "Group friend examining the photos",
+    "want": "To make sense of the strange messages",
+    "personality": "Skeptical, nervous"
+   },
+   {
+    "name": "Stranger",
+    "role": "The forgotten Fifth Friend lingering in memory",
+    "want": "To be remembered by his old friends",
+    "personality": "Eerie, patient, persistent"
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "The Fifth Chair",
+ "hook_text": "THE FIFTH CHAIR",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "The Fifth Chair",
+ "lines": [
+  {
+   "text": "There are five people in our group chat. But there are only four of us.",
+   "say": "(worried) There are five people in our group chat. But there are only four of us.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Jay looks closely at his phone screen showing five members in a chat where only four exist.",
+   "emotions": {
+    "Marcus": "confused"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Marcus"
+    ],
+    "face": "confused",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "screen",
+     "text": "5 Members"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Marcus": "confused"
+    }
+   }
+  },
+  {
+   "text": "Then someone texted... 'Why did you all forget me?'",
+   "say": "(worried) Then someone texted... 'Why did you all forget me?'",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "A mysterious text appears from a blank gray avatar asking why everyone forgot them.",
+   "emotions": {
+    "Marcus": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Marcus"
+    ],
+    "face": "shocked",
+    "action": "shock",
+    "camera": "push",
+    "prop": {
+     "type": "screen",
+     "text": "Why did you all forget me?"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Marcus": "shocked"
+    }
+   }
+  },
+  {
+   "text": "At lunch, I noticed something weird. Our table had five chairs... but we always sat four.",
+   "say": "(nervous) At lunch, I noticed something weird. Our table had five chairs... but we always sat four.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "At lunch, Jay and his three friends watch an empty fifth chair slowly scrape backward by itself.",
+   "emotions": {
+    "Marcus": "scared",
+    "Kaito": "nervous",
+    "Eli": "shocked",
+    "Mason": "confused"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Marcus",
+     "Kaito",
+     "Eli",
+     "Mason"
+    ],
+    "face": "scared",
+    "action": "sit",
+    "camera": "wide",
+    "prop": {
+     "type": "screen",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Marcus": "scared",
+     "Kaito": "nervous",
+     "Eli": "shocked",
+     "Mason": "confused"
+    }
+   }
+  },
+  {
+   "text": "Then we checked our old photos. Every picture had an empty space... like someone had been erased.",
+   "say": "(worried) Then we checked our old photos. Every picture had an empty space... like someone had been erased.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Jay scrolls through old group photos, revealing unnatural empty gaps beside the group.",
+   "emotions": {
+    "Marcus": "worried",
+    "Kaito": "scared"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Marcus",
+     "Kaito"
+    ],
+    "face": "worried",
+    "action": "think",
+    "camera": "close",
+    "prop": {
+     "type": "screen",
+     "text": "Group Photo"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Marcus": "worried",
+     "Kaito": "scared"
+    }
+   }
+  },
+  {
+   "text": "The stranger sent another message. An inside joke only our closest friend could know.",
+   "say": "(nervous) The stranger sent another message. An inside joke only our closest friend could know.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "The four friends crowd around the phone as another intimate text message arrives.",
+   "emotions": {
+    "Marcus": "scared",
+    "Kaito": "nervous",
+    "Eli": "worried",
+    "Mason": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Marcus",
+     "Kaito",
+     "Eli",
+     "Mason"
+    ],
+    "face": "scared",
+    "action": "talk",
+    "camera": "ots",
+    "prop": {
+     "type": "screen",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Marcus": "scared",
+     "Kaito": "nervous",
+     "Eli": "worried",
+     "Mason": "scared"
+    }
+   }
+  },
+  {
+   "text": "Remember the treehouse? You promised you'd never leave me.",
+   "say": "(worried) Remember the treehouse? You promised you'd never leave me.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "The screen displays a message about a promised treehouse while the profile image flickers.",
+   "emotions": {
+    "Marcus": "shocked",
+    "Kaito": "sob",
+    "Eli": "scared",
+    "Mason": "thinking"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Marcus",
+     "Kaito",
+     "Eli",
+     "Mason"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "eye",
+    "prop": {
+     "type": "screen",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Marcus": "shocked",
+     "Kaito": "sob",
+     "Eli": "scared",
+     "Mason": "thinking"
+    }
+   }
+  },
+  {
+   "text": "Then Alex started crying. He remembered everything.",
+   "say": "(sad) Then Alex started crying. He remembered everything.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Alex breaks down crying as the suppressed memory suddenly comes rushing back.",
+   "emotions": {
+    "Kaito": "sob",
+    "Marcus": "shocked"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Kaito",
+     "Marcus"
+    ],
+    "face": "sob",
+    "action": "cry",
+    "camera": "close",
+    "prop": {
+     "type": "screen",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "sob",
+     "Marcus": "shocked"
+    }
+   }
+  },
+  {
+   "text": "It was me... I wished that day would disappear. I didn't know it would take him too.",
+   "say": "(sad) It was me... I wished that day would disappear. I didn't know it would take him too.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "Alex tearfully confesses his regretful wish while a vision shows the fifth friend vanishing.",
+   "emotions": {
+    "Kaito": "sob",
+    "Marcus": "sad",
+    "Eli": "sad",
+    "Mason": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Kaito",
+     "Marcus",
+     "Eli",
+     "Mason"
+    ],
+    "face": "sob",
+    "action": "talk",
+    "camera": "low",
+    "prop": {
+     "type": "screen",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "whip",
+    "faces": {
+     "Kaito": "sob",
+     "Marcus": "sad",
+     "Eli": "sad",
+     "Mason": "sad"
+    }
+   }
+  },
+  {
+   "text": "Took you long enough.",
+   "say": "(worried) Took you long enough.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "The profile picture reveals a smiling Roblox figure alongside a final chilling text message.",
+   "emotions": {
+    "Marcus": "shocked",
+    "Kaito": "scared",
+    "Eli": "shocked",
+    "Mason": "scared",
+    "Stranger": "smirk"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Marcus",
+     "Kaito",
+     "Eli",
+     "Mason",
+     "Stranger"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "push",
+    "prop": {
+     "type": "screen",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Marcus": "shocked",
+     "Kaito": "scared",
+     "Eli": "shocked",
+     "Mason": "scared",
+     "Stranger": "smirk"
+    }
+   }
+  },
+  {
+   "text": "Some people don't disappear... they wait for you to remember.",
+   "say": "(nervous) Some people don't disappear... they wait for you to remember.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "The camera pans to the fifth chair where a dark shadowy figure is now sitting in silence.",
+   "emotions": {
+    "Marcus": "scared",
+    "Kaito": "scared",
+    "Stranger": "neutral"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Marcus",
+     "Kaito",
+     "Stranger"
+    ],
+    "face": "scared",
+    "action": "sit",
+    "camera": "pull",
+    "prop": {
+     "type": "screen",
+     "text": ""
+    },
+    "board": "",
+    "monster": [
+     "Stranger"
+    ],
+    "trans": "cut",
+    "faces": {
+     "Marcus": "scared",
+     "Kaito": "scared",
+     "Stranger": "neutral"
+    }
+   }
+  }
+ ],
+ "word_count": 118,
+ "est_seconds": 34.7,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "The Fifth Chair #Shorts",
+  "description": "Jay and his friends notice a strange fifth member in their group chat. As forgotten memories resurface, a terrifying truth about an empty chair is revealed.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "roblox horror",
+   "psychological horror",
+   "short story",
+   "the fifth chair",
+   "creepy text",
+   "cinematic roblox",
+   "horror animation",
+   "mystery",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "THE FIFTH CHAIR\nDuration: 38–40 seconds\nStyle: Cinematic Roblox 3D Psychological Horror\nFormat: Vertical 9:16\nNarration: First-person male, suspenseful and emotional\nSetting: Modern American middle school\nSCENE 1 — THE HOOK (0:00–0:06)\nNARRATOR (confused, urgent):\n\n\"There are five people in our group chat. But there are only four of us. Then someone texted... 'Why did you all forget me?'\"\n\nVISUAL:\n- Extreme close-up of Jay's phone.\n- Group chat displays FIVE MEMBERS.\n- Four familiar profile pictures and one blank gray circle.\n- A new message suddenly appears.\n- Jay's eyes widen.\nSFX: Phone notification + eerie digital glitch.\nSCENE 2 — THE FIFTH CHAIR (0:06–0:12)\nNARRATOR:\n\n\"At lunch, I noticed something weird. Our table had five chairs... but we always sat four.\"\n\nVISUAL:\n- Four friends sitting in the cafeteria.\n- One empty chair slowly moves backward by itself.\n- Jay stares at it.\n- His friends look confused.\nSFX: Chair scraping across the floor.\nSCENE 3 — THE MISSING MEMORY (0:12–0:20)\nNARRATOR (tense):\n\n\"Then we checked our old photos. Every picture had an empty space... like someone had been erased.\"\n\nVISUAL:\n- Jay scrolls through old group photos.\n- Four friends pose together.\n- An unnatural empty gap appears beside them.\n- Camera slowly zooms into the missing space.\nSFX: Distorted camera shutter + low rumble.\nSCENE 4 — THE MESSAGE (0:20–0:27)\nNARRATOR (frightened):\n\n\"The stranger sent another message. An inside joke only our closest friend could know.\"\n\nPHONE MESSAGE:\n\n\"Remember the treehouse? You promised you'd never leave me.\"\n\nVISUAL:\n- All four friends stare at the phone.\n- One suddenly whispers a name.\n- He freezes, unable to remember it.\n- The blank gray profile picture begins flickering.\nSCENE 5 — THE CONFESSION (0:27–0:34)\nNARRATOR (shocked):\n\n\"Then Alex started crying. He remembered everything.\"\n\nALEX (shaking):\n\n\"It was me... I wished that day would disappear. I didn't know it would take him too.\"\n\nVISUAL:\n- Close-up of Alex crying.\n- Brief flashback of five friends laughing together.\n- The fifth friend suddenly fades from the memory.\nSFX: Soft heartbeat + reversed whisper.\nSCENE 6 — THE ENDING (0:34–0:40)\nVISUAL:\n- The four friends slowly pull out the fifth chair.\n- Nobody speaks.\n- The blank gray profile picture suddenly reveals a smiling Roblox character.\n- One final message appears.\nFIFTH FRIEND (TEXT MESSAGE):\n\n\"Took you long enough.\"\n\nNARRATOR (quiet, emotional):\n\n\"Some people don't disappear... they wait for you to remember.\"\n\nVISUAL:\n- Cut to the fifth chair.\n- A shadowy figure is now sitting there.\n- Hard cut to black.\nSFX: Single notification sound. Silence.",
+ "review": null
+}
