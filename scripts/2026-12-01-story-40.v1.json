@@ -1,0 +1,473 @@
+{
+ "id": "2026-12-01-story-40",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Eli",
+    "role": "Theo, boy who hears thoughts",
+    "want": "To understand why his mother's mind is completely silent.",
+    "personality": "Observant, sensitive, and emotionally searching."
+   },
+   {
+    "name": "Mom",
+    "role": "Theo's mother",
+    "want": "To shield her son from cruelty with silent love.",
+    "personality": "Gentle, self-sacrificing, and warm."
+   },
+   {
+    "name": "Rex",
+    "role": "School bully",
+    "want": "To intimidate and mock Theo.",
+    "personality": "Hostile, sneering, and cold."
+   },
+   {
+    "name": "Leo",
+    "role": "Classmate passing by",
+    "want": "To navigate the school day peacefully.",
+    "personality": "Casual and calm."
+   },
+   {
+    "name": "Lucy",
+    "role": "Friendly classmate",
+    "want": "To be polite around school.",
+    "personality": "Mild and pleasant."
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "I Can Hear Everyone's Thoughts Except My Mom",
+ "hook_text": "MOM'S SILENT MIND",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "I Can Hear Everyone's Thoughts Except My Mom",
+ "lines": [
+  {
+   "text": "I can hear everyone's thoughts. My teacher's, my bully's, even my best friend's. But my mom's mind... is completely silent.",
+   "say": "(worried) I can hear everyone's thoughts. My teacher's, my bully's, even my best friend's. But my mom's mind... is completely silent.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Eli walks down the crowded school corridor hearing endless whispers while picturing his silent mother.",
+   "emotions": {
+    "Eli": "confused",
+    "Leo": "neutral"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Eli",
+     "Leo"
+    ],
+    "face": "confused",
+    "action": "walk",
+    "camera": "follow",
+    "trans": "cut",
+    "faces": {
+     "Eli": "confused",
+     "Leo": "neutral"
+    }
+   }
+  },
+  {
+   "text": "At home, I tested her. I dropped a plate, shouted her name... nothing. Just her humming.",
+   "say": "(worried) At home, I tested her. I dropped a plate, shouted her name... nothing. Just her humming.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "In the kitchen, Eli drops a ceramic plate to test his mother's reaction while she hums peacefully.",
+   "emotions": {
+    "Eli": "worried",
+    "Mom": "happy"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Eli",
+     "Mom"
+    ],
+    "face": "worried",
+    "action": "point",
+    "camera": "eye",
+    "prop": {
+     "type": "crack",
+     "text": "shattered plate"
+    },
+    "trans": "flash",
+    "faces": {
+     "Eli": "worried",
+     "Mom": "happy"
+    }
+   }
+  },
+  {
+   "text": "Careful, sweet pea.",
+   "say": "(happy) Careful, sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Mom calmly sweeps up the ceramic shards and gently pats Eli on the cheek with a tender smile.",
+   "emotions": {
+    "Mom": "happy",
+    "Eli": "confused"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mom",
+     "Eli"
+    ],
+    "face": "happy",
+    "action": "pickup",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mom": "happy",
+     "Eli": "confused"
+    }
+   }
+  },
+  {
+   "text": "Then I noticed something strange. Every kind thought I heard ended with the same words... 'Sweet pea.'",
+   "say": "(worried) Then I noticed something strange. Every kind thought I heard ended with the same words... 'Sweet pea.'",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Back in the hallway, Eli freezes in his tracks as he realizes a bizarre pattern across all the thoughts.",
+   "emotions": {
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Eli"
+    ],
+    "face": "shocked",
+    "action": "think",
+    "camera": "push",
+    "trans": "zoom",
+    "faces": {
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "He's a good kid... sweet pea.",
+   "say": "(happy) He's a good kid... sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Leo smiles as he passes by Eli, radiating an unnaturally gentle repeating phrase in Eli's head.",
+   "emotions": {
+    "Leo": "happy",
+    "Eli": "nervous"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Leo",
+     "Eli"
+    ],
+    "face": "happy",
+    "action": "walk",
+    "camera": "ots",
+    "trans": "cut",
+    "faces": {
+     "Leo": "happy",
+     "Eli": "nervous"
+    }
+   }
+  },
+  {
+   "text": "Hope he's having a good day... sweet pea.",
+   "say": "(happy) Hope he's having a good day... sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Lucy passes Eli near the lockers with the exact same repetitive voice echoing behind her eyes.",
+   "emotions": {
+    "Lucy": "happy",
+    "Eli": "worried"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Lucy",
+     "Eli"
+    ],
+    "face": "happy",
+    "action": "wave",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Lucy": "happy",
+     "Eli": "worried"
+    }
+   }
+  },
+  {
+   "text": "I confronted my bully. But for the first time, I heard what he REALLY thought.",
+   "say": "(nervous) I confronted my bully. But for the first time, I heard what he REALLY thought.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Eli confronts Rex in front of the lockers, watching Rex's fake smile suddenly drop into malice.",
+   "emotions": {
+    "Eli": "scared",
+    "Rex": "angry"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Eli",
+     "Rex"
+    ],
+    "face": "scared",
+    "action": "shiver",
+    "camera": "dutch",
+    "trans": "flash",
+    "faces": {
+     "Eli": "scared",
+     "Rex": "angry"
+    }
+   }
+  },
+  {
+   "text": "Nobody actually likes you.",
+   "say": "(confident) Nobody actually likes you.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Rex glares down at Eli as his genuine, hateful thought finally punches through the psychic silence.",
+   "emotions": {
+    "Rex": "smirk",
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Rex",
+     "Eli"
+    ],
+    "face": "smirk",
+    "action": "talk",
+    "camera": "close",
+    "trans": "zoom",
+    "faces": {
+     "Rex": "smirk",
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "Then I understood... I was never hearing their thoughts. Mom had been replacing them with kindness all along.",
+   "say": "(sad) Then I understood... I was never hearing their thoughts. Mom had been replacing them with kindness all along.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "A flashback shows young Eli crying as Mom wraps him in a warm hug, whispering softly to shield him.",
+   "emotions": {
+    "Mom": "sad",
+    "Eli": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "night",
+    "mood": "sad",
+    "cast": [
+     "Mom",
+     "Eli"
+    ],
+    "face": "sad",
+    "action": "hug",
+    "camera": "push",
+    "trans": "flash",
+    "faces": {
+     "Mom": "sad",
+     "Eli": "sob"
+    }
+   }
+  },
+  {
+   "text": "Be brave, sweet pea.",
+   "say": "(sad) Be brave, sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Eli pushes open the front door of home and finds Mom standing there with a loving gaze.",
+   "emotions": {
+    "Eli": "sob",
+    "Mom": "happy"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Eli",
+     "Mom"
+    ],
+    "face": "sob",
+    "action": "still",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Eli": "sob",
+     "Mom": "happy"
+    }
+   }
+  },
+  {
+   "text": "She wasn't hiding a secret... She was my whole world's kindness.",
+   "say": "(sad) She wasn't hiding a secret... She was my whole world's kindness.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Eli runs into Mom's embrace as tears stream down his face, surrounded by warm fading light.",
+   "emotions": {
+    "Eli": "sob",
+    "Mom": "happy"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "sunset",
+    "mood": "win",
+    "cast": [
+     "Eli",
+     "Mom"
+    ],
+    "face": "sob",
+    "action": "hug",
+    "camera": "pull",
+    "trans": "fade",
+    "faces": {
+     "Eli": "sob",
+     "Mom": "happy"
+    }
+   }
+  }
+ ],
+ "word_count": 122,
+ "est_seconds": 35.9,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "I Can Hear Everyone's Thoughts Except My Mom #Shorts",
+  "description": "Theo can read every mind in school, but his mother's mind stays utterly silent. When the truth behind the voices breaks through, everything changes.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "roblox",
+   "robloxstory",
+   "robloxanimation",
+   "mindreader",
+   "mystery",
+   "horror",
+   "emotional",
+   "twist",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "I CAN HEAR EVERYONE'S THOUGHTS. EXCEPT MY MOM.\nDuration: 35–40 seconds\nStyle: Cinematic Roblox 3D Horror + Emotional Mystery\nNarration: First-person male, emotional and suspenseful\nFormat: Vertical 9:16\nSCENE 1 — THE HOOK (0:00–0:06)\nNARRATOR (curious, mysterious):\n\n\"I can hear everyone's thoughts. My teacher's, my bully's, even my best friend's. But my mom's mind... is completely silent.\"\n\nVISUAL:\n- Theo walks through a busy school hallway.\n- Students pass by him.\n- Subtle whispers surround him as he looks at different people.\n- Cut to his mother smiling silently at home.\nSFX: Faint overlapping whispers.\nSCENE 2 — SOMETHING IS WRONG (0:06–0:13)\nNARRATOR:\n\n\"At home, I tested her. I dropped a plate, shouted her name... nothing. Just her humming.\"\n\nVISUAL:\n- Theo deliberately drops a ceramic plate.\n- It shatters on the floor.\n- His mother calmly picks up the pieces.\n- She smiles and gently touches his cheek.\n- Theo looks confused.\nMOM (softly):\n\n\"Careful, sweet pea.\"\nSCENE 3 — THE CLUE (0:13–0:20)\nNARRATOR (suspicious):\n\n\"Then I noticed something strange. Every kind thought I heard ended with the same words... 'Sweet pea.'\"\n\nVISUAL:\n- Quick shots of classmates smiling at Theo.\n- A thought whisper appears: \"He's a good kid... sweet pea.\"\n- Another whisper: \"Hope he's having a good day... sweet pea.\"\n- Theo suddenly stops walking.\nSFX: Whispers distort and fade.\nSCENE 4 — THE TRUTH (0:20–0:28)\nNARRATOR (shocked):\n\n\"I confronted my bully. But for the first time, I heard what he REALLY thought.\"\n\nBULLY'S THOUGHT (cruel whisper):\n\n\"Nobody actually likes you.\"\n\nVISUAL:\n- The bully's friendly smile disappears.\n- His face turns cold.\n- Theo steps backward, horrified.\n- The hallway lights flicker.\nSCENE 5 — THE TWIST (0:28–0:34)\nNARRATOR (emotional, slowly realizing):\n\n\"Then I understood... I was never hearing their thoughts. Mom had been replacing them with kindness all along.\"\n\nVISUAL:\n- Flashback of young Theo crying.\n- His mother hugs him and whispers into his ear.\n- Her lips move as the familiar kind whispers echo.\n- Cut to present-day Theo standing alone.\nSCENE 6 — THE ENDING (0:34–0:39)\nVISUAL:\n- Theo opens the front door.\n- His mother stands inside, waiting.\n- He hears her voice inside his head for the first time.\nMOM (gentle whisper):\n\n\"Be brave, sweet pea.\"\n\nNARRATOR (heartbroken):\n\n\"She wasn't hiding a secret... She was my whole world's kindness.\"\n\nSFX: Soft piano note. Fade to black.",
+ "review": null
+}
