@@ -1,0 +1,467 @@
+{
+ "id": "2026-12-01-story-40",
+ "version": 2,
+ "story": {
+  "characters": [
+   {
+    "name": "Kaito",
+    "role": "Theo, boy who hears everyone's thoughts",
+    "want": "to understand why his mother's thoughts are completely silent",
+    "personality": "sensitive, curious, and deeply emotional"
+   },
+   {
+    "name": "Mom",
+    "role": "Theo's mother",
+    "want": "to shield her child from cruel reality through love",
+    "personality": "gentle, devoted, and unconditionally loving"
+   },
+   {
+    "name": "Rex",
+    "role": "School bully",
+    "want": "to break Kaito's spirit with bitter words",
+    "personality": "cold, hostile, and resentful"
+   },
+   {
+    "name": "Mia",
+    "role": "Kind classmate",
+    "want": "to pass by peacefully in school",
+    "personality": "cheerful and pleasant"
+   },
+   {
+    "name": "Ollie",
+    "role": "School friend",
+    "want": "to greet Kaito warmly in the hallway",
+    "personality": "friendly and supportive"
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "The Mind Reader's Silent Mother",
+ "hook_text": "SILENT MIND SECRET",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "The Mind Reader's Silent Mother",
+ "lines": [
+  {
+   "text": "I can hear everyone's thoughts. My teacher's, my bully's, even my best friend's. But my mom's mind... is completely silent.",
+   "say": "(worried) I can hear everyone's thoughts. My teacher's, my bully's, even my best friend's. But my mom's mind... is completely silent.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Kaito walks through the bustling school hallway as whispers flood his mind from everyone except his silent mother.",
+   "emotions": {
+    "Kaito": "confused"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "confused",
+    "action": "walk",
+    "camera": "follow",
+    "trans": "cut",
+    "faces": {
+     "Kaito": "confused"
+    }
+   }
+  },
+  {
+   "text": "At home, I tested her. I dropped a plate, shouted her name... nothing. Just her humming.",
+   "say": "(nervous) At home, I tested her. I dropped a plate, shouted her name... nothing. Just her humming.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Inside the kitchen, Kaito deliberately drops a plate onto the floor while Mom keeps humming in utter quiet.",
+   "emotions": {
+    "Kaito": "nervous",
+    "Mom": "neutral"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito",
+     "Mom"
+    ],
+    "face": "nervous",
+    "action": "still",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Kaito": "nervous",
+     "Mom": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Careful, sweet pea.",
+   "say": "(happy) Careful, sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Mom kneels down calmly to pick up the broken pieces, smiling warmly up at Kaito with gentle care.",
+   "emotions": {
+    "Mom": "happy",
+    "Kaito": "confused"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mom",
+     "Kaito"
+    ],
+    "face": "happy",
+    "action": "pickup",
+    "camera": "low",
+    "trans": "cut",
+    "faces": {
+     "Mom": "happy",
+     "Kaito": "confused"
+    }
+   }
+  },
+  {
+   "text": "Then I noticed something strange. Every kind thought I heard ended with the same words... 'Sweet pea.'",
+   "say": "(worried) Then I noticed something strange. Every kind thought I heard ended with the same words... 'Sweet pea.'",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "Kaito stops dead in his tracks in the school hallway as the recurring phrase sweet pea rings suspiciously in his head.",
+   "emotions": {
+    "Kaito": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "shocked",
+    "action": "think",
+    "camera": "close",
+    "trans": "zoom",
+    "faces": {
+     "Kaito": "shocked"
+    }
+   }
+  },
+  {
+   "text": "He's a good kid... sweet pea.",
+   "say": "(happy) He's a good kid... sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Mia passes Kaito with a bright smile while her thought echoes with the peculiar nickname.",
+   "emotions": {
+    "Mia": "happy",
+    "Kaito": "confused"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Mia",
+     "Kaito"
+    ],
+    "face": "happy",
+    "action": "walk",
+    "camera": "ots",
+    "trans": "cut",
+    "faces": {
+     "Mia": "happy",
+     "Kaito": "confused"
+    }
+   }
+  },
+  {
+   "text": "Hope he's having a good day... sweet pea.",
+   "say": "(happy) Hope he's having a good day... sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Ollie waves warmly across the corridor as another comforting thought whisper filters through Kaito's ears.",
+   "emotions": {
+    "Ollie": "happy",
+    "Kaito": "thinking"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Ollie",
+     "Kaito"
+    ],
+    "face": "happy",
+    "action": "wave",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Ollie": "happy",
+     "Kaito": "thinking"
+    }
+   }
+  },
+  {
+   "text": "I confronted my bully. But for the first time, I heard what he REALLY thought.",
+   "say": "(confident) I confronted my bully. But for the first time, I heard what he REALLY thought.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Kaito steps up to confront Rex beneath flickering corridor lights to uncover what is actually real.",
+   "emotions": {
+    "Kaito": "determined",
+    "Rex": "angry"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito",
+     "Rex"
+    ],
+    "face": "determined",
+    "action": "talk",
+    "camera": "dutch",
+    "trans": "flash",
+    "faces": {
+     "Kaito": "determined",
+     "Rex": "angry"
+    }
+   }
+  },
+  {
+   "text": "Nobody actually likes you.",
+   "say": "(confident) Nobody actually likes you.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Rex's fake smile vanishes as his bitterly vicious thought tears into Kaito's mind, chilling him to the bone.",
+   "emotions": {
+    "Rex": "smirk",
+    "Kaito": "scared"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Rex",
+     "Kaito"
+    ],
+    "face": "smirk",
+    "action": "shock",
+    "camera": "close",
+    "trans": "zoom",
+    "faces": {
+     "Rex": "smirk",
+     "Kaito": "scared"
+    }
+   }
+  },
+  {
+   "text": "Then I understood... I was never hearing their thoughts. Mom had been replacing them with kindness all along.",
+   "say": "(happy) Then I understood... I was never hearing their thoughts. Mom had been replacing them with kindness all along.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "In an emotional flashback, Mom holds a weeping young Kaito tightly, whispering the gentle shield of thoughts into his ears.",
+   "emotions": {
+    "Mom": "happy",
+    "Kaito": "sob"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "sunset",
+    "mood": "sad",
+    "cast": [
+     "Mom",
+     "Kaito"
+    ],
+    "face": "happy",
+    "action": "hug",
+    "camera": "close",
+    "trans": "flash",
+    "faces": {
+     "Mom": "happy",
+     "Kaito": "sob"
+    }
+   }
+  },
+  {
+   "text": "Be brave, sweet pea.",
+   "say": "(happy) Be brave, sweet pea.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Kaito arrives home and pushes open the door to find Mom waiting gently under the warm porch light.",
+   "emotions": {
+    "Mom": "happy",
+    "Kaito": "sad"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "sunset",
+    "mood": "day",
+    "cast": [
+     "Mom",
+     "Kaito"
+    ],
+    "face": "happy",
+    "action": "still",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Mom": "happy",
+     "Kaito": "sad"
+    }
+   }
+  },
+  {
+   "text": "She wasn't hiding a secret... She was my whole world's kindness.",
+   "say": "(sad) She wasn't hiding a secret... She was my whole world's kindness.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Overcome with tears, Kaito embraces Mom tightly, finally knowing her silence was pure love protecting his world.",
+   "emotions": {
+    "Kaito": "sob",
+    "Mom": "happy"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "sunset",
+    "mood": "win",
+    "cast": [
+     "Kaito",
+     "Mom"
+    ],
+    "face": "sob",
+    "action": "hug",
+    "camera": "push",
+    "trans": "cut",
+    "faces": {
+     "Kaito": "sob",
+     "Mom": "happy"
+    }
+   }
+  }
+ ],
+ "word_count": 122,
+ "est_seconds": 35.9,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "The Mind Reader's Silent Mother #Shorts",
+  "description": "Kaito can read every person's inner mind except his own mother's silent head.\nWhen a bully reveals the horrifying truth, Kaito uncovers the sacrifice his mom made.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "roblox horror",
+   "mind reader",
+   "emotional twist",
+   "mother love",
+   "plot twist",
+   "roblox story",
+   "suspense short",
+   "wholesome ending",
+   "drama",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "I can hear everyone's thoughts. My teacher's, my bully's, even my best friend's. But my mom's mind... is completely silent.\nAt home, I tested her. I dropped a plate, shouted her name... nothing. Just her humming.\nCareful, sweet pea.\nThen I noticed something strange. Every kind thought I heard ended with the same words... 'Sweet pea.'\nHe's a good kid... sweet pea.\nHope he's having a good day... sweet pea.\nI confronted my bully. But for the first time, I heard what he REALLY thought.\nNobody actually likes you.\nThen I understood... I was never hearing their thoughts. Mom had been replacing them with kindness all along.\nBe brave, sweet pea.\nShe wasn't hiding a secret... She was my whole world's kindness.",
+ "review": null
+}
