@@ -1,0 +1,506 @@
+{
+ "id": "2026-12-01-story-42",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Teacher",
+    "role": "Mrs. Evelyn - Mysteriously protective teacher aware of time loops",
+    "want": "Save Ethan and her students from dying in the school collapse",
+    "personality": "Calm, mysterious, exhausted, deeply protective"
+   },
+   {
+    "name": "Kaito",
+    "role": "Ethan - 14-year-old student, curious and brave",
+    "want": "Understand the strange warnings and survive the school day",
+    "personality": "Curious, brave, quick-thinking"
+   },
+   {
+    "name": "Eli",
+    "role": "Noah - 14-year-old energetic best friend",
+    "want": "Get out of school safely with Ethan",
+    "personality": "Friendly, energetic, loyal"
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "The Teacher Who Already Knows How You Die",
+ "hook_text": "TRAPPED IN A TIME LOOP",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "The Teacher Who Already Knows How You Die",
+ "lines": [
+  {
+   "text": "Our new teacher greeted us on the first day... 'Nice to meet you again.' But none of us had ever seen her before.",
+   "say": "(confident) Our new teacher greeted us on the first day... 'Nice to meet you again.' But none of us had ever seen her before.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Mrs. Evelyn opens the classroom door holding her attendance folder as students stare in surprise.",
+   "emotions": {
+    "Teacher": "smirk",
+    "Kaito": "confused",
+    "Eli": "surprised"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher",
+     "Kaito",
+     "Eli"
+    ],
+    "face": "smirk",
+    "action": "walk",
+    "camera": "push",
+    "prop": null,
+    "board": "Welcome to Class!",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "smirk",
+     "Kaito": "confused",
+     "Eli": "surprised"
+    }
+   }
+  },
+  {
+   "text": "Good morning, everyone. It's good to see you again.",
+   "say": "(happy) Good morning, everyone. It's good to see you again.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Mrs. Evelyn steps inside the classroom with a calm but unusual smile.",
+   "emotions": {
+    "Teacher": "happy"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher"
+    ],
+    "face": "happy",
+    "action": "talk",
+    "camera": "close",
+    "prop": null,
+    "board": "Welcome to Class!",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "happy"
+    }
+   }
+  },
+  {
+   "text": "She knew every student's name. But she kept staring at Ethan like she was terrified of losing him.",
+   "say": "(worried) She knew every student's name. But she kept staring at Ethan like she was terrified of losing him.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Mrs. Evelyn calls students by name without looking at her folder, staring intently at Kaito.",
+   "emotions": {
+    "Teacher": "worried",
+    "Kaito": "nervous"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher",
+     "Kaito"
+    ],
+    "face": "worried",
+    "action": "still",
+    "camera": "ots",
+    "prop": null,
+    "board": "Attendance",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "worried",
+     "Kaito": "nervous"
+    }
+   }
+  },
+  {
+   "text": "Not this time...",
+   "say": "(nervous) Not this time...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Mrs. Evelyn grips her black folder tightly and whispers under her breath while staring at Kaito.",
+   "emotions": {
+    "Teacher": "scared",
+    "Kaito": "confused"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher",
+     "Kaito"
+    ],
+    "face": "scared",
+    "action": "think",
+    "camera": "close",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Teacher": "scared",
+     "Kaito": "confused"
+    }
+   }
+  },
+  {
+   "text": "Before the final bell, she pulled me aside and whispered...",
+   "say": "(worried) Before the final bell, she pulled me aside and whispered...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Before the final bell rings, Mrs. Evelyn pulls Kaito aside near the classroom door.",
+   "emotions": {
+    "Teacher": "worried",
+    "Kaito": "surprised"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Teacher",
+     "Kaito"
+    ],
+    "face": "worried",
+    "action": "talk",
+    "camera": "push",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "worried",
+     "Kaito": "surprised"
+    }
+   }
+  },
+  {
+   "text": "When the alarm rings, avoid the east hallway. Especially you, Ethan.",
+   "say": "(nervous) When the alarm rings, avoid the east hallway. Especially you, Ethan.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "goal",
+   "scene": "Mrs. Evelyn grabs Kaito's shoulder tightly with frightened eyes as the wall clock freezes.",
+   "emotions": {
+    "Teacher": "scared",
+    "Kaito": "shocked"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Teacher",
+     "Kaito"
+    ],
+    "face": "scared",
+    "action": "talk",
+    "camera": "close",
+    "prop": {
+     "type": "screen",
+     "text": "3:16 PM"
+    },
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "scared",
+     "Kaito": "shocked"
+    }
+   }
+  },
+  {
+   "text": "The alarm rang. The lights went out. Then I remembered... this had happened before.",
+   "say": "(worried) The alarm rang. The lights went out. Then I remembered... this had happened before.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Emergency lights flash red as Kaito experiences vivid flashbacks of the collapsing corridor.",
+   "emotions": {
+    "Kaito": "shocked",
+    "Teacher": "sad"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Kaito",
+     "Teacher"
+    ],
+    "face": "shocked",
+    "action": "shock",
+    "camera": "dutch",
+    "prop": {
+     "type": "crack",
+     "text": "COLLAPSE"
+    },
+    "board": null,
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Kaito": "shocked",
+     "Teacher": "sad"
+    }
+   }
+  },
+  {
+   "text": "Nice to meet you again.",
+   "say": "(sad) Nice to meet you again.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "A white flash resets the loop, leaving Mrs. Evelyn standing exhausted at the doorway once more.",
+   "emotions": {
+    "Teacher": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher"
+    ],
+    "face": "sob",
+    "action": "still",
+    "camera": "eye",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Teacher": "sob"
+    }
+   }
+  },
+  {
+   "text": "But this time, Ethan made a different choice. He abandoned his backpack and pulled Noah toward the safe exit.",
+   "say": "(confident) But this time, Ethan made a different choice. He abandoned his backpack and pulled Noah toward the safe exit.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Kaito decides to abandon his backpack near the dangerous hall and grabs Eli toward the safe exit.",
+   "emotions": {
+    "Kaito": "determined",
+    "Eli": "surprised"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito",
+     "Eli"
+    ],
+    "face": "determined",
+    "action": "run",
+    "camera": "follow",
+    "prop": {
+     "type": "sign",
+     "text": "SAFE EXIT"
+    },
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "determined",
+     "Eli": "surprised"
+    }
+   }
+  },
+  {
+   "text": "She wasn't our new teacher. She was the only one who remembered every time we died.",
+   "say": "(sad) She wasn't our new teacher. She was the only one who remembered every time we died.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "Students stand outside safely as the rear hallway collapses, finally breaking the loop.",
+   "emotions": {
+    "Teacher": "sad",
+    "Kaito": "determined",
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "win",
+    "cast": [
+     "Teacher",
+     "Kaito",
+     "Eli"
+    ],
+    "face": "sad",
+    "action": "walk",
+    "camera": "wide",
+    "prop": {
+     "type": "smoke",
+     "text": "DEBRIS"
+    },
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "sad",
+     "Kaito": "determined",
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "Finally. See you tomorrow... for real this time.",
+   "say": "(happy) Finally. See you tomorrow... for real this time.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Mrs. Evelyn approaches Kaito outside, tearing up and smiling peacefully for the first time.",
+   "emotions": {
+    "Teacher": "happy",
+    "Kaito": "happy"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "sunset",
+    "mood": "win",
+    "cast": [
+     "Teacher",
+     "Kaito"
+    ],
+    "face": "happy",
+    "action": "talk",
+    "camera": "close",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Teacher": "happy",
+     "Kaito": "happy"
+    }
+   }
+  }
+ ],
+ "word_count": 136,
+ "est_seconds": 40.0,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "The Teacher Who Already Knows How You Die #Shorts",
+  "description": "A mysterious new teacher seems to know every student's name on day one.\nWhen an emergency alarm rings, Ethan realizes they are trapped in a deadly time loop.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "roblox",
+   "roblox horror",
+   "roblox story",
+   "timeloop",
+   "roblox animation",
+   "creepy",
+   "thriller",
+   "roblox cinematic",
+   "short horror story",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "THE TEACHER WHO ALREADY KNOWS HOW YOU DIE\nSettings: 38–40 seconds | Vertical 9:16 | 1080×1920 | Cinematic Roblox 3D | English | First-person male narration.\nCHARACTERS — FIXED DESIGNS\nMRS. EVELYN: 38-year-old woman, pale skin, shoulder-length dark brown hair, tired brown eyes, navy blazer, white blouse, black skirt, black shoes. Carries a black attendance folder. Calm but mysterious, later frightened and exhausted.\n\nETHAN: 14-year-old boy, light skin, messy black hair, brown eyes, red hoodie, white shirt, black pants, white sneakers, gray backpack with blue keychain. Curious and brave.\n\nNOAH: 14-year-old boy, tan skin, short brown hair, light blue jacket, gray shirt, dark jeans, black sneakers, black backpack. Friendly and energetic.\n\nCLASSMATES: Roblox teenagers aged 13–15 wearing varied casual school outfits.\n\nKeep every character's face, hairstyle, outfit, and proportions identical in every scene.\nSCENE 1 — THE HOOK (0:00–0:06)\nNARRATOR: \"Our new teacher greeted us on the first day... 'Nice to meet you again.' But none of us had ever seen her before.\"\n\nVISUAL: Classroom door opens. Mrs. Evelyn enters holding her folder. Students stare. Slow camera push toward her unusual smile.\n\nTEACHER: \"Good morning, everyone. It's good to see you again.\"\n\nSFX: Classroom ambience, eerie piano.\nSCENE 2 — SHE KNOWS EVERYTHING (0:06–0:12)\nNARRATOR: \"She knew every student's name. But she kept staring at Ethan like she was terrified of losing him.\"\n\nVISUAL: She calls students by name without checking attendance. She stares at Ethan, gripping her folder.\n\nTEACHER (whispering): \"Not this time...\"\nSCENE 3 — THE WARNING (0:12–0:19)\nNARRATOR: \"Before the final bell, she pulled me aside and whispered...\"\n\nTEACHER: \"When the alarm rings, avoid the east hallway. Especially you, Ethan.\"\n\nVISUAL: She grabs Ethan's shoulder. Close-up of her frightened eyes. Wall clock reads 3:16 PM. The second hand stops. Lights flicker.\n\nSFX: Ticking clock, sudden silence.\nSCENE 4 — THE TRUTH (0:19–0:27)\nNARRATOR: \"The alarm rang. The lights went out. Then I remembered... this had happened before.\"\n\nVISUAL: Red emergency lights flash. Fast flashbacks: Ethan entering the east hallway, ceiling collapsing, Mrs. Evelyn crying. White flash. Classroom resets. Mrs. Evelyn stands at the entrance again.\n\nTEACHER (exhausted): \"Nice to meet you again.\"\n\nSFX: Alarm, glitch, deep impact.\nSCENE 5 — THE FINAL LOOP (0:27–0:34)\nNARRATOR: \"But this time, Ethan made a different choice. He abandoned his backpack and pulled Noah toward the safe exit.\"\n\nVISUAL: Ethan sees his backpack near the east hallway, hesitates, then grabs Noah and runs toward the opposite exit. The ceiling collapses behind them. They escape.\n\nSFX: Footsteps, crashing debris, silence.\nSCENE 6 — THE ENDING (0:34–0:40)\nNARRATOR (emotional): \"She wasn't our new teacher. She was the only one who remembered every time we died.\"\n\nVISUAL: All students stand safely outside. Mrs. Evelyn approaches Ethan. Tears form in her eyes. She finally smiles peacefully.\n\nTEACHER (softly): \"Finally. See you tomorrow... for real this time.\"\n\nFINAL SHOT: Close-up of her smile. Fade to black.\nGLOBAL PRODUCTION RULES\n- Maintain identical character designs throughout.\n- Use expressive Roblox faces and natural movements.\n- Cinematic close-ups, tracking shots, and smooth transitions.\n- Cool blue-gray horror lighting; warm lighting for the ending.\n- Realistic school environments and controlled destruction.\n- Avoid excessive particles and unnecessary camera shake.\n- Natural lip-sync for all dialogue.\n- Narration must sound emotional and human, never robotic.\n- Subtitles: bold white with black outline; highlight important words in red or yellow. Keep readable on mobile.",
+ "review": null
+}
