@@ -1,0 +1,634 @@
+{
+ "id": "2026-12-02-story-45",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Teacher",
+    "role": "Mrs. Evelyn, mysterious teacher caught in a time loop trying to save Ethan",
+    "want": "To prevent Ethan's fatal accident and finally break the deadly loop",
+    "personality": "Tired, guarded, deeply caring, haunted by repeated trauma"
+   },
+   {
+    "name": "Eli",
+    "role": "Ethan, 14-year-old student destined to die in the hallway collapse",
+    "want": "To survive the disaster and understand Mrs. Evelyn's foreknowledge",
+    "personality": "Curious, brave, perceptive, loyal to his friends"
+   },
+   {
+    "name": "Marcus",
+    "role": "Noah, Ethan's loyal best friend who escapes with him",
+    "want": "To stick with Ethan through the emergency unharmed",
+    "personality": "Supportive, grounded, quick to follow Ethan's lead"
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "The Teacher Who Already Knows How You Die",
+ "hook_text": "SHE KNOWS YOUR DEATH",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "The Teacher Who Already Knows How You Die",
+ "lines": [
+  {
+   "text": "Our new teacher greeted us on the first day with something strange... ‘Nice to meet you again.’ But none of us had ever met her.",
+   "say": "(serious) Our new teacher greeted us on the first day with something strange... ‘Nice to meet you again.’ But none of us had ever met her.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Mrs. Evelyn enters the classroom carrying her dark folder as students turn in quiet curiosity.",
+   "emotions": {
+    "Teacher": "neutral",
+    "Eli": "confused"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher",
+     "Eli"
+    ],
+    "face": "neutral",
+    "action": "walk",
+    "camera": "push",
+    "board": "Welcome Back Students",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "neutral",
+     "Eli": "confused"
+    }
+   }
+  },
+  {
+   "text": "Good morning, everyone. It’s good to see you again.",
+   "say": "(nervous) Good morning, everyone. It’s good to see you again.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Mrs. Evelyn stands before the class with a subtle, haunting smile as she greets everyone.",
+   "emotions": {
+    "Teacher": "nervous",
+    "Eli": "confused",
+    "Marcus": "neutral"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher",
+     "Eli",
+     "Marcus"
+    ],
+    "face": "nervous",
+    "action": "talk",
+    "camera": "eye",
+    "board": "Welcome Back Students",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "nervous",
+     "Eli": "confused",
+     "Marcus": "neutral"
+    }
+   }
+  },
+  {
+   "text": "She knew everyone’s name before we introduced ourselves.",
+   "say": "(serious) She knew everyone’s name before we introduced ourselves.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Mrs. Evelyn recites student roll call flawlessly without reading the attendance roster.",
+   "emotions": {
+    "Teacher": "neutral",
+    "Marcus": "surprised",
+    "Eli": "confused"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher",
+     "Marcus",
+     "Eli"
+    ],
+    "face": "neutral",
+    "action": "talk",
+    "camera": "wide",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "neutral",
+     "Marcus": "surprised",
+     "Eli": "confused"
+    }
+   }
+  },
+  {
+   "text": "But she kept staring at Ethan, like she was terrified something would happen to him.",
+   "say": "(worried) But she kept staring at Ethan, like she was terrified something would happen to him.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Mrs. Evelyn fixes a terrified gaze directly onto Eli while he whispers in confusion to Marcus.",
+   "emotions": {
+    "Teacher": "worried",
+    "Eli": "nervous"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher",
+     "Eli"
+    ],
+    "face": "worried",
+    "action": "shiver",
+    "camera": "ots",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "worried",
+     "Eli": "nervous"
+    }
+   }
+  },
+  {
+   "text": "Please... not again.",
+   "say": "(nervous) Please... not again.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Her knuckles turn white clutching the black folder as she mutters a silent plea to herself.",
+   "emotions": {
+    "Teacher": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Teacher"
+    ],
+    "face": "scared",
+    "action": "talk",
+    "camera": "close",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "scared"
+    }
+   }
+  },
+  {
+   "text": "Before the final bell, she grabbed my shoulder and gave me one terrifying warning.",
+   "say": "(worried) Before the final bell, she grabbed my shoulder and gave me one terrifying warning.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "Right before dismissal, Mrs. Evelyn firmly grips Eli's shoulder, leaning in with raw desperation.",
+   "emotions": {
+    "Teacher": "worried",
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Teacher",
+     "Eli"
+    ],
+    "face": "worried",
+    "action": "still",
+    "camera": "eye",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "worried",
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "When the alarm rings, stay away from the east hallway. Especially you, Ethan.",
+   "say": "(nervous) When the alarm rings, stay away from the east hallway. Especially you, Ethan.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "She delivers her chilling warning inches from Eli as the wall clock freezes at 3:16 PM.",
+   "emotions": {
+    "Teacher": "scared",
+    "Eli": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Teacher",
+     "Eli"
+    ],
+    "face": "scared",
+    "action": "talk",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "3:16"
+    },
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Teacher": "scared",
+     "Eli": "scared"
+    }
+   }
+  },
+  {
+   "text": "Then the alarm rang. The hallway collapsed. And suddenly, I saw flashes of something impossible... myself dying, again and again.",
+   "say": "(worried) Then the alarm rang. The hallway collapsed. And suddenly, I saw flashes of something impossible... myself dying, again and again.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "The red emergency strobe flashes as rapid surreal visions show Eli crushed beneath collapsing concrete.",
+   "emotions": {
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "shocked",
+    "action": "hurt",
+    "camera": "dutch",
+    "prop": {
+     "type": "crack",
+     "text": "COLLAPSE"
+    },
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "The same day. The same teacher. The same warning.",
+   "say": "(sad) The same day. The same teacher. The same warning.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Past timeline memories flash by showing Mrs. Evelyn frantically reaching toward him too late.",
+   "emotions": {
+    "Teacher": "sob",
+    "Eli": "scared"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Teacher",
+     "Eli"
+    ],
+    "face": "sob",
+    "action": "run",
+    "camera": "follow",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Teacher": "sob",
+     "Eli": "scared"
+    }
+   }
+  },
+  {
+   "text": "Nice to meet you again.",
+   "say": "(sad) Nice to meet you again.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "A harsh digital glitch snaps reality back to the classroom door where an exhausted Mrs. Evelyn whispers.",
+   "emotions": {
+    "Teacher": "sad",
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher",
+     "Eli"
+    ],
+    "face": "sad",
+    "action": "talk",
+    "camera": "push",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "sad",
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "But this time, I remembered. My backpack fell near the east hallway.",
+   "say": "(confident) But this time, I remembered. My backpack fell near the east hallway.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Eli spots his dropped gray backpack lying right at the edge of the dangerous east corridor.",
+   "emotions": {
+    "Eli": "determined",
+    "Marcus": "nervous"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Eli",
+     "Marcus"
+    ],
+    "face": "determined",
+    "action": "still",
+    "camera": "low",
+    "prop": {
+     "type": "smoke",
+     "text": "DUST"
+    },
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "determined",
+     "Marcus": "nervous"
+    }
+   }
+  },
+  {
+   "text": "Instead of running back for it, I grabbed Noah and chose the opposite exit.",
+   "say": "(confident) Instead of running back for it, I grabbed Noah and chose the opposite exit.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Eli grabs Marcus by the arm, completely abandoning his backpack and sprinting toward the opposite exit as debris crashes.",
+   "emotions": {
+    "Eli": "determined",
+    "Marcus": "scared"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Eli",
+     "Marcus"
+    ],
+    "face": "determined",
+    "action": "run",
+    "camera": "follow",
+    "prop": {
+     "type": "crack",
+     "text": "FALL"
+    },
+    "monster": [],
+    "trans": "whip",
+    "faces": {
+     "Eli": "determined",
+     "Marcus": "scared"
+    }
+   }
+  },
+  {
+   "text": "Outside, everyone was alive.",
+   "say": "(worried) Outside, everyone was alive.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Eli and Marcus stumble out into the warm sunlight outside the school building, breathing heavily but alive.",
+   "emotions": {
+    "Eli": "surprised",
+    "Marcus": "surprised"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "day",
+    "mood": "win",
+    "cast": [
+     "Eli",
+     "Marcus"
+    ],
+    "face": "surprised",
+    "action": "still",
+    "camera": "pull",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "surprised",
+     "Marcus": "surprised"
+    }
+   }
+  },
+  {
+   "text": "And I finally understood... she had been trying to save us all along.",
+   "say": "(sad) And I finally understood... she had been trying to save us all along.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Mrs. Evelyn frantically tallies her students outside until her eyes lock onto Eli and Marcus standing safely.",
+   "emotions": {
+    "Teacher": "sob",
+    "Eli": "thinking"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "day",
+    "mood": "win",
+    "cast": [
+     "Teacher",
+     "Eli"
+    ],
+    "face": "sob",
+    "action": "shock",
+    "camera": "eye",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "sob",
+     "Eli": "thinking"
+    }
+   }
+  },
+  {
+   "text": "Finally. See you tomorrow... for real this time.",
+   "say": "(happy) Finally. See you tomorrow... for real this time.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Tears spill down Mrs. Evelyn's face as a genuine, beautiful smile breaks across her face for the first time.",
+   "emotions": {
+    "Teacher": "happy"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "day",
+    "mood": "win",
+    "cast": [
+     "Teacher"
+    ],
+    "face": "happy",
+    "action": "talk",
+    "camera": "close",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Teacher": "happy"
+    }
+   }
+  }
+ ],
+ "word_count": 172,
+ "est_seconds": 50.6,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "The Teacher Who Already Knows How You Die #Shorts",
+  "description": "Our new teacher knew our names before class even started—and how one of us would die.\nCan Ethan break the terrifying time loop before the school hallway collapses again?\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "roblox horror",
+   "timeloop",
+   "supernatural",
+   "school horror",
+   "roblox story",
+   "animation",
+   "suspense",
+   "short horror",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "THE TEACHER WHO ALREADY KNOWS HOW YOU DIE\nVIDEO SETTINGS\n• Duration: 60 seconds\n• Format: Vertical 9:16, 1080×1920\n• Style: Cinematic Roblox 3D supernatural horror\n• Language: English\n• Narration: First-person male, natural American accent\n• No reference images. Generate everything from text descriptions.\n\nCHARACTER DESIGNS — KEEP IDENTICAL\nMRS. EVELYN: 38-year-old woman, pale skin, shoulder-length dark brown hair, tired brown eyes. Navy blazer, white blouse, black skirt, black shoes. Carries a black attendance folder. Calm and mysterious, later terrified and exhausted, finally emotional and relieved.\n\nETHAN: 14-year-old boy, light skin, messy black hair, dark brown eyes. Red hoodie, white shirt, black pants, white sneakers, gray backpack with blue keychain. Curious and brave.\n\nNOAH: 14-year-old boy, tan skin, short dark brown hair. Light blue jacket, gray shirt, dark jeans, black sneakers, black backpack. Ethan’s best friend.\n\nCLASSMATES: Roblox teenagers aged 13–15, diverse appearances, wearing casual American school outfits.\n\nNever change character faces, hairstyles, clothes, or body proportions between scenes.\n\nSCENE 1 — THE HOOK (0:00–0:08)\nNARRATOR (mysterious):\n“Our new teacher greeted us on the first day with something strange... ‘Nice to meet you again.’ But none of us had ever met her.”\n\nVISUAL:\n• Classroom door slowly opens.\n• Mrs. Evelyn enters carrying her attendance folder.\n• Students turn toward her.\n• Camera slowly pushes toward her smiling face.\n• Her expression briefly changes as she looks at the students.\n\nTEACHER:\n“Good morning, everyone. It’s good to see you again.”\n\nSFX: Classroom ambience, subtle eerie piano.\n\nSCENE 2 — SHE KNOWS EVERYTHING (0:08–0:18)\nNARRATOR (suspicious):\n“She knew everyone’s name before we introduced ourselves. But she kept staring at Ethan, like she was terrified something would happen to him.”\n\nVISUAL:\n• Mrs. Evelyn calls every student by name.\n• Ethan whispers to Noah, looking confused.\n• Mrs. Evelyn notices Ethan’s movement.\n• Her hand trembles as she grips her attendance folder.\n• She quietly looks away.\n\nTEACHER (whispering):\n“Please... not again.”\n\nSFX: Low suspenseful drone.\n\nSCENE 3 — THE WARNING (0:18–0:27)\nNARRATOR (tense):\n“Before the final bell, she grabbed my shoulder and gave me one terrifying warning.”\n\nTEACHER (urgent whisper):\n“When the alarm rings, stay away from the east hallway. Especially you, Ethan.”\n\nVISUAL:\n• Close-up of Mrs. Evelyn’s frightened eyes.\n• Ethan looks confused.\n• Camera cuts to the wall clock showing 3:16 PM.\n• The second hand suddenly stops.\n• Classroom lights flicker.\n\nSFX: Loud ticking clock followed by sudden silence.\n\nSCENE 4 — THE TRUTH (0:27–0:42)\nNARRATOR (frightened, faster):\n“Then the alarm rang. The hallway collapsed. And suddenly, I saw flashes of something impossible... myself dying, again and again. The same day. The same teacher. The same warning.”\n\nVISUAL:\n• Red emergency lights flash.\n• Students panic and rush into the hallway.\n• Quick flashbacks of Ethan entering the east hallway.\n• A massive ceiling structure collapses.\n• Mrs. Evelyn desperately runs toward him but arrives too late.\n• Screen goes black.\n• A digital glitch resets the classroom.\n• Mrs. Evelyn stands at the entrance, holding the same folder.\n• Her eyes are exhausted.\n\nTEACHER (barely whispering):\n“Nice to meet you again.”\n\nSFX: Emergency alarm, distorted screams, glitch transition, deep impact.\n\nSCENE 5 — THE FINAL LOOP (0:42–0:52)\nNARRATOR (urgent):\n“But this time, I remembered. My backpack fell near the east hallway. Instead of running back for it, I grabbed Noah and chose the opposite exit.”\n\nVISUAL:\n• Ethan spots his backpack near the dangerous hallway.\n• He hesitates and looks toward it.\n• Quick close-up of his frightened face.\n• He remembers Mrs. Evelyn’s warning.\n• Ethan turns away, grabs Noah’s hand, and runs toward the opposite exit.\n• The ceiling collapses behind them.\n• Both escape unharmed.\n\nSFX: Fast footsteps, heavy crashing, sudden silence.\n\nSCENE 6 — THE ENDING (0:52–1:00)\nNARRATOR (emotional, slower):\n“Outside, everyone was alive.\nAnd I finally understood... she had been trying to save us all along.”\n\nVISUAL:\n• Students gather safely outside.\n• Mrs. Evelyn looks around, counting every student.\n• She sees Ethan and Noah standing safely together.\n• Tears form in her eyes.\n• She covers her mouth, finally relieved.\n• Camera slowly pushes toward her genuine smile.\n\nTEACHER (softly, with tears):\n“Finally. See you tomorrow... for real this time.”\n\nFINAL SHOT: Close-up of Mrs. Evelyn smiling. Fade to black.\n\nSFX: Soft emotional piano, one gentle school bell, then silence.\n\nGLOBAL PRODUCTION RULES\n• Maintain identical character designs across all scenes.\n• Use expressive Roblox facial animations and natural body movements.\n• Cinematic close-ups, tracking shots, and smooth camera transitions.\n• Cool blue-gray lighting for horror scenes; warm natural lighting for the ending.\n• Realistic school environment and controlled environmental destruction.\n• Avoid excessive particles, unnecessary camera shake, and random characters.\n• Natural lip-sync for all character dialogue.\n• Narration must sound emotional and human, never robotic.\n• Maintain clear pacing and preserve pauses for important emotional moments.\n• Subtitles: bold white with black outline. Highlight important words in red or yellow. Keep readable on mobile.\n• Synchronize subtitles precisely with narration and dialogue.",
+ "review": null
+}
