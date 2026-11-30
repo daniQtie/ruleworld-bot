@@ -1,0 +1,692 @@
+{
+ "id": "2026-12-03-story-47",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Eli",
+    "role": "Ethan, 13-year-old boy in red hoodie",
+    "want": "To find out why the bus passengers are silent and where he is being taken.",
+    "personality": "Curious, observant, easily terrified when realizing the horror."
+   },
+   {
+    "name": "Marcus",
+    "role": "Bus Driver, mysterious tall driver",
+    "want": "To complete the eternal soul-collecting route.",
+    "personality": "Calm, stoic, sinister, emotionless."
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "The Last Student on the Bus",
+ "hook_text": "DEAD FOR 10 YEARS",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "The Last Student on the Bus",
+ "lines": [
+  {
+   "text": "My school bus was completely full... but nobody was alive.",
+   "say": "(nervous) My school bus was completely full... but nobody was alive.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Eli sits inside a dark moving school bus surrounded by motionless passengers.",
+   "emotions": {
+    "Eli": "nervous"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "nervous",
+    "action": "sit",
+    "camera": "close",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "nervous"
+    }
+   }
+  },
+  {
+   "text": "Hello? Why isn’t anyone talking?",
+   "say": "(worried) Hello? Why isn’t anyone talking?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Eli looks around at the unmoving students sitting beside him.",
+   "emotions": {
+    "Eli": "confused"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "confused",
+    "action": "talk",
+    "camera": "eye",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "confused"
+    }
+   }
+  },
+  {
+   "text": "Sir, where is everyone going?",
+   "say": "(nervous) Sir, where is everyone going?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Eli stands up and walks towards the bus driver along the dimly lit aisle.",
+   "emotions": {
+    "Eli": "nervous",
+    "Marcus": "neutral"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli",
+     "Marcus"
+    ],
+    "face": "nervous",
+    "action": "walk",
+    "camera": "ots",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "nervous",
+     "Marcus": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Home. Just like you.",
+   "say": "(serious) Home. Just like you.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "Marcus keeps staring at the dark road ahead without looking back.",
+   "emotions": {
+    "Marcus": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Marcus"
+    ],
+    "face": "neutral",
+    "action": "talk",
+    "camera": "close",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Marcus": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Then why won’t anyone talk to me?",
+   "say": "(worried) Then why won’t anyone talk to me?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Eli gestures anxiously toward the silent passengers behind him.",
+   "emotions": {
+    "Eli": "worried"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "worried",
+    "action": "talk",
+    "camera": "eye",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "worried"
+    }
+   }
+  },
+  {
+   "text": "Because they already know what happened to you.",
+   "say": "(confident) Because they already know what happened to you.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Marcus glances at Eli through the rearview mirror with a cold stare.",
+   "emotions": {
+    "Marcus": "smirk",
+    "Eli": "scared"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Marcus",
+     "Eli"
+    ],
+    "face": "smirk",
+    "action": "talk",
+    "camera": "ots",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Marcus": "smirk",
+     "Eli": "scared"
+    }
+   }
+  },
+  {
+   "text": "MISSING STUDENT: ETHAN MILLER",
+   "say": "(worried) MISSING STUDENT: ETHAN MILLER",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Eli spots a newspaper clipping taped near the window and pulls it off.",
+   "emotions": {
+    "Eli": "surprised"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "surprised",
+    "action": "pickup",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "MISSING: ETHAN"
+    },
+    "board": null,
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Eli": "surprised"
+    }
+   }
+  },
+  {
+   "text": "LAST SEEN: OCTOBER 14",
+   "say": "(worried) LAST SEEN: OCTOBER 14",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Camera zooms close onto the missing student poster details.",
+   "emotions": {
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "OCTOBER 14"
+    },
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "That’s... that’s me.",
+   "say": "(nervous) That’s... that’s me.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Eli trembles as he realizes the picture on the missing poster is himself.",
+   "emotions": {
+    "Eli": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "scared",
+    "action": "shiver",
+    "camera": "eye",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "scared"
+    }
+   }
+  },
+  {
+   "text": "How did you get this?",
+   "say": "(nervous) How did you get this?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Eli turns abruptly to confront the driver holding the shaking paper.",
+   "emotions": {
+    "Eli": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "scared",
+    "action": "talk",
+    "camera": "ots",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "scared"
+    }
+   }
+  },
+  {
+   "text": "Because I’ve been driving this route for ten years.",
+   "say": "(serious) Because I’ve been driving this route for ten years.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "Marcus responds softly without turning his head from the steering wheel.",
+   "emotions": {
+    "Marcus": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Marcus"
+    ],
+    "face": "neutral",
+    "action": "talk",
+    "camera": "close",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Marcus": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Then I saw the bus wreckage...",
+   "say": "(worried) Then I saw the bus wreckage...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "The bus doors screech open revealing a rusted, overturned bus wreckage outside.",
+   "emotions": {
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "shocked",
+    "action": "shock",
+    "camera": "wide",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "whip",
+    "faces": {
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "10 YEARS SINCE SCHOOL BUS CRASH",
+   "say": "(worried) 10 YEARS SINCE SCHOOL BUS CRASH",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "The camera pushes towards a weathered sign near the crash site overgrown with grass.",
+   "emotions": {
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "sad",
+    "cast": [
+     "Eli"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "push",
+    "prop": {
+     "type": "sign",
+     "text": "10 YRS CRASH"
+    },
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "shocked"
+    }
+   }
+  },
+  {
+   "text": "I wasn’t going home...",
+   "say": "(nervous) I wasn’t going home...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "A violent memory flash shows the night bus slipping off the wet road.",
+   "emotions": {
+    "Eli": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli"
+    ],
+    "face": "scared",
+    "action": "hurt",
+    "camera": "dutch",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Eli": "scared"
+    }
+   }
+  },
+  {
+   "text": "I’d been dead for ten years.",
+   "say": "(sad) I’d been dead for ten years.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "White light envelops Eli as he realizes his tragic fate.",
+   "emotions": {
+    "Eli": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "sad",
+    "cast": [
+     "Eli"
+    ],
+    "face": "sob",
+    "action": "cry",
+    "camera": "close",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Eli": "sob"
+    }
+   }
+  },
+  {
+   "text": "Then... who are you?",
+   "say": "(worried) Then... who are you?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Eli turns slowly back to the driver with extreme dread.",
+   "emotions": {
+    "Eli": "shocked",
+    "Marcus": "neutral"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Eli",
+     "Marcus"
+    ],
+    "face": "shocked",
+    "action": "talk",
+    "camera": "ots",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Eli": "shocked",
+     "Marcus": "neutral"
+    }
+   }
+  },
+  {
+   "text": "I’m the one who never made it home either.",
+   "say": "(confident) I’m the one who never made it home either.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Marcus takes off his cap, revealing an older version of Eli's face before lights slam out.",
+   "emotions": {
+    "Marcus": "smirk",
+    "Eli": "shocked"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Marcus",
+     "Eli"
+    ],
+    "face": "smirk",
+    "action": "talk",
+    "camera": "close",
+    "prop": null,
+    "board": null,
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Marcus": "smirk",
+     "Eli": "shocked"
+    }
+   }
+  }
+ ],
+ "word_count": 99,
+ "est_seconds": 29.1,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "The Last Student on the Bus #Shorts",
+  "description": "Ethan notices every passenger on his night school bus is motionless. A missing person poster on the wall reveals a horrifying truth.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "roblox",
+   "roblox horror",
+   "roblox story",
+   "shorts",
+   "scary",
+   "mystery",
+   "creepy",
+   "animation",
+   "robloxtrend",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "THE LAST STUDENT ON THE BUS\nGenre: Roblox 3D Horror / Mystery\nDuration: 40 seconds\nFormat: YouTube Shorts – 9:16 vertical\nVisual Style: Cinematic Roblox 3D, realistic lighting, expressive character faces, eerie atmosphere.\n\nCHARACTER DESIGNS\n• Ethan (Main Character): 13-year-old Roblox boy, messy black hair, red hoodie, black pants, white sneakers. Curious and confident at first, gradually becoming terrified.\n• Bus Driver: Tall Roblox man, pale face, black uniform, dark cap. Calm and emotionless, with a mysterious presence.\n• Other Students: Roblox teenagers wearing school uniforms. Sitting completely still, with barely visible faces.\n\nSCENE 1 — THE HOOK\n0:00–0:06\n\nVISUAL: Close-up of Ethan sitting inside a moving school bus at night. He looks around nervously. Every seat is occupied by students who aren’t moving.\n\nNARRATION (Ethan):\n“My school bus was completely full... but nobody was alive.”\n\nDIALOGUE (Ethan):\n“Hello? Why isn’t anyone talking?”\n\nVISUAL: One student slowly turns his head toward Ethan. His face is completely blank.\n\nSFX: Bus engine, eerie low rumble, sudden head-turn sound.\n\nSCENE 2 — THE WARNING\n0:06–0:13\n\nVISUAL: Ethan walks toward the driver. The bus moves through a dark, empty road.\n\nDIALOGUE (Ethan):\n“Sir, where is everyone going?”\n\nDIALOGUE (Driver):\n“Home. Just like you.”\n\nDIALOGUE (Ethan):\n“Then why won’t anyone talk to me?”\n\nVISUAL: The driver looks at Ethan through the rearview mirror.\n\nDIALOGUE (Driver):\n“Because they already know what happened to you.”\n\nSFX: Deep cinematic impact. Music slowly rises.\n\nSCENE 3 — THE MISSING POSTER\n0:13–0:22\n\nVISUAL: Ethan notices a newspaper clipping taped beside the bus window. He pulls it off.\n\nExtreme close-up of the headline.\n\nVISUAL TEXT:\n“MISSING STUDENT: ETHAN MILLER”\n\n“LAST SEEN: OCTOBER 14”\n\nVISUAL: Ethan’s hands begin shaking. The picture on the newspaper is exactly him.\n\nDIALOGUE (Ethan):\n“That’s... that’s me.”\n\nVISUAL: He looks toward the driver.\n\nDIALOGUE (Ethan):\n“How did you get this?”\n\nDIALOGUE (Driver):\n“Because I’ve been driving this route for ten years.”\n\nSFX: Heartbeat, distorted whisper, music cuts.\n\nSCENE 4 — THE CRAZY REVEAL\n0:22–0:32\n\nVISUAL: The bus suddenly stops. The doors open.\n\nEthan looks outside and sees a destroyed school bus lying beside the road, surrounded by police lights and overgrown grass.\n\nNARRATION (Ethan):\n“Then I saw the bus wreckage...”\n\nVISUAL: Camera slowly zooms toward the destroyed bus. A faded newspaper headline is visible nearby.\n\nVISUAL TEXT:\n“10 YEARS SINCE SCHOOL BUS CRASH”\n\nNARRATION (Ethan):\n“I wasn’t going home...”\n\nVISUAL: Quick flashback of a school bus crashing on a rainy night. Ethan is thrown forward as the screen flashes white.\n\nNARRATION (Ethan):\n“I’d been dead for ten years.”\n\nSFX: Massive cinematic hit, crash sound, sudden silence.\n\nSCENE 5 — THE FINAL TWIST\n0:32–0:40\n\nVISUAL: Ethan slowly turns toward the driver.\n\nDIALOGUE (Ethan):\n“Then... who are you?”\n\nVISUAL: The driver removes his cap.\n\nHis face is revealed.\n\nIt’s Ethan’s own face, but much older.\n\nDIALOGUE (Driver):\n“I’m the one who never made it home either.”\n\nVISUAL: The bus doors slam shut. The headlights turn off. Cut to black.\n\nSFX: Bus door slam, one distorted heartbeat.\n\nPRODUCTION RULES\n• Keep Ethan’s red hoodie, hairstyle, pants, and shoes consistent throughout all scenes.\n• Keep the bus driver’s identity hidden until the final reveal.\n• Students should look normal at first, then gradually become unsettling.\n• Use expressive facial animation: confusion, suspicion, fear, and disbelief.\n• Narration should sound natural, emotional, and suspenseful. Avoid robotic delivery.\n• Start immediately with the hook. No logo, intro, or unnecessary establishing shot.\n• Use fast but readable cuts.\n• Give the missing-person poster enough screen time to read.\n• Use cinematic lighting, dark blue tones, headlights, and realistic shadows.\n• Add bold white subtitles with black outlines. Highlight important words in red or yellow.\n• Keep background music low under dialogue and increase tension during the reveal.\n• Make the final reveal shocking but visually clear.",
+ "review": null
+}
