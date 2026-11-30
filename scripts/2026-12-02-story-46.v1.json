@@ -1,0 +1,559 @@
+{
+ "id": "2026-12-02-story-46",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Kaito",
+    "role": "Lucas, the main character",
+    "want": "To understand why he is missing from every school photo.",
+    "personality": "Curious, confident, and eventually terrified."
+   },
+   {
+    "name": "Teacher",
+    "role": "Mr. Hayes, the teacher",
+    "want": "To keep the truth hidden until Lucas finds it himself.",
+    "personality": "Calm, unsettling, and deeply concerned."
+   },
+   {
+    "name": "Leo",
+    "role": "Jake, a student",
+    "want": "To go about his day without acknowledging the ghost.",
+    "personality": "Emotionless and dismissive."
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "THE BOY WHO NEVER SHOWED UP IN PHOTOS",
+ "hook_text": "THE MISSING STUDENT",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "THE BOY WHO NEVER SHOWED UP IN PHOTOS",
+ "lines": [
+  {
+   "text": "Every photo taken at my school has one student missing.",
+   "say": "(worried) Every photo taken at my school has one student missing.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Close-up of Kaito holding a printed school group photo, looking confused at a gap in the crowd.",
+   "emotions": {
+    "Kaito": "confused"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "confused",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "screen",
+     "text": "PHOTO"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "confused"
+    }
+   }
+  },
+  {
+   "text": "But yesterday... I realized it was always me.",
+   "say": "(worried) But yesterday... I realized it was always me.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "The camera zooms into the photo, highlighting the empty space where Kaito should be standing.",
+   "emotions": {
+    "Kaito": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "push",
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Kaito": "shocked"
+    }
+   }
+  },
+  {
+   "text": "Why am I missing from every picture?",
+   "say": "(nervous) Why am I missing from every picture?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Kaito walks into the classroom and shows the photo to Leo, whose smile quickly fades.",
+   "emotions": {
+    "Kaito": "nervous",
+    "Leo": "neutral"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Kaito",
+     "Leo"
+    ],
+    "face": "nervous",
+    "action": "talk",
+    "camera": "eye",
+    "board": "HISTORY",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "nervous",
+     "Leo": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Who are you talking about?",
+   "say": "(serious) Who are you talking about?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Leo stares directly through Kaito as if he isn't there, then turns back to his desk.",
+   "emotions": {
+    "Leo": "neutral",
+    "Kaito": "confused"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Leo",
+     "Kaito"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "ots",
+    "board": "HISTORY",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Leo": "neutral",
+     "Kaito": "confused"
+    }
+   }
+  },
+  {
+   "text": "Sir, why does nobody remember me?",
+   "say": "(worried) Sir, why does nobody remember me?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "goal",
+   "scene": "Kaito approaches the Teacher at his desk, holding up the photo with trembling hands.",
+   "emotions": {
+    "Kaito": "worried",
+    "Teacher": "neutral"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Kaito",
+     "Teacher"
+    ],
+    "face": "worried",
+    "action": "talk",
+    "camera": "eye",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "worried",
+     "Teacher": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Lucas... you weren’t supposed to find that.",
+   "say": "(worried) Lucas... you weren’t supposed to find that.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "The Teacher freezes, his expression turning to deep concern as he reaches for a dusty cabinet.",
+   "emotions": {
+    "Teacher": "worried",
+    "Kaito": "scared"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Teacher",
+     "Kaito"
+    ],
+    "face": "worried",
+    "action": "pickup",
+    "camera": "low",
+    "prop": {
+     "type": "cabin",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "worried",
+     "Kaito": "scared"
+    }
+   }
+  },
+  {
+   "text": "IN LOVING MEMORY OF LUCAS",
+   "say": "(worried) IN LOVING MEMORY OF LUCAS",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Extreme close-up of an old yearbook page showing Kaito's photo with memorial text.",
+   "emotions": {
+    "Kaito": "shocked",
+    "Teacher": "sad"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Kaito",
+     "Teacher"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "IN MEMORY"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Kaito": "shocked",
+     "Teacher": "sad"
+    }
+   }
+  },
+  {
+   "text": "2016 – 2016",
+   "say": "(worried) 2016 – 2016",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "The camera focuses on the dates printed under Kaito's name in the dusty yearbook.",
+   "emotions": {
+    "Kaito": "shocked",
+    "Teacher": "sad"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Kaito",
+     "Teacher"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "2016-2016"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "shocked",
+     "Teacher": "sad"
+    }
+   }
+  },
+  {
+   "text": "Then I saw my picture... from ten years ago.",
+   "say": "(nervous) Then I saw my picture... from ten years ago.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "Kaito stares at the book, his face pale as the realization begins to sink in.",
+   "emotions": {
+    "Kaito": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "scared",
+    "action": "think",
+    "camera": "eye",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "scared"
+    }
+   }
+  },
+  {
+   "text": "I died in this school ten years ago.",
+   "say": "(nervous) I died in this school ten years ago.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "A quick, distorted flashback of a younger Kaito running down a dark hallway toward a loud crash.",
+   "emotions": {
+    "Kaito": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "scared",
+    "action": "run",
+    "camera": "follow",
+    "board": "",
+    "monster": [],
+    "trans": "whip",
+    "faces": {
+     "Kaito": "scared"
+    }
+   }
+  },
+  {
+   "text": "You can go home now, Lucas.",
+   "say": "(sad) You can go home now, Lucas.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Cut back to the present; the classroom is now empty and covered in dust, with the Teacher standing alone.",
+   "emotions": {
+    "Teacher": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Teacher"
+    ],
+    "face": "sad",
+    "action": "talk",
+    "camera": "wide",
+    "board": "EMPTY",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "sad"
+    }
+   }
+  },
+  {
+   "text": "I wasn’t missing from the pictures...",
+   "say": "(soft tone) I wasn’t missing from the pictures...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Kaito turns toward the empty room, his expression shifting from fear to a sad realization.",
+   "emotions": {
+    "Kaito": "thinking"
+   },
+   "voice": {
+    "emotion": "soft tone",
+    "tags": "(soft tone)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "thinking",
+    "action": "still",
+    "camera": "eye",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Kaito": "thinking"
+    }
+   }
+  },
+  {
+   "text": "I was the reason they were taken.",
+   "say": "(serious) I was the reason they were taken.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "The camera zooms into the yearbook photo as Kaito's image slowly begins to fade away.",
+   "emotions": {
+    "Kaito": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Kaito"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "push",
+    "prop": {
+     "type": "smoke",
+     "text": "FADE"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Kaito": "neutral"
+    }
+   }
+  }
+ ],
+ "word_count": 87,
+ "est_seconds": 25.6,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "THE BOY WHO NEVER SHOWED UP IN PHOTOS #Shorts",
+  "description": "Lucas discovers a chilling secret when he realizes he's missing from every school photo. A Roblox horror mystery about a boy who died ten years ago.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "Roblox",
+   "Horror",
+   "Mystery",
+   "Ghost",
+   "School",
+   "Scary",
+   "Animation",
+   "Shorts",
+   "Cinematic",
+   "Twist",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "THE BOY WHO NEVER SHOWED UP IN PHOTOS\nGenre: Roblox 3D Horror / Mystery\nDuration: 40 seconds\nFormat: YouTube Shorts – 9:16 vertical\nVisual Style: Cinematic Roblox 3D, realistic lighting, expressive character faces, eerie school atmosphere.\n\nCHARACTER DESIGNS\n• Lucas (Main Character): 13-year-old Roblox boy, messy dark brown hair, blue hoodie, black pants, white sneakers. Curious and confident at first, gradually becoming terrified.\n• Mr. Hayes (Teacher): Tall Roblox man, short gray hair, black rectangular glasses, dark brown suit. Calm but unsettling expression.\n• Students: Roblox teenagers wearing matching school uniforms. Their faces look normal at first, but become blank and emotionless as the story progresses.\n\nSCENE 1 — THE HOOK\n0:00–0:05\n\nVISUAL: Close-up of Lucas holding a printed school group photo. He looks confused. The camera zooms toward the photo. Everyone is visible except the space where Lucas should be standing.\n\nNARRATION (Lucas):\n“Every photo taken at my school has one student missing.”\n\nDIALOGUE (Lucas):\n“But yesterday... I realized it was always me.”\n\nSFX: Camera shutter, low eerie rumble.\n\nSCENE 2 — SOMETHING IS WRONG\n0:05–0:12\n\nVISUAL: Lucas walks into his classroom. His friends are talking. He shows them the photo. Their smiles slowly disappear.\n\nDIALOGUE (Lucas):\n“Why am I missing from every picture?”\n\nDIALOGUE (Jake):\n“Who are you talking about?”\n\nVISUAL: Lucas looks confused. Jake stares directly at him, then turns away like Lucas isn’t there.\n\nSFX: Background chatter suddenly cuts out.\n\nSCENE 3 — THE TEACHER KNOWS\n0:12–0:20\n\nVISUAL: Lucas approaches Mr. Hayes, who is standing beside an old classroom cabinet. Lucas holds up the photo.\n\nDIALOGUE (Lucas):\n“Sir, why does nobody remember me?”\n\nVISUAL: The teacher freezes. His expression changes from calm to deeply concerned.\n\nDIALOGUE (Mr. Hayes):\n“Lucas... you weren’t supposed to find that.”\n\nVISUAL: The teacher slowly opens the cabinet and pulls out an old, dusty yearbook.\n\nSFX: Deep cinematic impact, eerie metallic creak.\n\nSCENE 4 — THE REVEAL\n0:20–0:31\n\nVISUAL: Extreme close-up of the yearbook page. An old class photo shows Lucas standing with his classmates.\n\nVISUAL TEXT IN YEARBOOK:\n“IN LOVING MEMORY OF LUCAS”\n“2016 – 2016”\n\nNARRATION (Lucas):\n“Then I saw my picture... from ten years ago.”\n\nVISUAL: Quick flashback. A dark school hallway. A younger Lucas runs toward a classroom as a loud crash echoes. Cut back to the present.\n\nNARRATION (Lucas):\n“I died in this school ten years ago.”\n\nSFX: Sudden heartbeat, distorted flashback sound.\n\nSCENE 5 — THE FINAL TWIST\n0:31–0:40\n\nVISUAL: Lucas looks around. Every student has disappeared. Desks are covered in dust. The classroom lights flicker. Mr. Hayes stands alone near the door.\n\nDIALOGUE (Mr. Hayes):\n“You can go home now, Lucas.”\n\nVISUAL: Lucas slowly turns toward the empty classroom. His expression changes from fear to realization.\n\nNARRATION (Lucas):\n“I wasn’t missing from the pictures...”\n\nVISUAL: Camera slowly zooms into the old yearbook photo. Lucas’s image begins to fade.\n\nNARRATION (Lucas):\n“I was the reason they were taken.”\n\nENDING: Cut to black.\n\nSFX: One final camera shutter.\n\nPRODUCTION RULES\n• Keep Lucas’s hairstyle, hoodie, pants, and shoes consistent in every scene.\n• Use expressive facial animation: confusion, fear, disbelief, and realization.\n• Narration must sound natural, emotional, and suspenseful. Do not use a robotic voice.\n• Start immediately with the hook. No logo, intro, or unnecessary establishing shot.\n• Use fast but readable cuts. Let the yearbook reveal remain on screen long enough to understand.\n• Use cinematic lighting, shadows, and subtle camera movement.\n• Add bold white subtitles with black outlines. Highlight important words in red or yellow.\n• Keep music low under dialogue. Increase tension during the reveal.\n• Do not overuse camera shake, particles, or visual effects.\n• Maintain clear storytelling and smooth scene transitions.",
+ "review": null
+}
