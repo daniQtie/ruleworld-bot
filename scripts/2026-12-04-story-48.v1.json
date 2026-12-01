@@ -1,0 +1,734 @@
+{
+ "id": "2026-12-04-story-48",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Noob",
+    "role": "Noah (Main Character)",
+    "want": "To escape the haunted classroom",
+    "personality": "Curious and confident at first, gradually becoming terrified"
+   },
+   {
+    "name": "Teacher",
+    "role": "Mr. Carter (Teacher)",
+    "want": "To trap students forever",
+    "personality": "Tall, always smiles slightly even during terrifying moments"
+   },
+   {
+    "name": "Mayor",
+    "role": "Principal Williams",
+    "want": "To keep the school's dark secret hidden",
+    "personality": "Tired and nervous when Mr. Carter is mentioned"
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "My Teacher Has Been Dead for 20 Years",
+ "hook_text": "DEAD TEACHER DISCOVERY",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "My Teacher Has Been Dead for 20 Years",
+ "lines": [
+  {
+   "text": "LOCAL TEACHER FOUND DEAD IN CLASSROOM",
+   "say": "(worried) LOCAL TEACHER FOUND DEAD IN CLASSROOM",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Noah stares at an old newspaper hidden inside his classroom desk.",
+   "emotions": {
+    "Noob": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Noob"
+    ],
+    "face": "shocked",
+    "action": "pickup",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "LOCAL TEACHER FOUND DEAD IN CLASSROOM"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Noob": "shocked"
+    }
+   }
+  },
+  {
+   "text": "NOVEMBER 2006",
+   "say": "(nervous) NOVEMBER 2006",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "The newspaper headline clearly shows the date November 2006.",
+   "emotions": {
+    "Noob": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Noob"
+    ],
+    "face": "scared",
+    "action": "think",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "NOVEMBER 2006"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Noob": "scared"
+    }
+   }
+  },
+  {
+   "text": "My teacher has been teaching our class for three years...",
+   "say": "(worried) My teacher has been teaching our class for three years...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Noah looks at the photograph of Mr. Carter on the newspaper with growing dread.",
+   "emotions": {
+    "Noob": "confused"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Noob"
+    ],
+    "face": "confused",
+    "action": "talk",
+    "camera": "eye",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Noob": "confused"
+    }
+   }
+  },
+  {
+   "text": "Then why does this newspaper say he died twenty years ago?",
+   "say": "(nervous) Then why does this newspaper say he died twenty years ago?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Noah questions the impossible truth of the newspaper in his hands.",
+   "emotions": {
+    "Noob": "nervous"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Noob"
+    ],
+    "face": "nervous",
+    "action": "talk",
+    "camera": "eye",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Noob": "nervous"
+    }
+   }
+  },
+  {
+   "text": "Good morning, class.",
+   "say": "(serious) Good morning, class.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Mr. Carter walks into the silent classroom carrying his attendance book.",
+   "emotions": {
+    "Teacher": "neutral",
+    "Noob": "scared"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Teacher",
+     "Noob"
+    ],
+    "face": "neutral",
+    "action": "walk",
+    "camera": "wide",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "neutral",
+     "Noob": "scared"
+    }
+   }
+  },
+  {
+   "text": "Noah... you found something that wasn't yours.",
+   "say": "(confident) Noah... you found something that wasn't yours.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Mr. Carter stops walking and turns his unsettling smile directly toward Noah.",
+   "emotions": {
+    "Teacher": "smirk",
+    "Noob": "scared"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Teacher",
+     "Noob"
+    ],
+    "face": "smirk",
+    "action": "talk",
+    "camera": "ots",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "smirk",
+     "Noob": "scared"
+    }
+   }
+  },
+  {
+   "text": "Why is Mr. Carter still teaching here? He's been dead since 2006!",
+   "say": "(angry) Why is Mr. Carter still teaching here? He's been dead since 2006!",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "Noah bursts into the principal's office and slams the newspaper down.",
+   "emotions": {
+    "Noob": "angry",
+    "Mayor": "nervous"
+   },
+   "voice": {
+    "emotion": "angry",
+    "tags": "(angry)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "police",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Noob",
+     "Mayor"
+    ],
+    "face": "angry",
+    "action": "talk",
+    "camera": "eye",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Noob": "angry",
+     "Mayor": "nervous"
+    }
+   }
+  },
+  {
+   "text": "Listen carefully. Nobody has ever seen him leave this school.",
+   "say": "(nervous) Listen carefully. Nobody has ever seen him leave this school.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "The principal turns pale and locks his office door nervously.",
+   "emotions": {
+    "Mayor": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "police",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Mayor"
+    ],
+    "face": "scared",
+    "action": "talk",
+    "camera": "close",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Mayor": "scared"
+    }
+   }
+  },
+  {
+   "text": "Then why does he still come to class?",
+   "say": "(confident) Then why does he still come to class?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Noah demands to know why Mr. Carter keeps attending class.",
+   "emotions": {
+    "Noob": "determined",
+    "Mayor": "scared"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "police",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Noob",
+     "Mayor"
+    ],
+    "face": "determined",
+    "action": "talk",
+    "camera": "ots",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Noob": "determined",
+     "Mayor": "scared"
+    }
+   }
+  },
+  {
+   "text": "Because every year... he chooses one student to stay with him.",
+   "say": "(nervous) Because every year... he chooses one student to stay with him.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "The principal looks straight into Noah's eyes and reveals the dark truth.",
+   "emotions": {
+    "Mayor": "nervous",
+    "Noob": "shocked"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "police",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Mayor",
+     "Noob"
+    ],
+    "face": "nervous",
+    "action": "talk",
+    "camera": "close",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Mayor": "nervous",
+     "Noob": "shocked"
+    }
+   }
+  },
+  {
+   "text": "NOAH — PRESENT",
+   "say": "(worried) NOAH — PRESENT",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Noah returns to an empty classroom with flickering lights and writing on the board.",
+   "emotions": {
+    "Noob": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Noob"
+    ],
+    "face": "shocked",
+    "action": "shock",
+    "camera": "wide",
+    "board": "NOAH — PRESENT",
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Noob": "shocked"
+    }
+   }
+  },
+  {
+   "text": "I looked at the names on the board...",
+   "say": "(nervous) I looked at the names on the board...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Noah reads through the terrifying names written across the blackboard.",
+   "emotions": {
+    "Noob": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Noob"
+    ],
+    "face": "scared",
+    "action": "think",
+    "camera": "eye",
+    "board": "NOAH — PRESENT",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Noob": "scared"
+    }
+   }
+  },
+  {
+   "text": "NOAH MILLER — 2026",
+   "say": "(worried) NOAH MILLER — 2026",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "An extreme close-up reveals old student photos with death dates, including Noah's.",
+   "emotions": {
+    "Noob": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Noob"
+    ],
+    "face": "shocked",
+    "action": "shock",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "NOAH MILLER — 2026"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Noob": "shocked"
+    }
+   }
+  },
+  {
+   "text": "Why is my picture here?!",
+   "say": "(nervous) Why is my picture here?!",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Noah panics upon seeing his own picture pinned next to the board.",
+   "emotions": {
+    "Noob": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Noob"
+    ],
+    "face": "scared",
+    "action": "talk",
+    "camera": "close",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Noob": "scared"
+    }
+   }
+  },
+  {
+   "text": "Because today's attendance isn't finished.",
+   "say": "(serious) Because today's attendance isn't finished.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "Mr. Carter turns around slowly, his creepy smile vanishing completely.",
+   "emotions": {
+    "Teacher": "neutral",
+    "Noob": "scared"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Teacher",
+     "Noob"
+    ],
+    "face": "neutral",
+    "action": "talk",
+    "camera": "ots",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "neutral",
+     "Noob": "scared"
+    }
+   }
+  },
+  {
+   "text": "Everyone who gets marked present... stays here forever.",
+   "say": "(confident) Everyone who gets marked present... stays here forever.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "Mr. Carter approaches Noah as the trapped student tries to escape the door.",
+   "emotions": {
+    "Teacher": "smirk",
+    "Noob": "scared"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Teacher",
+     "Noob"
+    ],
+    "face": "smirk",
+    "action": "walk",
+    "camera": "push",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "smirk",
+     "Noob": "scared"
+    }
+   }
+  },
+  {
+   "text": "NOAH MILLER — PRESENT",
+   "say": "(serious) NOAH MILLER — PRESENT",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Mr. Carter places a red check beside Noah's name in the attendance book.",
+   "emotions": {
+    "Teacher": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Teacher"
+    ],
+    "face": "neutral",
+    "action": "pickup",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "NOAH MILLER — PRESENT"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Teacher": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Next year... we'll have another student.",
+   "say": "(serious) Next year... we'll have another student.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "Noah's eyes go blank as a new student enters the classroom the next morning.",
+   "emotions": {
+    "Noob": "neutral",
+    "Teacher": "smirk"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "classroom",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Noob",
+     "Teacher"
+    ],
+    "face": "neutral",
+    "action": "still",
+    "camera": "push",
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Noob": "neutral",
+     "Teacher": "smirk"
+    }
+   }
+  }
+ ],
+ "word_count": 123,
+ "est_seconds": 36.2,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "My Teacher Has Been Dead for 20 Years #Shorts",
+  "description": "A Roblox student finds an old newspaper revealing his teacher died 20 years ago. Psychological horror short.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "roblox",
+   "horror",
+   "short",
+   "mystery",
+   "scary",
+   "psychological",
+   "teacher",
+   "creepypasta",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "MY TEACHER HAS BEEN DEAD FOR 20 YEARS\nGenre: Roblox 3D Horror / Psychological Horror / Mystery\nDuration: 40 seconds\nFormat: YouTube Shorts – 9:16 vertical\nVisual Style: Cinematic Roblox 3D, realistic shadows, eerie school atmosphere, expressive character faces, disturbing details.\nCHARACTER DESIGNS\n- Noah (Main Character): 13-year-old Roblox boy, messy dark brown hair, green hoodie, black pants, white sneakers. Curious and confident at first, gradually becoming terrified.\n- Mr. Carter (Teacher): Tall Roblox man, short gray hair, pale skin, black rectangular glasses, dark brown suit, white shirt. Always smiles slightly, even when something terrifying happens.\n- Principal Williams: Middle-aged Roblox man, bald head, black suit, tired eyes. Looks nervous whenever someone mentions Mr. Carter.\n- Students: Roblox teenagers wearing matching school uniforms. Initially act normal, but become strangely silent whenever Mr. Carter speaks.\nSCENE 1 — THE IMPOSSIBLE DISCOVERY\n0:00–0:06\n\nVISUAL: Extreme close-up of Noah staring at an old newspaper hidden inside his classroom desk. His eyes widen as the camera zooms toward a photograph of his teacher.\n\nVISUAL TEXT ON NEWSPAPER:\n\n\"LOCAL TEACHER FOUND DEAD IN CLASSROOM\"\n\n\"NOVEMBER 2006\"\n\nThe photograph clearly shows Mr. Carter.\n\nNARRATION (Noah):\n\n\"My teacher has been teaching our class for three years...\"\n\nDIALOGUE (Noah):\n\n\"Then why does this newspaper say he died twenty years ago?\"\n\nSFX: Paper rustling, sudden heartbeat, eerie cinematic impact.\nSCENE 2 — THE TEACHER'S WARNING\n0:06–0:13\n\nVISUAL: The classroom door slowly opens. Mr. Carter walks inside, carrying his attendance book.\n\nEvery student immediately becomes silent.\n\nDIALOGUE (Mr. Carter):\n\n\"Good morning, class.\"\n\nVISUAL: Noah quickly hides the newspaper under his desk.\n\nMr. Carter stops walking and slowly turns toward him.\n\nDIALOGUE (Mr. Carter):\n\n\"Noah... you found something that wasn't yours.\"\n\nVISUAL: Mr. Carter smiles, but his eyes remain completely motionless.\n\nSFX: Classroom chatter cuts out. Low distorted whisper.\nSCENE 3 — THE PRINCIPAL KNOWS\n0:13–0:21\n\nVISUAL: Noah runs into the principal's office after class and throws the newspaper onto his desk.\n\nDIALOGUE (Noah):\n\n\"Why is Mr. Carter still teaching here? He's been dead since 2006!\"\n\nVISUAL: The principal's face turns pale. He slowly locks the office door.\n\nDIALOGUE (Principal):\n\n\"Listen carefully. Nobody has ever seen him leave this school.\"\n\nDIALOGUE (Noah):\n\n\"Then why does he still come to class?\"\n\nVISUAL: The principal looks directly into Noah's eyes.\n\nDIALOGUE (Principal):\n\n\"Because every year... he chooses one student to stay with him.\"\n\nSFX: Door lock clicks, deep cinematic impact.\nSCENE 4 — THE DISTURBING REVEAL\n0:21–0:32\n\nVISUAL: Noah runs back to the classroom. The lights flicker. All the students are gone.\n\nMr. Carter stands beside the blackboard, writing something.\n\nVISUAL TEXT ON BLACKBOARD:\n\n\"NOAH — PRESENT\"\n\nBelow it are dozens of names, all crossed out.\n\nNARRATION (Noah):\n\n\"I looked at the names on the board...\"\n\nVISUAL: Extreme close-up of old student photographs pinned beside the blackboard. Every student has a death date written underneath.\n\nOne photograph shows Noah.\n\nVISUAL TEXT UNDER HIS PHOTO:\n\n\"NOAH MILLER — 2026\"\n\nDIALOGUE (Noah):\n\n\"Why is my picture here?!\"\n\nVISUAL: Mr. Carter slowly turns around. His smile disappears.\n\nDIALOGUE (Mr. Carter):\n\n\"Because today's attendance isn't finished.\"\n\nSFX: Distorted chalk scratching, heartbeat accelerates, sudden silence.\nSCENE 5 — THE FINAL TWIST\n0:32–0:40\n\nVISUAL: Noah desperately tries to open the classroom door, but it won't move.\n\nMr. Carter approaches him slowly, holding the attendance book.\n\nDIALOGUE (Mr. Carter):\n\n\"Everyone who gets marked present... stays here forever.\"\n\nVISUAL: Extreme close-up of the attendance book.\n\nMr. Carter places a red check beside Noah's name.\n\nVISUAL TEXT:\n\n\"NOAH MILLER — PRESENT\"\n\nVISUAL: Noah suddenly stops moving. His eyes become completely blank.\n\nCut to the next morning.\n\nA new student enters the classroom. Mr. Carter smiles and takes attendance.\n\nDIALOGUE (Mr.\nCarter):\n\n\"Next year... we'll have another student.\"\n\nENDING: Camera slowly zooms toward Noah, now sitting motionless among the other students.\n\nCut to black.\n\nSFX: One final chalk scratch.\nPRODUCTION RULES\n- Keep Noah's hairstyle, green hoodie, black pants, and white sneakers consistent throughout every scene.\n- Keep Mr. Carter's gray hair, glasses, brown suit, and unsettling smile consistent.\n- Mr. Carter should never look obviously like a monster. His normal appearance makes him more disturbing.\n- Use expressive facial animation: curiosity, confusion, panic, terror, and finally a blank expression.\n- Make the principal visibly terrified when discussing Mr. Carter.\n- Narration must sound natural, emotional, and suspenseful. Avoid robotic delivery.\n- Start immediately with the newspaper discovery. No logo, intro, or unnecessary establishing shot.\n- Use fast but readable cuts. Every scene must reveal new information.\n- Keep the newspaper and blackboard text readable long enough for viewers to understand.\n- Use cinematic lighting, flickering fluorescent lights, dark shadows, and subtle camera movement.\n- Add bold white subtitles with black outlines. Highlight important words in red or yellow.\n- Keep background music low under dialogue. Gradually increase tension during the final reveal.\n- Avoid excessive camera shake, particles, and unnecessary visual effects.\n- The final scene must clearly show that Noah has become one of the students who can never leave.",
+ "review": null
+}
