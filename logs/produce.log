@@ -221,3 +221,11 @@ directed: 18 lines -> 20 shots, average 2.0s, longest 3.1s, 40.1s total
 done: /home/runner/work/ruleworld-bot/ruleworld-bot/output/2026-12-04-story-48/final.mp4
 2026-12-01 17:30:07 2026-12-04-story-48: send to Telegram
 2026-12-01 17:30:20 2026-12-04-story-48: done (check warnings, see output)
+2026-12-01 20:06:48 2026-12-04-story-49: voice
+2026-12-01 20:07:36 2026-12-04-story-49: voice check failed on some lines (continuing; captions follow the real audio)
+2026-12-01 20:07:36 2026-12-04-story-49: direct, render and mix (style v2)
+2026-12-01 20:20:37 rendered 1356 frames in 721.2 s -> /home/runner/work/ruleworld-bot/ruleworld-bot/output/2026-12-04-story-49/video-v2.mp4
+directed: 20 lines -> 25 shots, average 1.8s, longest 2.9s, 45.2s total
+done: /home/runner/work/ruleworld-bot/ruleworld-bot/output/2026-12-04-story-49/final.mp4
+2026-12-01 20:20:54 2026-12-04-story-49: send to Telegram
+2026-12-01 20:21:08 2026-12-04-story-49: done (check warnings, see output)

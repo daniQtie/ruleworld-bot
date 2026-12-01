@@ -1,0 +1,765 @@
+{
+ "id": "2026-12-04-story-49",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Leo",
+    "role": "Ethan, the forgotten son",
+    "want": "To be recognized and loved by his family again.",
+    "personality": "Sensitive, cheerful at first, but becomes heartbroken and terrified."
+   },
+   {
+    "name": "Mom",
+    "role": "The grieving mother",
+    "want": "To protect her family from the trauma of the past.",
+    "personality": "Warm and caring but emotionally distressed and secretive."
+   },
+   {
+    "name": "Dad",
+    "role": "The protective father",
+    "want": "To maintain a normal life for his surviving child.",
+    "personality": "Calm, serious, and in deep denial."
+   },
+   {
+    "name": "Mia",
+    "role": "Lily, the younger sister",
+    "want": "To understand why her brother is gone.",
+    "personality": "Playful, innocent, and easily frightened."
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "MY FAMILY FORGOT I EXISTED",
+ "hook_text": "THEY FORGOT ME",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "MY FAMILY FORGOT I EXISTED",
+ "lines": [
+  {
+   "text": "I came home after school... but my own family didn't recognize me.",
+   "say": "(sad) I came home after school... but my own family didn't recognize me.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "Leo stands in the living room doorway holding an old photo, turning it to reveal his name.",
+   "emotions": {
+    "Leo": "sad"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Leo"
+    ],
+    "face": "sad",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "ETHAN"
+    },
+    "trans": "cut",
+    "faces": {
+     "Leo": "sad"
+    }
+   }
+  },
+  {
+   "text": "Mom? It's me. Your son.",
+   "say": "(worried) Mom? It's me. Your son.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Leo approaches his mother with a hopeful but desperate expression.",
+   "emotions": {
+    "Leo": "worried",
+    "Mom": "confused"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Leo",
+     "Mom"
+    ],
+    "face": "worried",
+    "action": "talk",
+    "camera": "ots",
+    "trans": "cut",
+    "faces": {
+     "Leo": "worried",
+     "Mom": "confused"
+    }
+   }
+  },
+  {
+   "text": "Sorry... who are you?",
+   "say": "(worried) Sorry... who are you?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "setup",
+   "scene": "Mom takes a step back, looking at Leo like he is a complete stranger.",
+   "emotions": {
+    "Mom": "confused"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Mom"
+    ],
+    "face": "confused",
+    "action": "shiver",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Mom": "confused"
+    }
+   }
+  },
+  {
+   "text": "Dad! Look! That's me! That's our family!",
+   "say": "(confident) Dad! Look! That's me! That's our family!",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "goal",
+   "scene": "Leo desperately points at himself in the family photo while showing it to Dad.",
+   "emotions": {
+    "Leo": "determined",
+    "Dad": "neutral"
+   },
+   "voice": {
+    "emotion": "confident",
+    "tags": "(confident)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Leo",
+     "Dad"
+    ],
+    "face": "determined",
+    "action": "point",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Leo": "determined",
+     "Dad": "neutral"
+    }
+   }
+  },
+  {
+   "text": "That's impossible...",
+   "say": "(worried) That's impossible...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "Dad looks at the photo and his face pales as he realizes something is wrong.",
+   "emotions": {
+    "Dad": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Dad"
+    ],
+    "face": "shocked",
+    "action": "think",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Dad": "shocked"
+    }
+   }
+  },
+  {
+   "text": "What? Why?",
+   "say": "(sad) What? Why?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Leo looks at his father with tears welling up, demanding an answer.",
+   "emotions": {
+    "Leo": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Leo"
+    ],
+    "face": "sob",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Leo": "sob"
+    }
+   }
+  },
+  {
+   "text": "We only have one child.",
+   "say": "(serious) We only have one child.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Dad stares blankly, denying Leo's existence entirely.",
+   "emotions": {
+    "Dad": "neutral"
+   },
+   "voice": {
+    "emotion": "serious",
+    "tags": "(serious)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "cold",
+    "cast": [
+     "Dad"
+    ],
+    "face": "neutral",
+    "action": "talk",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Dad": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Lily... you remember me, right? I gave you this.",
+   "say": "(sad) Lily... you remember me, right? I gave you this.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "choice",
+   "scene": "Leo kneels down to Mia's level, holding out a small stuffed rabbit.",
+   "emotions": {
+    "Leo": "sad",
+    "Mia": "scared"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Leo",
+     "Mia"
+    ],
+    "face": "sad",
+    "action": "pickup",
+    "camera": "low",
+    "trans": "cut",
+    "faces": {
+     "Leo": "sad",
+     "Mia": "scared"
+    }
+   }
+  },
+  {
+   "text": "I remember you...",
+   "say": "(sad) I remember you...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Mia reaches out with a trembling hand, whispering that she remembers.",
+   "emotions": {
+    "Mia": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Mia"
+    ],
+    "face": "sob",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "sob"
+    }
+   }
+  },
+  {
+   "text": "See? I'm your big brother!",
+   "say": "(sad) See? I'm your big brother!",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Leo cries with relief, thinking he has finally been found.",
+   "emotions": {
+    "Leo": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "sad",
+    "cast": [
+     "Leo"
+    ],
+    "face": "sob",
+    "action": "cry",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Leo": "sob"
+    }
+   }
+  },
+  {
+   "text": "But Mommy said... you're not supposed to come back.",
+   "say": "(nervous) But Mommy said... you're not supposed to come back.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Mia's expression turns to pure terror as she delivers the warning.",
+   "emotions": {
+    "Mia": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "day",
+    "mood": "danger",
+    "cast": [
+     "Mia"
+    ],
+    "face": "scared",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mia": "scared"
+    }
+   }
+  },
+  {
+   "text": "13-YEAR-OLD BOY DIES IN HOUSE FIRE",
+   "say": "(worried) 13-YEAR-OLD BOY DIES IN HOUSE FIRE",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "Leo finds a dusty newspaper clipping in his old, empty bedroom.",
+   "emotions": {
+    "Leo": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Leo"
+    ],
+    "face": "shocked",
+    "action": "think",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "BOY DIES IN FIRE"
+    },
+    "trans": "zoom",
+    "faces": {
+     "Leo": "shocked"
+    }
+   }
+  },
+  {
+   "text": "FAMILY SURVIVES TRAGIC ACCIDENT",
+   "say": "(worried) FAMILY SURVIVES TRAGIC ACCIDENT",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "The camera focuses on the headline about the family surviving the accident.",
+   "emotions": {
+    "Leo": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Leo"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "close",
+    "prop": {
+     "type": "sign",
+     "text": "FAMILY SURVIVES"
+    },
+    "trans": "cut",
+    "faces": {
+     "Leo": "shocked"
+    }
+   }
+  },
+  {
+   "text": "Then I remembered the fire...",
+   "say": "(worried) Then I remembered the fire...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "Leo stares at the photo in the paper, realizing it is a photo of him.",
+   "emotions": {
+    "Leo": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "bedroom",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Leo"
+    ],
+    "face": "shocked",
+    "action": "shiver",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Leo": "shocked"
+    }
+   }
+  },
+  {
+   "text": "I was the one who never made it out.",
+   "say": "(nervous) I was the one who never made it out.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "A terrifying flashback of flames engulfing the hallway as Leo screams.",
+   "emotions": {
+    "Leo": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "hallway",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Leo"
+    ],
+    "face": "scared",
+    "action": "hurt",
+    "camera": "dutch",
+    "prop": {
+     "type": "fire",
+     "text": ""
+    },
+    "trans": "flash",
+    "faces": {
+     "Leo": "scared"
+    }
+   }
+  },
+  {
+   "text": "Mom... I'm sorry I left you.",
+   "say": "(sad) Mom... I'm sorry I left you.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Leo walks back downstairs, apologizing to his mother for leaving.",
+   "emotions": {
+    "Leo": "sad",
+    "Mom": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "night",
+    "mood": "sad",
+    "cast": [
+     "Leo",
+     "Mom"
+    ],
+    "face": "sad",
+    "action": "walk",
+    "camera": "wide",
+    "trans": "cut",
+    "faces": {
+     "Leo": "sad",
+     "Mom": "sob"
+    }
+   }
+  },
+  {
+   "text": "I know, sweetheart...",
+   "say": "(sad) I know, sweetheart...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Mom looks in Leo's direction, tears streaming down her face.",
+   "emotions": {
+    "Mom": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "night",
+    "mood": "sad",
+    "cast": [
+     "Mom"
+    ],
+    "face": "sob",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mom": "sob"
+    }
+   }
+  },
+  {
+   "text": "You... remember me?",
+   "say": "(worried) You... remember me?",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "resolution",
+   "scene": "Leo freezes as he realizes his mother might actually see him.",
+   "emotions": {
+    "Leo": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Leo"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "eye",
+    "trans": "cut",
+    "faces": {
+     "Leo": "shocked"
+    }
+   }
+  },
+  {
+   "text": "I never forgot you. I just pretend you're not here... because every night, you come back.",
+   "say": "(worried) I never forgot you. I just pretend you're not here... because every night, you come back.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "Mom reveals the horrifying truth that he haunts them every single night.",
+   "emotions": {
+    "Mom": "worried"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Mom"
+    ],
+    "face": "worried",
+    "action": "talk",
+    "camera": "close",
+    "trans": "cut",
+    "faces": {
+     "Mom": "worried"
+    }
+   }
+  },
+  {
+   "text": "Mom... I'm home.",
+   "say": "(nervous) Mom... I'm home.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "The photo on the wall changes to show a burned Leo standing behind the family.",
+   "emotions": {
+    "Leo": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Leo"
+    ],
+    "face": "scared",
+    "action": "shock",
+    "camera": "push",
+    "prop": {
+     "type": "sign",
+     "text": "MOM I'M HOME"
+    },
+    "monster": [
+     "Leo"
+    ],
+    "trans": "whip",
+    "faces": {
+     "Leo": "scared"
+    }
+   }
+  }
+ ],
+ "word_count": 118,
+ "est_seconds": 34.7,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "MY FAMILY FORGOT I EXISTED #Shorts",
+  "description": "A boy returns home to find his family doesn't recognize him. The heartbreaking truth is more terrifying than he ever imagined.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "Roblox Horror",
+   "Psychological Horror",
+   "Emotional Mystery",
+   "Roblox Animation",
+   "Scary Stories",
+   "Ghost Story",
+   "YouTube Shorts",
+   "Twist Ending",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "# MY FAMILY FORGOT I EXISTED\n\nGenre: Roblox 3D Horror / Psychological Horror / Emotional Mystery  \nDuration: 40 seconds  \nFormat: YouTube Shorts – 9:16 vertical  \nVisual Style: Cinematic Roblox 3D, realistic lighting, emotional facial expressions, eerie suburban house atmosphere.\n\n## CHARACTER DESIGNS\n\n- Ethan (Main Character): 13-year-old Roblox boy, messy dark brown hair, blue hoodie, black pants, white sneakers. Sensitive and cheerful at first, gradually becoming heartbroken and terrified.\n- Mom: Roblox woman, shoulder-length brown hair, cream sweater, blue jeans. Warm and caring, but becomes confused and uncomfortable around Ethan.\n- Dad: Roblox man, short black hair, gray shirt, dark pants. Calm and serious, doesn't recognize Ethan.\n- Lily (Younger Sister): 8-year-old Roblox girl, blonde hair, pink pajamas. Playful and innocent, but becomes terrified whenever Ethan approaches.\n\n## SCENE 1 — THE HEARTBREAKING HOOK\n\n0:00–0:06\n\nVISUAL: Ethan stands in the doorway of his living room, holding an old family photograph. His mother, father, and little sister are smiling together.\n\nHe slowly turns the picture around. His name is written on the back.\n\nNARRATION (Ethan):\n\n\"I came home after school... but my own family didn't recognize me.\"\n\nDIALOGUE (Ethan):\n\n\"Mom? It's me. Your son.\"\n\nVISUAL: His mother looks confused and takes a step backward.\n\nDIALOGUE (Mom):\n\n\"Sorry... who are you?\"\n\nSFX: Low emotional piano, followed by a sudden eerie rumble.\n\n## SCENE 2 — THE FAMILY PHOTO\n\n0:06–0:13\n\nVISUAL: Ethan desperately shows his father an old family photo. He points at himself standing between his parents.\n\nDIALOGUE (Ethan):\n\n\"Dad! Look! That's me! That's our family!\"\n\nVISUAL: His father examines the photograph.\n\nHis expression suddenly changes.\n\nDIALOGUE (Dad):\n\n\"That's impossible...\"\n\nDIALOGUE (Ethan):\n\n\"What? Why?\"\n\nDIALOGUE (Dad):\n\n\"We only have one child.\"\n\nVISUAL: Ethan slowly looks toward his little sister, who is hiding behind their mother.\n\nSFX: Piano stops. Faint heartbeat.\n\n## SCENE 3 — THE SISTER REMEMBERS\n\n0:13–0:21\n\nVISUAL: Ethan kneels in front of Lily, holding a small stuffed rabbit.\n\nDIALOGUE (Ethan):\n\n\"Lily... you remember me, right? I gave you this.\"\n\nVISUAL: Lily looks at the rabbit. She begins crying and slowly reaches for Ethan's hand.\n\nDIALOGUE (Lily, whispering):\n\n\"I remember you...\"\n\nVISUAL: Ethan's eyes fill with tears.\n\nDIALOGUE (Ethan):\n\n\"See? I'm your big brother!\"\n\nDIALOGUE (Lily):\n\n\"But Mommy said... you're not supposed to come back.\"\n\nVISUAL: Lily suddenly hides behind her mother.\n\nSFX: Distorted child's whisper, deep cinematic impact.\n\n## SCENE 4 — THE TRUTH\n\n0:21–0:32\n\nVISUAL: Ethan runs upstairs and enters his old bedroom.\n\nEverything is covered in dust. His toys are gone. The walls are empty.\n\nHe notices a newspaper clipping inside an old drawer.\n\nVISUAL TEXT ON NEWSPAPER:\n\n\"13-YEAR-OLD BOY DIES IN HOUSE FIRE\"\n\n\"FAMILY SURVIVES TRAGIC ACCIDENT\"\n\nVISUAL: Extreme close-up of the photograph.\n\nIt's Ethan.\n\nNARRATION (Ethan):\n\n\"Then I remembered the fire...\"\n\nVISUAL: Quick flashback. Flames spread through the hallway. Young Ethan screams for his family as the bedroom door collapses.\n\nNARRATION (Ethan):\n\n\"I was the one who never made it out.\"\n\nSFX: Fire crackling, distorted screams, sudden silence.\n\n## SCENE 5 — THE FINAL TWIST\n\n0:32–0:40\n\nVISUAL: Ethan slowly walks downstairs. His mother is holding Lily while his father locks the front door.\n\nDIALOGUE (Ethan):\n\n\"Mom... I'm sorry I left you.\"\n\nVISUAL: His mother suddenly starts crying. She looks directly at Ethan, even though she still cannot see him.\n\nDIALOGUE (Mom, whispering):\n\n\"I know, sweetheart...\"\n\nVISUAL: Ethan freezes.\n\nDIALOGUE (Ethan):\n\n\"You... remember me?\"\n\nVISUAL: His mother looks at an old family photograph and whispers:\n\nDIALOGUE (Mom):\n\n\"I never forgot you. I just pretend you're not here... because every night, you come back.\"\n\nVISUAL: Camera slowly turns toward Ethan.\n\nHis face changes from sadness to horror.\n\nBehind his mother, the family photograph suddenly shows Ethan standing inside the house, covered in burns.\n\nENDING: Cut to\nblack.\n\nSFX: One quiet child's voice whispers, \"Mom... I'm home.\"\n\n## PRODUCTION RULES\n\n- Keep Ethan's hairstyle, blue hoodie, black pants, and white sneakers consistent throughout all scenes.\n- Maintain consistent appearances for Mom, Dad, and Lily.\n- Ethan's facial expressions should transition from happiness to confusion, heartbreak, fear, and finally horror.\n- Mom should initially appear confused, then emotionally distressed during the ending.\n- Lily should look innocent and frightened, especially during her dialogue.\n- The fire flashback should be brief but emotionally impactful. Avoid excessive gore.\n- Narration must sound natural, emotional, and heartbreaking. Avoid robotic delivery.\n- Start immediately with the family photograph and Mom's reaction. No logo, intro, or unnecessary establishing shot.\n- Use fast but readable cuts, especially during the newspaper reveal.\n- Keep the newspaper headline readable long enough for viewers to understand.\n- Use cinematic lighting, warm family lighting in the beginning, gradually transitioning into cold, dark lighting.\n- Add bold white subtitles with black outlines. Highlight important words in red or yellow.\n- Use soft emotional piano at the beginning, then slowly introduce unsettling horror sounds.\n- Avoid excessive camera shake, particles, and unnecessary visual effects.\n- Make the final photograph reveal disturbing and clearly visible.\n- End immediately after the final whisper. No additional explanation.",
+ "review": null
+}
