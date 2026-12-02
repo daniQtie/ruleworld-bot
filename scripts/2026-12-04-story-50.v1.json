@@ -1,0 +1,354 @@
+{
+ "id": "2026-12-04-story-50",
+ "version": 1,
+ "story": {
+  "characters": [
+   {
+    "name": "Leo",
+    "role": "Astronaut observing the catastrophe",
+    "want": "To understand the cosmic shift",
+    "personality": "Observant and calm under pressure"
+   },
+   {
+    "name": "Hana",
+    "role": "Child playing in the city",
+    "want": "To keep playing in the light",
+    "personality": "Innocent and energetic"
+   },
+   {
+    "name": "Kaito",
+    "role": "Busy city commuter",
+    "want": "To get home on time",
+    "personality": "Focused and oblivious"
+   },
+   {
+    "name": "Mia",
+    "role": "Young woman at home",
+    "want": "To stay warm and safe",
+    "personality": "Anxious and sensitive"
+   }
+  ]
+ },
+ "source": "Owner's own script",
+ "hook_type": {
+  "number": null,
+  "name": "format bank"
+ },
+ "format": {
+  "number": null,
+  "name": "Your script"
+ },
+ "title_working": "What If the Sun Suddenly Disappeared? (Part 1)",
+ "hook_text": "SUN VANISHES",
+ "hook_until": 2.6,
+ "music": "drift",
+ "music_gain": 0.3,
+ "world_rule": "What If the Sun Suddenly Disappeared? (Part 1)",
+ "lines": [
+  {
+   "text": "The Sun has vanished. But for a few minutes, Earth looks completely normal.",
+   "say": "(worried) The Sun has vanished. But for a few minutes, Earth looks completely normal.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 2,
+   "pause": 0.25,
+   "beat": "hook",
+   "scene": "A cinematic view of the Sun in space suddenly blinking out of existence while Earth remains bright.",
+   "emotions": {
+    "Leo": "shocked"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "field",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Leo"
+    ],
+    "face": "shocked",
+    "action": "still",
+    "camera": "wide",
+    "prop": {
+     "type": "sign",
+     "text": "THE SUN IS GONE."
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Leo": "shocked"
+    }
+   }
+  },
+  {
+   "text": "That's because sunlight takes eight minutes and twenty seconds to reach us. We're still seeing the Sun's final light.",
+   "say": "(happy) That's because sunlight takes eight minutes and twenty seconds to reach us. We're still seeing the Sun's final light.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "explanation",
+   "scene": "People walk through a sunny city and children play as a digital countdown of 08:20 appears in the sky.",
+   "emotions": {
+    "Hana": "happy",
+    "Kaito": "neutral"
+   },
+   "voice": {
+    "emotion": "happy",
+    "tags": "(happy)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "city",
+    "time": "day",
+    "mood": "day",
+    "cast": [
+     "Hana",
+     "Kaito"
+    ],
+    "face": "happy",
+    "action": "walk",
+    "camera": "drone",
+    "prop": {
+     "type": "number",
+     "text": "08:20"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Hana": "happy",
+     "Kaito": "neutral"
+    }
+   }
+  },
+  {
+   "text": "Then, the final light reaches Earth. Daylight disappears. The Moon goes dark. The entire world is suddenly plunged into darkness.",
+   "say": "(nervous) Then, the final light reaches Earth. Daylight disappears. The Moon goes dark. The entire world is suddenly plunged into darkness.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "consequence",
+   "scene": "The sky turns black instantly, streetlights flicker on, and the Moon's reflection fades away.",
+   "emotions": {
+    "Hana": "scared",
+    "Kaito": "shocked"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "street",
+    "time": "night",
+    "mood": "danger",
+    "cast": [
+     "Hana",
+     "Kaito"
+    ],
+    "face": "scared",
+    "action": "shock",
+    "camera": "dutch",
+    "prop": {
+     "type": "smoke",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Hana": "scared",
+     "Kaito": "shocked"
+    }
+   }
+  },
+  {
+   "text": "But here's something terrifying. The Sun's gravity disappears too.",
+   "say": "(worried) But here's something terrifying. The Sun's gravity disappears too.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Earth is shown from space as its glowing orbital ring snaps and disappears.",
+   "emotions": {
+    "Leo": "worried"
+   },
+   "voice": {
+    "emotion": "worried",
+    "tags": "(worried)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "field",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Leo"
+    ],
+    "face": "worried",
+    "action": "think",
+    "camera": "pull",
+    "prop": {
+     "type": "tower",
+     "text": "GRAVITY LOST"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "whip",
+    "faces": {
+     "Leo": "worried"
+    }
+   }
+  },
+  {
+   "text": "Earth stops orbiting the Sun and begins traveling in a straight line through space.",
+   "say": "(nervous) Earth stops orbiting the Sun and begins traveling in a straight line through space.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "twist",
+   "scene": "The planet Earth begins drifting in a perfectly straight line away from its former center.",
+   "emotions": {
+    "Leo": "scared"
+   },
+   "voice": {
+    "emotion": "nervous",
+    "tags": "(nervous)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "field",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Leo"
+    ],
+    "face": "scared",
+    "action": "point",
+    "camera": "wide",
+    "prop": {
+     "type": "sign",
+     "text": "EARTH HAS LOST ITS ORBIT"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "cut",
+    "faces": {
+     "Leo": "scared"
+    }
+   }
+  },
+  {
+   "text": "We've lost the force that kept our planet in orbit. But that's not the worst part. Because without the Sun...",
+   "say": "(soft tone) We've lost the force that kept our planet in orbit. But that's not the worst part. Because without the Sun...",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "escalation",
+   "scene": "Leo the astronaut watches the dark Earth from a station while frost begins to creep across a window pane.",
+   "emotions": {
+    "Leo": "thinking",
+    "Mia": "nervous"
+   },
+   "voice": {
+    "emotion": "soft tone",
+    "tags": "(soft tone)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "rooftop",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Leo",
+     "Mia"
+    ],
+    "face": "thinking",
+    "action": "shiver",
+    "camera": "close",
+    "prop": {
+     "type": "crack",
+     "text": ""
+    },
+    "board": "",
+    "monster": [],
+    "trans": "zoom",
+    "faces": {
+     "Leo": "thinking",
+     "Mia": "nervous"
+    }
+   }
+  },
+  {
+   "text": "Earth is about to become a frozen world.",
+   "say": "(sad) Earth is about to become a frozen world.",
+   "speaker": "narrator",
+   "speed": 0.94,
+   "volume": 0,
+   "pause": 0.25,
+   "beat": "ending",
+   "scene": "A close-up of a window as ice crystals rapidly cover the glass, obscuring the dark world outside.",
+   "emotions": {
+    "Mia": "sob"
+   },
+   "voice": {
+    "emotion": "sad",
+    "tags": "(sad)"
+   },
+   "acting": {},
+   "shot": {
+    "set": "house",
+    "time": "night",
+    "mood": "cold",
+    "cast": [
+     "Mia"
+    ],
+    "face": "sob",
+    "action": "shiver",
+    "camera": "eye",
+    "prop": {
+     "type": "wave",
+     "text": "PART 2 SOON"
+    },
+    "board": "",
+    "monster": [],
+    "trans": "flash",
+    "faces": {
+     "Mia": "sob"
+    }
+   }
+  }
+ ],
+ "word_count": 103,
+ "est_seconds": 30.3,
+ "tail_hold": 2.5,
+ "upload": {
+  "title": "What If the Sun Suddenly Disappeared? (Part 1) #Shorts",
+  "description": "Discover the terrifying timeline of Earth's final days after the Sun vanishes. From the last eight minutes of light to a frozen world drifting through space.\nOriginal animated story. Not affiliated with Roblox or any creator.\n#robloxstory #animatedstory #storytime #shorts",
+  "tags": [
+   "science",
+   "space",
+   "sun",
+   "earth",
+   "apocalypse",
+   "astronomy",
+   "whatif",
+   "survival",
+   "education",
+   "frozen",
+   "animated story",
+   "roblox story"
+  ]
+ },
+ "owner_text": "PART 1 — THE DAY THE SUN DISAPPEARED\nDuration: 40–45 seconds\nTitle: What If the Sun Suddenly Disappeared? (Part 1)\nScene 1 — The Impossible Happens (0:00–0:06)\nVisual: A beautiful cinematic shot of the Sun shining in space. Suddenly, it completely vanishes. Earth is still illuminated.\n\nNarrator:\n\"The Sun has vanished. But for a few minutes, Earth looks completely normal.\"\n\nSFX: Deep cinematic boom → eerie silence.\n\nOn-screen text: THE SUN IS GONE.\nScene 2 — The Final Light (0:06–0:14)\nVisual: People walking through busy cities, airplanes flying, and children playing outside. Show a digital countdown: 08:20.\n\nNarrator:\n\"That's because sunlight takes eight minutes and twenty seconds to reach us. We're still seeing the Sun's final light.\"\n\nSFX: Clock ticking slowly.\nScene 3 — Total Darkness (0:14–0:21)\nVisual: The last sunlight disappears. Cities fall into darkness. Streetlights turn on. The Moon loses its glow.\n\nNarrator:\n\"Then, the final light reaches Earth. Daylight disappears. The Moon goes dark. The entire world is suddenly plunged into darkness.\"\n\nSFX: Power-down effect → distant alarms.\nScene 4 — Earth Loses Its Orbit (0:21–0:32)\nVisual: Show Earth from space. Its circular orbital path disappears, and the planet continues moving along a straight trajectory.\n\nNarrator:\n\"But here's something terrifying. The Sun's gravity disappears too. Earth stops orbiting the Sun and begins traveling in a straight line through space.\"\n\nSFX: Deep space rumble.\n\nOn-screen text: EARTH HAS LOST ITS ORBIT.\nScene 5 — The First Warning (0:32–0:43)\nVisual: A lonely astronaut looking at Earth from space. The planet slowly drifts into complete darkness. Show frost beginning to form on a city window.\n\nNarrator:\n\"We've lost the force that kept our planet in orbit. But that's not the worst part. Because without the Sun... Earth is about to become a frozen world.\"\n\nSFX: Icy wind → sudden impact → silence.\n\nCLIFFHANGER TEXT: PART 2: THE WORLD BEGINS TO FREEZE...",
+ "review": null
+}
